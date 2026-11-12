@@ -1,0 +1,161 @@
+Комплекты [FRAME 145:677]  @0,0 1920×3095  fill:#ffffff
+  Frame 5796 [FRAME 145:703]  @0,101 1920×48  flex:column gap:10 pad:16/360/16/360
+    Frame 4902 [FRAME 145:704]  @360,117 1200×16  flex:row gap:0 pad:0/0/0/0
+      Главная [TEXT 145:705]  @360,117 41×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Главная"
+      Frame 4901 [FRAME 145:706]  @401,117 22×16  flex:column gap:10 pad:8/6/8/6
+        Rectangle 22 [RECTANGLE 145:707]  @407,125 10×1  fill:#d9d9d9
+      Для бизнеса [TEXT 145:708]  @423,117 65×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Для бизнеса"
+      Frame 4902 [FRAME 145:709]  @488,117 22×16  flex:column gap:10 pad:8/6/8/6
+        Rectangle 22 [RECTANGLE 145:710]  @494,125 10×1  fill:#d9d9d9
+      Наборы [TEXT 145:711]  @510,117 1050×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Наборы"
+  Frame 5937 [FRAME 145:1044]  @360,149 792×792  r:4
+    image [RECTANGLE 145:740]  @360,149 792×792  fill:image(FILL|6e78073264f624cc0d274b063b050a791c42f87f)  r:4
+    Overlay+OverlayBlur [FRAME 145:1045]  @384,519 52×52  fill:#ffffff 40%  r:36  shadow:[BACKGROUND_BLUR 17]
+      Image [FRAME 145:1046]  @402.78,537.78 14.44×14.44
+        image [FRAME 145:1047]  @398.63,533.63 22.75×22.75
+          Vector [VECTOR 145:1048]  @402.7,534.76 11.85×19.75  fill:#1b1b1b
+    Overlay+OverlayBlur [FRAME 145:1049]  @1076,519 52×52  fill:#ffffff 40%  r:36  shadow:[BACKGROUND_BLUR 17]
+      Image [FRAME 145:1050]  @1094.78,537.78 14.44×14.44
+        image [FRAME 145:1051]  @1090.62,533.63 22.75×22.75
+          Vector [VECTOR 145:1052]  @1097.45,534.76 11.85×19.75  fill:#1b1b1b
+  Frame 5909 [FRAME 145:741]  @360,1463 1200×424  flex:column gap:32 pad:0/0/0/0
+    Frame 5908 [FRAME 145:742]  @360,1463 1200×32  flex:column gap:32 pad:0/0/0/0
+      Комплектация [TEXT 145:743]  @360,1463 1200×32  fill:#1b1b1b  font:Myriad Pro 600 26/32 ls:0  "Комплектация"
+    Frame 5872 [FRAME 145:744]  @360,1527 1200×360  flex:row gap:30 pad:0/0/0/0
+      Frame 5875 [FRAME 145:745]  @360,1527 380×360  fill:#f2f3f5  r:4
+        Frame 5910 [FRAME 145:746]  @360,1527 380×360  fill:#000000
+          image [RECTANGLE 145:747]  @360,1527 380×360  fill:image(FILL|1a0611ecc4cb64f8ed5ff304987b96f317148181)
+          Rectangle 26 [RECTANGLE 145:748]  @360,1712 380×175  fill:gradient_linear(#000000 → #000000)  opacity:0.45
+          Тумба LETTA Frame с ящиком [TEXT 145:749]  @390,1831 314×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Тумба LETTA Frame с ящиком"
+      Frame 5876 [FRAME 145:750]  @770,1527 380×360  fill:#f2f3f5  r:4
+        image [RECTANGLE 145:751]  @770,1527 380×360  fill:image(FILL|fe6306facb58d8c75a7c51173138d153d7a56ae9)
+        Rectangle 26 [RECTANGLE 145:752]  @770,1712 380×175  fill:gradient_linear(#000000 → #000000)  opacity:0.45
+        Комод Letta City [TEXT 145:753]  @800,1831 146×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Комод Letta City"
+      Frame 5877 [FRAME 145:754]  @1180,1527 380×360  fill:#f2f3f5  r:4
+        image [RECTANGLE 145:755]  @1180,1527 380×360  fill:image(FILL|d15716053eace7597bdfca0136f740648c315520)
+        Rectangle 26 [RECTANGLE 145:756]  @1180,1712 380×175  fill:gradient_linear(#000000 → #000000)  opacity:0.45
+        Тумба под телевизор [TEXT 145:757]  @1210,1831 191×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Тумба под телевизор"
+  arrow 1 [FRAME 145:1001]  @1535,1682 50×50  fill:#ffffff  stroke:#f2f3f5/3  r:100
+    arrow-right [INSTANCE 145:1002]  @1549,1697 20×20
+      Icon [VECTOR I145:1002;1007:9314]  @1553.17,1701.17 11.67×11.67  stroke:#2c2c2c/2
+  Frame 5915 [FRAME 145:762]  @1204,149 356×367  flex:column gap:52 pad:0/0/0/0
+    Frame 5920 [FRAME 145:763]  @1204,149 356×367  flex:column gap:32 pad:0/0/0/0
+      Frame 5919 [FRAME 145:764]  @1204,149 356×187  flex:column gap:32 pad:0/0/0/0
+        Frame 5918 [FRAME 145:765]  @1204,149 356×154  flex:column gap:16 pad:0/0/0/0
+          Арт. 2081922 [TEXT 145:766]  @1204,149 356×24  fill:#676767  font:Myriad Pro 400 16/24 ls:0  "Арт. 2081922"
+          Стеллаж тумба LETTA Этажерка Trust Дуб Вотан [TEXT 145:767]  @1204,189 356×114  fill:#1b1b1b  font:Myriad Pro 600 32/38 ls:0  "Стеллаж тумба LETTA Этажерка Trust Дуб Вотан "
+        Rectangle 30 [RECTANGLE 145:768]  @1204,335 110×1  fill:#d9d9d9
+      Frame 5914 [FRAME 145:769]  @1204,368 356×148  flex:column gap:22 pad:0/0/0/0
+        Frame 5912 [FRAME 145:770]  @1204,368 356×74  flex:column gap:6 pad:0/0/0/0
+          Розничная цена [TEXT 145:771]  @1204,368 356×28  fill:#000000  font:Myriad Pro 400 20/28 ls:0  "Розничная цена"
+          23 578 ₽ [TEXT 145:772]  @1204,402 356×40  fill:#e11e29  font:Myriad Pro 400 32/40 ls:0  "23 578 ₽"
+        Frame 13 [FRAME 145:997]  @1204,464 286×52  fill:#e11e29  r:4  flex:row gap:10 pad:15/32/15/32
+          Получить оптовую цену [TEXT 145:998]  @1236,479 194×22  fill:#ffffff  font:Myriad Pro 600 18/22 ls:0  "Получить оптовую цену"
+          arrow-narrow-right [INSTANCE 145:999]  @1440,481 18×18
+            Icon [VECTOR I145:999;1007:9302]  @1443,485.5 12×9  stroke:#ffffff/2
+  Frame 5907 [FRAME 145:776]  @360,1067 796×294  flex:column gap:32 pad:0/0/0/0
+    Стол стеллаж Ультра. Этот компьютерный стол идеально впишется в любую комнату: поставьте его в детскую, чтоб получился рабочий стол для школьника, в кабинет, чтоб использовать его как компьютерный столик. Данная модель стола может дополнить ваш комплект прихожей или вы можете поставить на стол зеркало - и вот готов туалетный столик для косметики в спальню. Вместительные полки могут использоваться как книжный шкаф или вы можете хранить на них разные мелочи для дома. Данная модель подойдет и для дома, и для офиса. Наши компьютерные столы сконструированы анатомически правильно, что поможет сохранять ровную осанку вам и вашему ребенку. Для стола используются высококачественные ЛДСП и мебельная фурнитура, поэтому наша мебель прослужит вам не один год. Собрать стол легко в домашних условиях: для этого вам не потребуются специальные инструменты - хватит вашей отвертки и нашего шестигранника, который идет в комплекте. К набору прилагается подробная инструкция по сборке. [TEXT 145:778]  @360,1067 796×240  fill:#212121  font:Myriad Pro 400 16/24 ls:0  "Стол стеллаж Ультра. Этот компьютерный стол идеально впишется в любую комнату: поставьте е"
+    Frame 5931 [FRAME 145:779]  @360,1339 796×22  flex:row gap:8 pad:0/0/0/0
+      file-02 [INSTANCE 145:780]  @360,1339 20×20
+        Icon [VECTOR I145:780;1007:11593]  @363.33,1340.67 13.33×16.67  stroke:#e11e29/2
+      Иструкция по сборке [TEXT 145:781]  @388,1339 148×22  fill:#e11e29  font:Myriad Pro 400 16/22 ls:0  "Иструкция по сборке"
+  Frame 5936 [FRAME 145:1043]  @360,973 305×26  flex:row gap:32 pad:0/0/0/0
+    Frame 5933 [FRAME 145:1037]  @360,973 74×26  flex:column gap:3 pad:0/0/0/0
+      Описание [TEXT 145:759]  @360,973 74×22  fill:#e11e29  font:Myriad Pro 600 14/22 ls:0.28 UPPER  "Описание"
+      Rectangle 32 [RECTANGLE 145:1036]  @360,998 74×1  fill:#e11e29  opacity:0.2
+    Frame 5934 [FRAME 145:1040]  @466,973 96×22  flex:column gap:3 pad:0/0/0/0
+      Как заказать [TEXT 145:760]  @466,973 96×22  fill:#1b1b1b  font:Myriad Pro 600 14/22 ls:0.28 UPPER  "Как заказать"
+    Frame 5935 [FRAME 145:1042]  @594,973 71×22  flex:column gap:3 pad:0/0/0/0
+      Доставка [TEXT 145:761]  @594,973 71×22  fill:#1b1b1b  font:Myriad Pro 600 14/22 ls:0.28 UPPER  "Доставка"
+  Frame 5917 [FRAME 145:908]  @0,1887 1920×1208  flex:column gap:0 pad:0/0/0/0
+    Frame 5880 [FRAME 145:909]  @0,1887 1920×980  fill:#ffffff  flex:column gap:10 pad:102/360/102/360
+      Frame 5832 [FRAME 145:910]  @360,1989 1200×776  flex:row gap:52 pad:0/0/0/0
+        Часто задаваемые вопросы [TEXT 145:911]  @360,1989 341×96  fill:#1b1b1b  font:Myriad Pro 600 40/48 ls:0  "Часто задаваемые вопросы"
+        Frame 5821 [FRAME 145:912]  @753,1989 807×776  flex:column gap:12 pad:0/0/0/0
+          Frame 30 [FRAME 145:913]  @753,1989 807×76  fill:#f2f3f5  r:4  flex:row gap:10 pad:24/24/24/32
+            Сколько стоит Стол LETTA? [TEXT 145:914]  @785,2013 717×28  fill:#212121  font:Myriad Pro 600 20/28 ls:0  "Сколько стоит Стол LETTA?"
+            chevron-left [INSTANCE 145:915]  @1512,2015 24×24
+              Icon [VECTOR I145:915;1007:9371]  @1518,2024 12×6  stroke:#939599/2
+          Frame 5825 [FRAME 145:916]  @753,2077 807×76  fill:#f2f3f5  r:4  flex:row gap:10 pad:24/24/24/32
+            Есть ли скидки на Стол LETTA и его аналоги? [TEXT 145:917]  @785,2101 717×28  fill:#212121  font:Myriad Pro 600 20/28 ls:0  "Есть ли скидки на Стол LETTA и его аналоги?"
+            chevron-left [INSTANCE 145:918]  @1512,2103 24×24
+              Icon [VECTOR I145:918;1007:9371]  @1518,2112 12×6  stroke:#939599/2
+          Frame 5826 [FRAME 145:919]  @753,2165 807×76  fill:#f2f3f5  r:4  flex:row gap:10 pad:24/24/24/32
+            Какая гарантия на вашу продукцию? [TEXT 145:920]  @785,2189 717×28  fill:#212121  font:Myriad Pro 600 20/28 ls:0  "Какая гарантия на вашу продукцию?"
+            chevron-left [INSTANCE 145:921]  @1512,2191 24×24
+              Icon [VECTOR I145:921;1007:9371]  @1518,2200 12×6  stroke:#939599/2
+          Frame 5827 [FRAME 145:922]  @753,2253 807×76  fill:#f2f3f5  r:4  flex:row gap:10 pad:24/24/24/32
+            Есть ли доставка на дом? [TEXT 145:923]  @785,2277 717×28  fill:#212121  font:Myriad Pro 600 20/28 ls:0  "Есть ли доставка на дом?"
+            chevron-left [INSTANCE 145:924]  @1512,2279 24×24
+              Icon [VECTOR I145:924;1007:9371]  @1518,2288 12×6  stroke:#939599/2
+          Frame 5828 [FRAME 145:925]  @753,2341 807×248  fill:#f2f3f5  r:4  flex:row gap:10 pad:24/24/24/32
+            Frame 5825 [FRAME 145:926]  @785,2365 751×200  flex:row gap:16 pad:0/0/0/0
+              Frame 5831 [FRAME 145:927]  @785,2365 711×200  flex:column gap:16 pad:0/0/0/0
+                Изготавливаете ли вы мебель для детских садов? [TEXT 145:928]  @785,2365 711×28  fill:#212121  font:Myriad Pro 600 20/28 ls:0  "Изготавливаете ли вы мебель для детских садов?"
+                В первую очередь тем, что мы делаем мебель на заказ по индивидуальным размерам. У нас Вы можете заказать кухню по Вашему проекту, что тоже является отличительной чертой, поскольку возможности нашей фабрики позволяют находить нестандартные решения различного уровня сложности. К тому же, ассортимент нашей фабрики значительно шире, так как мы более узкоспециализированная компания и занимаемся производством именно корпусной мебели (кухни, шкафы, гардеробные, мебель для ванной комнаты, гостиной, детской и т.п.) [TEXT 145:929]  @785,2409 711×156  fill:#676767  font:Myriad Pro 400 16/26 ls:0  "В первую очередь тем, что мы делаем мебель на заказ по индивидуальным размерам. У нас Вы м"
+              chevron-left [INSTANCE 145:930]  @1512,2365 24×24
+                Icon [VECTOR I145:930;1007:9371]  @1518,2374 12×6  stroke:#e11e29/2
+          Frame 5829 [FRAME 145:931]  @753,2601 807×76  fill:#f2f3f5  r:4  flex:row gap:10 pad:24/24/24/32
+            Чем ваша мебель отличается от Икеи? [TEXT 145:932]  @785,2625 717×28  fill:#212121  font:Myriad Pro 600 20/28 ls:0  "Чем ваша мебель отличается от Икеи?"
+            chevron-left [INSTANCE 145:933]  @1512,2627 24×24
+              Icon [VECTOR I145:933;1007:9371]  @1518,2636 12×6  stroke:#939599/2
+          Frame 5830 [FRAME 145:934]  @753,2689 807×76  fill:#f2f3f5  r:4  flex:row gap:10 pad:24/24/24/32
+            Работаете ли вы в праздничные дни? [TEXT 145:935]  @785,2713 717×28  fill:#212121  font:Myriad Pro 600 20/28 ls:0  "Работаете ли вы в праздничные дни?"
+            chevron-left [INSTANCE 145:936]  @1512,2715 24×24
+              Icon [VECTOR I145:936;1007:9371]  @1518,2724 12×6  stroke:#939599/2
+        Vector 1 [VECTOR 145:937]  @360,2137 147×0  stroke:#e11e29/2
+    Frame 5926 [FRAME 281:2452]  @0,2867 1920×228  fill:#f2f3f5  flex:column gap:52 pad:52/360/52/360
+      Frame 5865 [FRAME 281:2453]  @360,2919 1200×50  flex:row gap:225 pad:0/0/0/0
+        Frame 5864 [FRAME 281:2454]  @360,2919 841×50  flex:row gap:32 pad:0/0/0/0
+          Group_48292 1 [FRAME 281:2455]  @360,2919 152×50
+            Vector [VECTOR 281:2456]  @360,2919 152×50  fill:#e11e29
+            Vector [VECTOR 281:2457]  @470.75,2930.26 23.09×26.94  fill:#ffffff
+            Vector [VECTOR 281:2458]  @446.1,2930.61 18.84×26.59  fill:#ffffff
+            Vector [VECTOR 281:2459]  @420.66,2930.61 18.84×26.59  fill:#ffffff
+            Vector [VECTOR 281:2460]  @400.42,2930.61 15.22×26.28  fill:#ffffff
+            Vector [VECTOR 281:2461]  @378.5,2930.26 15.22×26.63  fill:#ffffff
+          Frame 45 [FRAME 281:2462]  @544,2932 472×24  flex:row gap:24 pad:0/0/0/0
+            Каталог [TEXT 281:2463]  @544,2932 57×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+            Партнерам [TEXT 281:2464]  @625,2932 78×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+            Дизайнерам [TEXT 281:2465]  @727,2932 89×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+            О нас [TEXT 281:2466]  @840,2932 39×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+            Контакты [TEXT 281:2467]  @903,2932 70×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"
+        Frame 5865 [FRAME 281:2468]  @1201,2919 359×50  flex:row gap:24 pad:0/0/0/0
+          Frame 6008 [FRAME 281:2469]  @1201,2932 172×24  flex:row gap:16 pad:0/0/0/0
+            tablet-01 [INSTANCE 281:2470]  @1201,2932 24×24
+              Icon [VECTOR I281:2470;1007:10866]  @1205,2934 16×20  stroke:#1b1b1b/2
+            +7 953 577 03 04 [TEXT 281:2471]  @1241,2933 132×22  fill:#424242  font:Myriad Pro 600 18/22 ls:0  "+7 953 577 03 04"
+          Frame 4 [FRAME 281:2472]  @1397,2919 163×50  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/24/14/24
+            Стать дилером [TEXT 281:2473]  @1421,2933 115×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+      Frame 5894 [FRAME 281:2474]  @360,3021 1200×22  flex:row gap:247 pad:0/0/0/0
+        ©Все права защищены 2010-2024 [TEXT 281:2475]  @360,3024 196×16  fill:#303030  opacity:0.99  font:Roboto Flex 400 12/16 ls:0  "©Все права защищены 2010-2024"
+        Frame 5895 [FRAME 281:2476]  @556,3021 1004×22  flex:row gap:16 pad:0/0/0/0
+          Мы на маркетплейсах [TEXT 281:2477]  @1360,3024 126×16  fill:#303030  font:Roboto Flex 400 12/16 ls:0  "Мы на маркетплейсах"
+          Frame 17 [FRAME 281:2478]  @1502,3021 58×22  flex:row gap:-4 pad:0/0/0/0
+            pngimg.com - ozon_PNG3 2 [RECTANGLE 281:2479]  @1502,3021 22×22  fill:image(FILL|e17db5c5a6575a9b6a233b7eaa482eaea89898a1)  r:100
+            pngimg.com - ozon_PNG3 1 [RECTANGLE 281:2480]  @1520,3021 22×22  fill:image(FILL|f21282b1cf2744187f2f844ca1e508b507e2b29f)
+            pngimg.com - ozon_PNG3 3 [RECTANGLE 281:2481]  @1538,3021 22×22  fill:image(FILL|fdf7e22aa70464044a051589323ac112d7a93099)
+  Header [INSTANCE 281:2654]  @0,0 1920×102  fill:#ffffff  shadow:[0px 1px 6px 0px rgb(0 0 0 / 0.08)]
+    Frame 43 [FRAME I281:2654;281:2580]  @1203,26 357×50  flex:row gap:24 pad:0/0/0/0
+      Frame 6008 [FRAME I281:2654;281:2581]  @1203,32 182×38  flex:row gap:12 pad:0/0/0/0
+        Frame 6089 [FRAME I281:2654;281:2600]  @1203,32 38×38  fill:#e11e29 8%  r:100
+          tablet-01 [INSTANCE I281:2654;281:2601]  @1212,41 20×20
+            Icon [VECTOR I281:2654;281:2601;1007:10866]  @1215.33,42.67 13.33×16.67  stroke:#e11e29/2
+        +7 953 577 03 04 [TEXT I281:2654;281:2583]  @1253,40 132×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "+7 953 577 03 04"
+      Frame 4 [FRAME I281:2654;281:2584]  @1409,26 151×50  fill:#ffffff  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/18/14/18
+        Стать дилером [TEXT I281:2654;281:2585]  @1427,40 115×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+    Frame 6088 [FRAME I281:2654;281:2596]  @360,26 728×50  flex:row gap:24 pad:0/0/0/0
+      Group_48292 1 [FRAME I281:2654;281:2566]  @360,26 152×50
+        Vector [VECTOR I281:2654;281:2567]  @360,26 152×50  fill:#e11e29
+        Vector [VECTOR I281:2654;281:2568]  @470.75,37.26 23.09×26.94  fill:#ffffff
+        Vector [VECTOR I281:2654;281:2569]  @446.1,37.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR I281:2654;281:2570]  @420.66,37.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR I281:2654;281:2571]  @400.42,37.61 15.22×26.28  fill:#ffffff
+        Vector [VECTOR I281:2654;281:2572]  @378.5,37.26 15.22×26.63  fill:#ffffff
+      Frame 45 [FRAME I281:2654;281:2588]  @536,39 552×24  flex:row gap:24 pad:0/0/0/0
+        Каталог [TEXT I281:2654;281:2589]  @536,39 57×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+        Партнерам [TEXT I281:2654;281:2590]  @617,39 78×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+        Дизайнерам [TEXT I281:2654;281:2591]  @719,39 89×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+        О нас [TEXT I281:2654;281:2592]  @832,39 39×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+        Схема сборки [TEXT I281:2654;281:2593]  @895,39 99×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Схема сборки"
+        Контакты [TEXT I281:2654;281:2594]  @1018,39 70×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"

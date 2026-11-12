@@ -1,0 +1,1537 @@
+[
+  {
+    "depth": 0,
+    "id": "284:919",
+    "path": "Схемы сборки",
+    "name": "Схемы сборки",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 1080,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 1,
+    "id": "284:925",
+    "path": "Схемы сборки / Frame 5796",
+    "name": "Frame 5796",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 101,
+    "w": 1920,
+    "h": 48,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        16,
+        360,
+        16,
+        360
+      ],
+      "justify": "CENTER",
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "id": "284:926",
+    "path": "Схемы сборки / Frame 5796 / Frame 4902",
+    "name": "Frame 4902",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 117,
+    "w": 1200,
+    "h": 16,
+    "layout": {
+      "direction": "row",
+      "gap": 0,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "id": "284:927",
+    "path": "Схемы сборки / Frame 5796 / Frame 4902 / Главная",
+    "name": "Главная",
+    "type": "TEXT",
+    "visible": true,
+    "x": 360,
+    "y": 117,
+    "w": 41,
+    "h": 16,
+    "fill": "#676767",
+    "text": "Главная",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "284:928",
+    "path": "Схемы сборки / Frame 5796 / Frame 4902 / Frame 4901",
+    "name": "Frame 4901",
+    "type": "FRAME",
+    "visible": true,
+    "x": 401,
+    "y": 117,
+    "w": 22,
+    "h": 16,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        8,
+        6,
+        8,
+        6
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "id": "284:929",
+    "path": "Схемы сборки / Frame 5796 / Frame 4902 / Frame 4901 / Rectangle 22",
+    "name": "Rectangle 22",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 407,
+    "y": 125,
+    "w": 10,
+    "h": 1,
+    "fill": "#d9d9d9"
+  },
+  {
+    "depth": 3,
+    "id": "284:930",
+    "path": "Схемы сборки / Frame 5796 / Frame 4902 / Схемы сборки",
+    "name": "Схемы сборки",
+    "type": "TEXT",
+    "visible": true,
+    "x": 423,
+    "y": 117,
+    "w": 1137,
+    "h": 16,
+    "fill": "#676767",
+    "text": "Схемы сборки",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 1,
+    "id": "284:931",
+    "path": "Схемы сборки / Header",
+    "name": "Header",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 102,
+    "fill": "#ffffff",
+    "effects": [
+      "0px 1px 6px 0px rgb(0 0 0 / 0.08)"
+    ]
+  },
+  {
+    "depth": 2,
+    "id": "I284:931;281:2580",
+    "path": "Схемы сборки / Header / Frame 43",
+    "name": "Frame 43",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 26,
+    "w": 357,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I284:931;281:2581",
+    "path": "Схемы сборки / Header / Frame 43 / Frame 6008",
+    "name": "Frame 6008",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 32,
+    "w": 182,
+    "h": 38,
+    "layout": {
+      "direction": "row",
+      "gap": 12,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2600",
+    "path": "Схемы сборки / Header / Frame 43 / Frame 6008 / Frame 6089",
+    "name": "Frame 6089",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 32,
+    "w": 38,
+    "h": 38,
+    "fill": "#e11e29 8%",
+    "radius": 100
+  },
+  {
+    "depth": 5,
+    "id": "I284:931;281:2601",
+    "path": "Схемы сборки / Header / Frame 43 / Frame 6008 / Frame 6089 / tablet-01",
+    "name": "tablet-01",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1212,
+    "y": 41,
+    "w": 20,
+    "h": 20
+  },
+  {
+    "depth": 6,
+    "id": "I284:931;281:2601;1007:10866",
+    "path": "Схемы сборки / Header / Frame 43 / Frame 6008 / Frame 6089 / tablet-01 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1215.33,
+    "y": 42.67,
+    "w": 13.33,
+    "h": 16.67,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2583",
+    "path": "Схемы сборки / Header / Frame 43 / Frame 6008 / +7 953 577 03 04",
+    "name": "+7 953 577 03 04",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1253,
+    "y": 40,
+    "w": 132,
+    "h": 22,
+    "fill": "#1b1b1b",
+    "text": "+7 953 577 03 04",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I284:931;281:2584",
+    "path": "Схемы сборки / Header / Frame 43 / Frame 4",
+    "name": "Frame 4",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1409,
+    "y": 26,
+    "w": 151,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#e11e29",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        18,
+        14,
+        18
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2585",
+    "path": "Схемы сборки / Header / Frame 43 / Frame 4 / Стать дилером",
+    "name": "Стать дилером",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1427,
+    "y": 40,
+    "w": 115,
+    "h": 22,
+    "fill": "#e11e29",
+    "text": "Стать дилером",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "I284:931;281:2596",
+    "path": "Схемы сборки / Header / Frame 6088",
+    "name": "Frame 6088",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 26,
+    "w": 728,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I284:931;281:2566",
+    "path": "Схемы сборки / Header / Frame 6088 / Group_48292 1",
+    "name": "Group_48292 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 26,
+    "w": 152,
+    "h": 50
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2567",
+    "path": "Схемы сборки / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 360,
+    "y": 26,
+    "w": 152,
+    "h": 50,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2568",
+    "path": "Схемы сборки / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 470.75,
+    "y": 37.26,
+    "w": 23.09,
+    "h": 26.94,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2569",
+    "path": "Схемы сборки / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 446.1,
+    "y": 37.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2570",
+    "path": "Схемы сборки / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 420.66,
+    "y": 37.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2571",
+    "path": "Схемы сборки / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 400.42,
+    "y": 37.61,
+    "w": 15.22,
+    "h": 26.28,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2572",
+    "path": "Схемы сборки / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 378.5,
+    "y": 37.26,
+    "w": 15.22,
+    "h": 26.63,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "id": "I284:931;281:2588",
+    "path": "Схемы сборки / Header / Frame 6088 / Frame 45",
+    "name": "Frame 45",
+    "type": "FRAME",
+    "visible": true,
+    "x": 536,
+    "y": 39,
+    "w": 552,
+    "h": 24,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2589",
+    "path": "Схемы сборки / Header / Frame 6088 / Frame 45 / Каталог",
+    "name": "Каталог",
+    "type": "TEXT",
+    "visible": true,
+    "x": 536,
+    "y": 39,
+    "w": 57,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Каталог",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2590",
+    "path": "Схемы сборки / Header / Frame 6088 / Frame 45 / Партнерам",
+    "name": "Партнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 617,
+    "y": 39,
+    "w": 78,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Партнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2591",
+    "path": "Схемы сборки / Header / Frame 6088 / Frame 45 / Дизайнерам",
+    "name": "Дизайнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 719,
+    "y": 39,
+    "w": 89,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Дизайнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2592",
+    "path": "Схемы сборки / Header / Frame 6088 / Frame 45 / О нас",
+    "name": "О нас",
+    "type": "TEXT",
+    "visible": true,
+    "x": 832,
+    "y": 39,
+    "w": 39,
+    "h": 24,
+    "fill": "#424242",
+    "text": "О нас",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2593",
+    "path": "Схемы сборки / Header / Frame 6088 / Frame 45 / Схема сборки",
+    "name": "Схема сборки",
+    "type": "TEXT",
+    "visible": true,
+    "x": 895,
+    "y": 39,
+    "w": 99,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Схема сборки",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:931;281:2594",
+    "path": "Схемы сборки / Header / Frame 6088 / Frame 45 / Контакты",
+    "name": "Контакты",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1018,
+    "y": 39,
+    "w": 70,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Контакты",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 1,
+    "id": "284:932",
+    "path": "Схемы сборки / Футер",
+    "name": "Футер",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 0,
+    "y": 852,
+    "w": 1920,
+    "h": 228,
+    "fill": "#f2f3f5",
+    "layout": {
+      "direction": "column",
+      "gap": 52,
+      "padding": [
+        52,
+        360,
+        52,
+        360
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "id": "I284:932;281:2879",
+    "path": "Схемы сборки / Футер / Frame 5865",
+    "name": "Frame 5865",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 904,
+    "w": 1200,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 225,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "SPACE_BETWEEN",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I284:932;281:2880",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864",
+    "name": "Frame 5864",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 904,
+    "w": 843,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 32,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:932;281:2881",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Group_48292 1",
+    "name": "Group_48292 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 904,
+    "w": 152,
+    "h": 50
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2882",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 360,
+    "y": 904,
+    "w": 152,
+    "h": 50,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2883",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 470.75,
+    "y": 915.26,
+    "w": 23.09,
+    "h": 26.94,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2884",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 446.1,
+    "y": 915.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2885",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 420.66,
+    "y": 915.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2886",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 400.42,
+    "y": 915.61,
+    "w": 15.22,
+    "h": 26.28,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2887",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 378.5,
+    "y": 915.26,
+    "w": 15.22,
+    "h": 26.63,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "I284:932;281:2888",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Frame 45",
+    "name": "Frame 45",
+    "type": "FRAME",
+    "visible": true,
+    "x": 544,
+    "y": 917,
+    "w": 552,
+    "h": 24,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2889",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Frame 45 / Каталог",
+    "name": "Каталог",
+    "type": "TEXT",
+    "visible": true,
+    "x": 544,
+    "y": 917,
+    "w": 57,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Каталог",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2890",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Frame 45 / Партнерам",
+    "name": "Партнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 625,
+    "y": 917,
+    "w": 78,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Партнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2891",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Frame 45 / Дизайнерам",
+    "name": "Дизайнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 727,
+    "y": 917,
+    "w": 89,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Дизайнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2892",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Frame 45 / О нас",
+    "name": "О нас",
+    "type": "TEXT",
+    "visible": true,
+    "x": 840,
+    "y": 917,
+    "w": 39,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "О нас",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2924",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Frame 45 / Схема сборки",
+    "name": "Схема сборки",
+    "type": "TEXT",
+    "visible": true,
+    "x": 903,
+    "y": 917,
+    "w": 99,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Схема сборки",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2893",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 5864 / Frame 45 / Контакты",
+    "name": "Контакты",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1026,
+    "y": 917,
+    "w": 70,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Контакты",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I284:932;281:2915",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 43",
+    "name": "Frame 43",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 904,
+    "w": 357,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:932;281:2916",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 43 / Frame 6008",
+    "name": "Frame 6008",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 910,
+    "w": 182,
+    "h": 38,
+    "layout": {
+      "direction": "row",
+      "gap": 12,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2917",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 43 / Frame 6008 / Frame 6089",
+    "name": "Frame 6089",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 910,
+    "w": 38,
+    "h": 38,
+    "fill": "#e11e29 8%",
+    "radius": 100
+  },
+  {
+    "depth": 6,
+    "id": "I284:932;281:2918",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 43 / Frame 6008 / Frame 6089 / tablet-01",
+    "name": "tablet-01",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1212,
+    "y": 919,
+    "w": 20,
+    "h": 20
+  },
+  {
+    "depth": 7,
+    "id": "I284:932;281:2918;1007:10866",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 43 / Frame 6008 / Frame 6089 / tablet-01 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1215.33,
+    "y": 920.67,
+    "w": 13.33,
+    "h": 16.67,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2919",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 43 / Frame 6008 / +7 953 577 03 04",
+    "name": "+7 953 577 03 04",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1253,
+    "y": 918,
+    "w": 132,
+    "h": 22,
+    "fill": "#1b1b1b",
+    "text": "+7 953 577 03 04",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:932;281:2920",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 43 / Frame 4",
+    "name": "Frame 4",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1409,
+    "y": 904,
+    "w": 151,
+    "h": 50,
+    "fill": "#f2f3f5",
+    "stroke": "#e11e29",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        18,
+        14,
+        18
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2921",
+    "path": "Схемы сборки / Футер / Frame 5865 / Frame 43 / Frame 4 / Стать дилером",
+    "name": "Стать дилером",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1427,
+    "y": 918,
+    "w": 115,
+    "h": 22,
+    "fill": "#e11e29",
+    "text": "Стать дилером",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "I284:932;281:2900",
+    "path": "Схемы сборки / Футер / Frame 5894",
+    "name": "Frame 5894",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 1006,
+    "w": 1200,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": 247,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "SPACE_BETWEEN",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I284:932;281:2901",
+    "path": "Схемы сборки / Футер / Frame 5894 / ©Все права защищены 2010-2024",
+    "name": "©Все права защищены 2010-2024",
+    "type": "TEXT",
+    "visible": true,
+    "x": 360,
+    "y": 1009,
+    "w": 196,
+    "h": 16,
+    "fill": "#3e3e3e",
+    "opacity": 0.99,
+    "text": "©Все права защищены 2010-2024",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I284:932;281:2902",
+    "path": "Схемы сборки / Футер / Frame 5894 / Frame 5895",
+    "name": "Frame 5895",
+    "type": "FRAME",
+    "visible": true,
+    "x": 556,
+    "y": 1006,
+    "w": 1004,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "MAX",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:932;281:2903",
+    "path": "Схемы сборки / Футер / Frame 5894 / Frame 5895 / Мы на маркетплейсах",
+    "name": "Мы на маркетплейсах",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1372,
+    "y": 1009,
+    "w": 114,
+    "h": 16,
+    "fill": "#3e3e3e",
+    "text": "Мы на маркетплейсах",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I284:932;281:2904",
+    "path": "Схемы сборки / Футер / Frame 5894 / Frame 5895 / Frame 17",
+    "name": "Frame 17",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1502,
+    "y": 1006,
+    "w": 58,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": -4,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2905",
+    "path": "Схемы сборки / Футер / Frame 5894 / Frame 5895 / Frame 17 / pngimg.com - ozon_PNG3 2",
+    "name": "pngimg.com - ozon_PNG3 2",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 1502,
+    "y": 1006,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL|e17db5c5a6575a9b6a233b7eaa482eaea89898a1)",
+    "radius": 100
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2906",
+    "path": "Схемы сборки / Футер / Frame 5894 / Frame 5895 / Frame 17 / pngimg.com - ozon_PNG3 1",
+    "name": "pngimg.com - ozon_PNG3 1",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 1520,
+    "y": 1006,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL|f21282b1cf2744187f2f844ca1e508b507e2b29f)"
+  },
+  {
+    "depth": 5,
+    "id": "I284:932;281:2907",
+    "path": "Схемы сборки / Футер / Frame 5894 / Frame 5895 / Frame 17 / pngimg.com - ozon_PNG3 3",
+    "name": "pngimg.com - ozon_PNG3 3",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 1538,
+    "y": 1006,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL|fdf7e22aa70464044a051589323ac112d7a93099)"
+  },
+  {
+    "depth": 1,
+    "id": "284:934",
+    "path": "Схемы сборки / Frame 6096",
+    "name": "Frame 6096",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 165,
+    "w": 1201,
+    "h": 124,
+    "layout": {
+      "direction": "column",
+      "gap": 8,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "id": "284:935",
+    "path": "Схемы сборки / Frame 6096 / Схемы сборки",
+    "name": "Схемы сборки",
+    "type": "TEXT",
+    "visible": true,
+    "x": 360,
+    "y": 165,
+    "w": 1201,
+    "h": 38,
+    "fill": "#1b1b1b",
+    "text": "Схемы сборки",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 32,
+      "lineHeight": 38,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "284:936",
+    "path": "Схемы сборки / Frame 6096 / Продукция Мебельной компании “LETTA” поставляется в разобранном виде: пакеты с деталями мебели и отдельный пакет “Комплект фурнитуры”, в котором находится инструкция по сборке мебели. В случае порчи, утраты, невозможности прочитать – инструкцию по сборке мебели вы можете скачать на этой странице. Для этого необходимо знать артикул того модуля, который Вы собираете.",
+    "name": "Продукция Мебельной компании “LETTA” поставляется в разобранном виде: пакеты с деталями мебели и отдельный пакет “Комплект фурнитуры”, в котором находится инструкция по сборке мебели. В случае порчи, утраты, невозможности прочитать – инструкцию по сборке мебели вы можете скачать на этой странице. Для этого необходимо знать артикул того модуля, который Вы собираете.",
+    "type": "TEXT",
+    "visible": true,
+    "x": 360,
+    "y": 211,
+    "w": 1201,
+    "h": 78,
+    "fill": "#3e3e3e",
+    "text": "Продукция Мебельной компании “LETTA” поставляется в разобранном виде: пакеты с деталями мебели и отдельный пакет “Комплект фурнитуры”, в котором находится инструкция по сборке мебели. В случае порчи, утраты, невозможности прочитать – инструкцию по сборке мебели вы можете скачать на этой странице. Для этого необходимо знать артикул того модуля, который Вы собираете.",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 1,
+    "id": "284:1010",
+    "path": "Схемы сборки / Frame 6100",
+    "name": "Frame 6100",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 321,
+    "w": 708,
+    "h": 82,
+    "layout": {
+      "direction": "column",
+      "gap": 0,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "id": "284:1006",
+    "path": "Схемы сборки / Frame 6100 / Frame 6099",
+    "name": "Frame 6099",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 321,
+    "w": 708,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 8,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "284:939",
+    "path": "Схемы сборки / Frame 6100 / Frame 6099 / Frame 11",
+    "name": "Frame 11",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 321,
+    "w": 609,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#e11e29",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "284:940",
+    "path": "Схемы сборки / Frame 6100 / Frame 6099 / Frame 11 / search-md",
+    "name": "search-md",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 376,
+    "y": 336,
+    "w": 20,
+    "h": 20
+  },
+  {
+    "depth": 5,
+    "id": "I284:940;1007:10141",
+    "path": "Схемы сборки / Frame 6100 / Frame 6099 / Frame 11 / search-md / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 378.5,
+    "y": 338.5,
+    "w": 15,
+    "h": 15,
+    "stroke": "#bfbfbf",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "id": "284:941",
+    "path": "Схемы сборки / Frame 6100 / Frame 6099 / Frame 11 / Введите артикул",
+    "name": "Введите артикул",
+    "type": "TEXT",
+    "visible": true,
+    "x": 406,
+    "y": 335,
+    "w": 116,
+    "h": 22,
+    "fill": "#7d7d7d",
+    "text": "Введите артикул",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "284:942",
+    "path": "Схемы сборки / Frame 6100 / Frame 6099 / Frame 11",
+    "name": "Frame 11",
+    "type": "FRAME",
+    "visible": true,
+    "x": 977,
+    "y": 321,
+    "w": 91,
+    "h": 50,
+    "fill": "#e11e29",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        24,
+        14,
+        24
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "284:943",
+    "path": "Схемы сборки / Frame 6100 / Frame 6099 / Frame 11 / Найти",
+    "name": "Найти",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1001,
+    "y": 335,
+    "w": 43,
+    "h": 22,
+    "fill": "#ffffff",
+    "text": "Найти",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "284:1007",
+    "path": "Схемы сборки / Frame 6100 / Frame 6095",
+    "name": "Frame 6095",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 371,
+    "w": 708,
+    "h": 32,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        0,
+        0,
+        0,
+        16
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "284:1008",
+    "path": "Схемы сборки / Frame 6100 / Frame 6095 / Артикул не найден, убедитесь что ввели его корректно",
+    "name": "Артикул не найден, убедитесь что ввели его корректно",
+    "type": "TEXT",
+    "visible": true,
+    "x": 376,
+    "y": 379,
+    "w": 692,
+    "h": 16,
+    "fill": "#e11e29",
+    "text": "Артикул не найден, убедитесь что ввели его корректно",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  }
+]

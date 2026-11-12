@@ -1,0 +1,21 @@
+// @ts-check
+import withNuxt from './.nuxt/eslint.config.mjs'
+
+export default withNuxt(
+  {
+    ignores: [
+      'design/**',
+      'shared/types/api.d.ts',
+      'server/mocks/leads.log.json',
+    ],
+  },
+  {
+    rules: {
+      'vue/multi-word-component-names': 'off',
+      'vue/max-attributes-per-line': 'off',
+      'vue/singleline-html-element-content-newline': 'off',
+      'vue/multiline-html-element-content-newline': 'off',
+      '@stylistic/brace-style': ['error', '1tbs', { allowSingleLine: true }],
+    },
+  },
+)

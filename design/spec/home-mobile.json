@@ -1,0 +1,6041 @@
+[
+  {
+    "depth": 0,
+    "path": "Главная_моб",
+    "name": "Главная_моб",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 10117,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5962",
+    "name": "Frame 5962",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 92,
+    "w": 343,
+    "h": 240
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5962 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 92,
+    "w": 343,
+    "h": 240,
+    "fill": "image(FILL)",
+    "radius": 4
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5962 / Overlay+OverlayBlur",
+    "name": "Overlay+OverlayBlur",
+    "type": "FRAME",
+    "visible": true,
+    "x": 319,
+    "y": 196,
+    "w": 32,
+    "h": 32,
+    "fill": "#ffffff 40%",
+    "radius": 36,
+    "effects": [
+      "BACKGROUND_BLUR 17"
+    ]
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5962 / Overlay+OverlayBlur / Image",
+    "name": "Image",
+    "type": "FRAME",
+    "visible": true,
+    "x": 330.56,
+    "y": 207.55,
+    "w": 8.89,
+    "h": 8.89
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5962 / Overlay+OverlayBlur / Image / image",
+    "name": "image",
+    "type": "FRAME",
+    "visible": true,
+    "x": 328,
+    "y": 205,
+    "w": 14,
+    "h": 14
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5962 / Overlay+OverlayBlur / Image / image / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 332.2,
+    "y": 205.7,
+    "w": 7.3,
+    "h": 12.16,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5962 / Overlay+OverlayBlur",
+    "name": "Overlay+OverlayBlur",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 196,
+    "w": 32,
+    "h": 32,
+    "fill": "#ffffff 40%",
+    "radius": 36,
+    "effects": [
+      "BACKGROUND_BLUR 17"
+    ]
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5962 / Overlay+OverlayBlur / Image",
+    "name": "Image",
+    "type": "FRAME",
+    "visible": true,
+    "x": 35.56,
+    "y": 207.55,
+    "w": 8.89,
+    "h": 8.89
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5962 / Overlay+OverlayBlur / Image / image",
+    "name": "image",
+    "type": "FRAME",
+    "visible": true,
+    "x": 33,
+    "y": 205,
+    "w": 14,
+    "h": 14
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5962 / Overlay+OverlayBlur / Image / image / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 35.5,
+    "y": 205.7,
+    "w": 7.3,
+    "h": 12.16,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Header",
+    "name": "Header",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 76,
+    "fill": "#ffffff",
+    "effects": [
+      "0px 1px 6px 0px rgb(0 0 0 / 0.08)"
+    ]
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Header / Group_48292 1",
+    "name": "Group_48292 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 125,
+    "y": 18,
+    "w": 124,
+    "h": 40
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Header / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 125,
+    "y": 18,
+    "w": 124,
+    "h": 40,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Header / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 215.35,
+    "y": 27.01,
+    "w": 18.84,
+    "h": 21.55,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Header / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 195.24,
+    "y": 27.29,
+    "w": 15.37,
+    "h": 21.27,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Header / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 174.49,
+    "y": 27.29,
+    "w": 15.37,
+    "h": 21.27,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Header / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 157.97,
+    "y": 27.29,
+    "w": 12.41,
+    "h": 21.02,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Header / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 140.09,
+    "y": 27.01,
+    "w": 12.41,
+    "h": 21.3,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Header / menu-03",
+    "name": "menu-03",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 16,
+    "y": 26,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Header / menu-03 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 19,
+    "y": 32,
+    "w": 18,
+    "h": 12,
+    "stroke": "#1b1b1b",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Header / tablet-01",
+    "name": "tablet-01",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 335,
+    "y": 26,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Header / tablet-01 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 339,
+    "y": 28,
+    "w": 16,
+    "h": 20,
+    "stroke": "#1b1b1b",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5868",
+    "name": "Frame 5868",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 348,
+    "w": 343,
+    "h": 370,
+    "fill": "#ffffff",
+    "radius": 4,
+    "effects": [
+      "0px 2px 12px 0px rgb(0 0 0 / 0.12)"
+    ],
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5868 / Станьте партнером лидирующего мебельного бренда России!",
+    "name": "Станьте партнером лидирующего мебельного бренда России!",
+    "type": "TEXT",
+    "visible": true,
+    "x": 40,
+    "y": 372,
+    "w": 295,
+    "h": 128,
+    "fill": "#1b1b1b",
+    "text": "Станьте партнером лидирующего \nмебельного бренда России!",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 28,
+      "lineHeight": 32,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5868 / Frame 14",
+    "name": "Frame 14",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 524,
+    "w": 295,
+    "h": 170,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5868 / Frame 14 / Frame 11",
+    "name": "Frame 11",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 524,
+    "w": 295,
+    "h": 46,
+    "fill": "#ffffff",
+    "stroke": "#bfbfbf",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        12,
+        16,
+        12,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5868 / Frame 14 / Frame 11 / Ваше имя",
+    "name": "Ваше имя",
+    "type": "TEXT",
+    "visible": true,
+    "x": 56,
+    "y": 536,
+    "w": 67,
+    "h": 22,
+    "fill": "#7d7d7d",
+    "text": "Ваше имя",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5868 / Frame 14 / Frame 12",
+    "name": "Frame 12",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 586,
+    "w": 295,
+    "h": 46,
+    "fill": "#ffffff",
+    "stroke": "#bfbfbf",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        12,
+        16,
+        12,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5868 / Frame 14 / Frame 12 / Номер телефона",
+    "name": "Номер телефона",
+    "type": "TEXT",
+    "visible": true,
+    "x": 56,
+    "y": 598,
+    "w": 116,
+    "h": 22,
+    "fill": "#7d7d7d",
+    "text": "Номер телефона",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5868 / Frame 14 / Frame 13",
+    "name": "Frame 13",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 648,
+    "w": 295,
+    "h": 46,
+    "fill": "#e11e29",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        12,
+        23,
+        12,
+        23
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5868 / Frame 14 / Frame 13 / Отправить",
+    "name": "Отправить",
+    "type": "TEXT",
+    "visible": true,
+    "x": 134.5,
+    "y": 660,
+    "w": 78,
+    "h": 22,
+    "fill": "#ffffff",
+    "text": "Отправить",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5868 / Frame 14 / Frame 13 / arrow-narrow-right",
+    "name": "arrow-narrow-right",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 222.5,
+    "y": 662,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5868 / Frame 14 / Frame 13 / arrow-narrow-right / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 225.5,
+    "y": 666.5,
+    "w": 12,
+    "h": 9,
+    "stroke": "#ffffff",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5869",
+    "name": "Frame 5869",
+    "type": "FRAME",
+    "visible": true,
+    "x": -141,
+    "y": 760,
+    "w": 920.98,
+    "h": 177,
+    "layout": {
+      "direction": "row",
+      "gap": 14.39,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5869 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": -141,
+    "y": 760,
+    "w": 158.29,
+    "h": 177,
+    "fill": "image(FILL)",
+    "radius": 1.9186991453170776
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5869 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 31.68,
+    "y": 760,
+    "w": 158.29,
+    "h": 177,
+    "fill": "image(FILL)",
+    "radius": 1.9186991453170776
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5869 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 204.37,
+    "y": 760,
+    "w": 230.24,
+    "h": 177,
+    "fill": "image(FILL)",
+    "radius": 1.9186991453170776
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5869 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 449,
+    "y": 760,
+    "w": 158.29,
+    "h": 177,
+    "fill": "image(FILL)",
+    "radius": 1.9186991453170776
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5869 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 621.68,
+    "y": 760,
+    "w": 158.29,
+    "h": 177,
+    "fill": "image(FILL)",
+    "radius": 1.9186991453170776
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5871",
+    "name": "Frame 5871",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 969,
+    "w": 343,
+    "h": 756,
+    "layout": {
+      "direction": "column",
+      "gap": 52,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5871 / Frame 9",
+    "name": "Frame 9",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 969,
+    "w": 343,
+    "h": 386,
+    "layout": {
+      "direction": "column",
+      "gap": 32,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5871 / Frame 9 / Мебель LETTA - продукт с высоким спросом",
+    "name": "Мебель LETTA - продукт с высоким спросом",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 969,
+    "w": 343,
+    "h": 68,
+    "fill": "#1b1b1b",
+    "text": "Мебель LETTA - продукт \nс высоким спросом",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 28,
+      "lineHeight": 34,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5871 / Frame 9 / С уходом ИКЕИ из России вопрос обустройства дома встал очень остро. Старые, необоснованно дорогие бренды не могут удовлетворить потребность в недорогой, но качественной и практичной мебели. Поэтому мы запустили предложение для партнеров только в августе 2024 года, поэтому вы можете стать самым первым представителем в своем городе!",
+    "name": "С уходом ИКЕИ из России вопрос обустройства дома встал очень остро. Старые, необоснованно дорогие бренды не могут удовлетворить потребность в недорогой, но качественной и практичной мебели. Поэтому мы запустили предложение для партнеров только в августе 2024 года, поэтому вы можете стать самым первым представителем в своем городе!",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 1069,
+    "w": 343,
+    "h": 286,
+    "fill": "#1b1b1b",
+    "text": "С уходом ИКЕИ из России вопрос обустройства дома встал очень остро. Старые, необоснованно дорогие бренды не могут удовлетворить потребность в недорогой, но качественной и практичной мебели.\n\nПоэтому мы запустили предложение для партнеров только в августе 2024 года, поэтому вы можете стать самым первым представителем в своем городе!",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5871 / Frame 5867",
+    "name": "Frame 5867",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1407,
+    "w": 343,
+    "h": 318,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "CENTER",
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 5",
+    "name": "Frame 5",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1407,
+    "w": 343,
+    "h": 66,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 5 / ecommerce_4224850 1",
+    "name": "ecommerce_4224850 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1407,
+    "w": 42,
+    "h": 42
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 5 / ecommerce_4224850 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 16,
+    "y": 1408.31,
+    "w": 42,
+    "h": 39.38
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 5 / ecommerce_4224850 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 16,
+    "y": 1413.23,
+    "w": 42,
+    "h": 34.45,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 5 / ecommerce_4224850 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 33.31,
+    "y": 1408.31,
+    "w": 19.69,
+    "h": 9.84,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 5 / Frame 5870",
+    "name": "Frame 5870",
+    "type": "FRAME",
+    "visible": true,
+    "x": 82,
+    "y": 1407,
+    "w": 277,
+    "h": 66,
+    "layout": {
+      "direction": "column",
+      "gap": 2,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 5 / Frame 5870 / 80 000",
+    "name": "80 000",
+    "type": "TEXT",
+    "visible": true,
+    "x": 82,
+    "y": 1407,
+    "w": 277,
+    "h": 42,
+    "fill": "#1b1b1b",
+    "text": "80 000",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 34,
+      "lineHeight": 42,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 5 / Frame 5870 / Продаж мебели ежемесячно",
+    "name": "Продаж мебели ежемесячно",
+    "type": "TEXT",
+    "visible": true,
+    "x": 82,
+    "y": 1451,
+    "w": 277,
+    "h": 22,
+    "fill": "#1b1b1b",
+    "text": "Продаж мебели ежемесячно",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Rectangle 35",
+    "name": "Rectangle 35",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 1497,
+    "w": 343,
+    "h": 1,
+    "fill": "#d9d9d9"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6",
+    "name": "Frame 6",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1522,
+    "w": 343,
+    "h": 88,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6 / factory_7927935 1",
+    "name": "factory_7927935 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1522,
+    "w": 42,
+    "h": 42
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6 / factory_7927935 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 16,
+    "y": 1522,
+    "w": 42,
+    "h": 42
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6 / factory_7927935 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 22.23,
+    "y": 1551.2,
+    "w": 7.38,
+    "h": 7.38,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6 / factory_7927935 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 21.08,
+    "y": 1528.48,
+    "w": 7.39,
+    "h": 5.57,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6 / factory_7927935 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 16,
+    "y": 1522,
+    "w": 17.72,
+    "h": 17.72,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6 / factory_7927935 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 16,
+    "y": 1527.66,
+    "w": 42,
+    "h": 36.34,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6 / Frame 5870",
+    "name": "Frame 5870",
+    "type": "FRAME",
+    "visible": true,
+    "x": 82,
+    "y": 1522,
+    "w": 277,
+    "h": 88,
+    "layout": {
+      "direction": "column",
+      "gap": 2,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6 / Frame 5870 / 17 фабрик",
+    "name": "17 фабрик",
+    "type": "TEXT",
+    "visible": true,
+    "x": 82,
+    "y": 1522,
+    "w": 277,
+    "h": 42,
+    "fill": "#1b1b1b",
+    "text": "17 фабрик",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 34,
+      "lineHeight": 42,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 6 / Frame 5870 / В России: Нижний Новгород, Пенза, Брянск, Ижевск и др",
+    "name": "В России: Нижний Новгород, Пенза, Брянск, Ижевск и др",
+    "type": "TEXT",
+    "visible": true,
+    "x": 82,
+    "y": 1566,
+    "w": 277,
+    "h": 44,
+    "fill": "#1b1b1b",
+    "text": "В России: Нижний Новгород, Пенза, Брянск, Ижевск и др",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Rectangle 36",
+    "name": "Rectangle 36",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 1634,
+    "w": 343,
+    "h": 1,
+    "fill": "#d9d9d9"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7",
+    "name": "Frame 7",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1659,
+    "w": 343,
+    "h": 66,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7 / good-feedback_3594679 1",
+    "name": "good-feedback_3594679 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1659,
+    "w": 42,
+    "h": 42
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7 / good-feedback_3594679 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 16,
+    "y": 1661.88,
+    "w": 42,
+    "h": 36.24
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7 / good-feedback_3594679 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 16,
+    "y": 1661.88,
+    "w": 42,
+    "h": 36.24,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7 / good-feedback_3594679 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 30.3,
+    "y": 1666.8,
+    "w": 21,
+    "h": 2.46,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7 / good-feedback_3594679 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 38.62,
+    "y": 1671.72,
+    "w": 12.69,
+    "h": 2.46,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7 / good-feedback_3594679 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 38.62,
+    "y": 1676.64,
+    "w": 12.69,
+    "h": 2.46,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7 / Frame 5870",
+    "name": "Frame 5870",
+    "type": "FRAME",
+    "visible": true,
+    "x": 82,
+    "y": 1659,
+    "w": 277,
+    "h": 66,
+    "layout": {
+      "direction": "column",
+      "gap": 2,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7 / Frame 5870 / 500 000+",
+    "name": "500 000+",
+    "type": "TEXT",
+    "visible": true,
+    "x": 82,
+    "y": 1659,
+    "w": 277,
+    "h": 42,
+    "fill": "#1b1b1b",
+    "text": "500 000+",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 34,
+      "lineHeight": 42,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5871 / Frame 5867 / Frame 7 / Frame 5870 / Положительных отзывов покупателей",
+    "name": "Положительных отзывов покупателей",
+    "type": "TEXT",
+    "visible": true,
+    "x": 82,
+    "y": 1703,
+    "w": 277,
+    "h": 22,
+    "fill": "#1b1b1b",
+    "text": "Положительных отзывов покупателей",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5992",
+    "name": "Frame 5992",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1787,
+    "w": 343,
+    "h": 1900,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5992 / Популярные категории",
+    "name": "Популярные категории",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 1787,
+    "w": 343,
+    "h": 34,
+    "fill": "#1b1b1b",
+    "text": "Популярные категории",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 600,
+      "size": 28,
+      "lineHeight": 34,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5992 / Frame 5872",
+    "name": "Frame 5872",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1845,
+    "w": 343,
+    "h": 1842,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "CENTER",
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5875",
+    "name": "Frame 5875",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 1845,
+    "w": 343,
+    "h": 240,
+    "fill": "#f2f3f5",
+    "radius": 4
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5875 / Rectangle 25",
+    "name": "Rectangle 25",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 1845,
+    "w": 343,
+    "h": 240,
+    "fill": "image(STRETCH)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5875 / Rectangle 26",
+    "name": "Rectangle 26",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 1976,
+    "w": 343,
+    "h": 109,
+    "fill": "gradient_linear(#000000 → #000000)",
+    "opacity": 0.33
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5875 / Вешалки",
+    "name": "Вешалки",
+    "type": "TEXT",
+    "visible": true,
+    "x": 36,
+    "y": 2039,
+    "w": 81,
+    "h": 26,
+    "fill": "#ffffff",
+    "text": "Вешалки",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5876",
+    "name": "Frame 5876",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 2101,
+    "w": 343,
+    "h": 240,
+    "fill": "#f2f3f5",
+    "radius": 4
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5876 / Rectangle 25",
+    "name": "Rectangle 25",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 2101,
+    "w": 343,
+    "h": 240,
+    "fill": "image(STRETCH)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5876 / Rectangle 26",
+    "name": "Rectangle 26",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 2232,
+    "w": 343,
+    "h": 109,
+    "fill": "gradient_linear(#000000 → #000000)",
+    "opacity": 0.33
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5876 / Столы",
+    "name": "Столы",
+    "type": "TEXT",
+    "visible": true,
+    "x": 36,
+    "y": 2295,
+    "w": 57,
+    "h": 26,
+    "fill": "#ffffff",
+    "text": "Столы",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5877",
+    "name": "Frame 5877",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 2357,
+    "w": 343,
+    "h": 240,
+    "fill": "#f2f3f5",
+    "radius": 4
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5877 / Rectangle 25",
+    "name": "Rectangle 25",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 2357,
+    "w": 343,
+    "h": 240,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5877 / Rectangle 26",
+    "name": "Rectangle 26",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 2488,
+    "w": 343,
+    "h": 109,
+    "fill": "gradient_linear(#000000 → #000000)",
+    "opacity": 0.33
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5877 / Комоды и тумбы",
+    "name": "Комоды и тумбы",
+    "type": "TEXT",
+    "visible": true,
+    "x": 36,
+    "y": 2551,
+    "w": 152,
+    "h": 26,
+    "fill": "#ffffff",
+    "text": "Комоды и тумбы",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5878",
+    "name": "Frame 5878",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 2613,
+    "w": 343,
+    "h": 240,
+    "fill": "#f2f3f5",
+    "radius": 4
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5878 / Rectangle 25",
+    "name": "Rectangle 25",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 2613,
+    "w": 343,
+    "h": 240,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5878 / Rectangle 27",
+    "name": "Rectangle 27",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 2613,
+    "w": 343,
+    "h": 240,
+    "fill": "image(STRETCH)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5878 / Rectangle 26",
+    "name": "Rectangle 26",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 2744,
+    "w": 343,
+    "h": 109,
+    "fill": "gradient_linear(#000000 → #000000)",
+    "opacity": 0.33
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5878 / Стеллажи",
+    "name": "Стеллажи",
+    "type": "TEXT",
+    "visible": true,
+    "x": 36,
+    "y": 2807,
+    "w": 88,
+    "h": 26,
+    "fill": "#ffffff",
+    "text": "Стеллажи",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5879",
+    "name": "Frame 5879",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 2869,
+    "w": 343,
+    "h": 240,
+    "fill": "#f2f3f5",
+    "radius": 4
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5879 / Rectangle 25",
+    "name": "Rectangle 25",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 2869,
+    "w": 343,
+    "h": 240,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5879 / Rectangle 27",
+    "name": "Rectangle 27",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 2869,
+    "w": 343,
+    "h": 240,
+    "fill": "image(STRETCH)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5879 / Rectangle 26",
+    "name": "Rectangle 26",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3000,
+    "w": 343,
+    "h": 109,
+    "fill": "gradient_linear(#000000 → #000000)",
+    "opacity": 0.33
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5879 / Обувницы",
+    "name": "Обувницы",
+    "type": "TEXT",
+    "visible": true,
+    "x": 36,
+    "y": 3063,
+    "w": 95,
+    "h": 26,
+    "fill": "#ffffff",
+    "text": "Обувницы",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5880",
+    "name": "Frame 5880",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 3125,
+    "w": 343,
+    "h": 240,
+    "fill": "#f2f3f5",
+    "radius": 4
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5880 / Rectangle 25",
+    "name": "Rectangle 25",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3125,
+    "w": 343,
+    "h": 240,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5880 / Rectangle 27",
+    "name": "Rectangle 27",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3125,
+    "w": 343,
+    "h": 240,
+    "fill": "image(STRETCH)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5880 / Rectangle 28",
+    "name": "Rectangle 28",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3125,
+    "w": 343,
+    "h": 240,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5880 / Rectangle 26",
+    "name": "Rectangle 26",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3256,
+    "w": 343,
+    "h": 109,
+    "fill": "gradient_linear(#000000 → #000000)",
+    "opacity": 0.33
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5880 / Шкафы",
+    "name": "Шкафы",
+    "type": "TEXT",
+    "visible": true,
+    "x": 36,
+    "y": 3319,
+    "w": 67,
+    "h": 26,
+    "fill": "#ffffff",
+    "text": "Шкафы",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5881",
+    "name": "Frame 5881",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 3381,
+    "w": 343,
+    "h": 240,
+    "fill": "#f2f3f5",
+    "radius": 4
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5881 / Rectangle 25",
+    "name": "Rectangle 25",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3381,
+    "w": 343,
+    "h": 240,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5881 / Rectangle 27",
+    "name": "Rectangle 27",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3381,
+    "w": 343,
+    "h": 240,
+    "fill": "image(STRETCH)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5881 / Rectangle 28",
+    "name": "Rectangle 28",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3381,
+    "w": 343,
+    "h": 240,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5881 / Rectangle 29",
+    "name": "Rectangle 29",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3381,
+    "w": 343,
+    "h": 240,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5881 / Rectangle 26",
+    "name": "Rectangle 26",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 3512,
+    "w": 343,
+    "h": 109,
+    "fill": "gradient_linear(#000000 → #000000)",
+    "opacity": 0.33
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 5881 / Детская мебель",
+    "name": "Детская мебель",
+    "type": "TEXT",
+    "visible": true,
+    "x": 36,
+    "y": 3575,
+    "w": 143,
+    "h": 26,
+    "fill": "#ffffff",
+    "text": "Детская мебель",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 13",
+    "name": "Frame 13",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 3637,
+    "w": 343,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#7d7d7d",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        23,
+        14,
+        23
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 13 / Все категории",
+    "name": "Все категории",
+    "type": "TEXT",
+    "visible": true,
+    "x": 119.5,
+    "y": 3651,
+    "w": 108,
+    "h": 22,
+    "fill": "#1b1b1b",
+    "text": "Все категории",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 500,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 13 / arrow-narrow-right",
+    "name": "arrow-narrow-right",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 237.5,
+    "y": 3653,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5992 / Frame 5872 / Frame 13 / arrow-narrow-right / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 240.5,
+    "y": 3657.5,
+    "w": 12,
+    "h": 9,
+    "stroke": "#1b1b1b",
+    "strokeWidth": 1.6
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5964",
+    "name": "Frame 5964",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 3719,
+    "w": 343,
+    "h": 450,
+    "fill": "#ffffff",
+    "stroke": "#e11e29",
+    "strokeWidth": 2,
+    "radius": 4,
+    "effects": [
+      "0px 2px 12px 0px rgb(0 0 0 / 0.12)"
+    ],
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5964 / Frame 5981",
+    "name": "Frame 5981",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 3751,
+    "w": 279,
+    "h": 386,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982",
+    "name": "Frame 5982",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 3751,
+    "w": 279,
+    "h": 312,
+    "layout": {
+      "direction": "column",
+      "gap": 52,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979",
+    "name": "Frame 5979",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 3751,
+    "w": 279,
+    "h": 52,
+    "layout": {
+      "direction": "row",
+      "gap": 28,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1",
+    "name": "factory_6036116 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 3751,
+    "w": 52,
+    "h": 52
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 48.41,
+    "y": 3775.78,
+    "w": 22.75,
+    "h": 26.81
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 54.7,
+    "y": 3781.88,
+    "w": 10.16,
+    "h": 3.25,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 54.7,
+    "y": 3793.25,
+    "w": 10.16,
+    "h": 3.25,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 48.41,
+    "y": 3775.78,
+    "w": 22.75,
+    "h": 26.81,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 52.27,
+    "y": 3751.41,
+    "w": 15.03,
+    "h": 21.94,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 80.12,
+    "y": 3751.41,
+    "w": 8.72,
+    "h": 8.94,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 90.63,
+    "y": 3751.41,
+    "w": 8.72,
+    "h": 8.94,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 73.59,
+    "y": 3762.78,
+    "w": 26,
+    "h": 39.81,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / factory_6036116 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 79.28,
+    "y": 3785.53,
+    "w": 14.63,
+    "h": 2.44,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5979 / Собственное производство",
+    "name": "Собственное производство",
+    "type": "TEXT",
+    "visible": true,
+    "x": 128,
+    "y": 3751,
+    "w": 199,
+    "h": 52,
+    "fill": "#1b1b1b",
+    "text": "Собственное производство",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980",
+    "name": "Frame 5980",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 3855,
+    "w": 279,
+    "h": 78,
+    "layout": {
+      "direction": "row",
+      "gap": 28,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1",
+    "name": "papers_3288551 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 3855,
+    "w": 52,
+    "h": 52
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 70.75,
+    "y": 3855.41,
+    "w": 26.81,
+    "h": 26.81,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 80.5,
+    "y": 3865.16,
+    "w": 7.31,
+    "h": 7.31,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 55.31,
+    "y": 3896.03,
+    "w": 25.19,
+    "h": 2.44,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 55.31,
+    "y": 3887.91,
+    "w": 17.06,
+    "h": 2.44,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 55.31,
+    "y": 3879.78,
+    "w": 17.06,
+    "h": 2.44,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 55.31,
+    "y": 3871.66,
+    "w": 13,
+    "h": 2.44,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 55.31,
+    "y": 3863.53,
+    "w": 13,
+    "h": 2.44,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 74.81,
+    "y": 3881.58,
+    "w": 18.69,
+    "h": 9.58,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / papers_3288551 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 50.44,
+    "y": 3855.41,
+    "w": 34.94,
+    "h": 51.19,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5980 / Официально зарегистрированный товарный знак",
+    "name": "Официально зарегистрированный товарный знак",
+    "type": "TEXT",
+    "visible": true,
+    "x": 128,
+    "y": 3855,
+    "w": 199,
+    "h": 78,
+    "fill": "#1b1b1b",
+    "text": "Официально зарегистрированный товарный знак",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5981",
+    "name": "Frame 5981",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 3985,
+    "w": 279,
+    "h": 78,
+    "layout": {
+      "direction": "row",
+      "gap": 28,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5981 / bar-chart_3288602 1",
+    "name": "bar-chart_3288602 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 3985,
+    "w": 52,
+    "h": 52
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5981 / bar-chart_3288602 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 48.41,
+    "y": 4009.8,
+    "w": 17.06,
+    "h": 21.91,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5981 / bar-chart_3288602 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 65.47,
+    "y": 3997.62,
+    "w": 17.06,
+    "h": 34.1,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5981 / bar-chart_3288602 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 48.41,
+    "y": 4034.16,
+    "w": 51.19,
+    "h": 2.44,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5981 / bar-chart_3288602 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 82.53,
+    "y": 3985.41,
+    "w": 17.06,
+    "h": 46.29,
+    "fill": "#1b1b1b"
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 5982 / Frame 5981 / Брендбук и маркетинговая поддержка",
+    "name": "Брендбук и маркетинговая поддержка",
+    "type": "TEXT",
+    "visible": true,
+    "x": 128,
+    "y": 3985,
+    "w": 199,
+    "h": 78,
+    "fill": "#1b1b1b",
+    "text": "Брендбук и маркетинговая поддержка",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 13",
+    "name": "Frame 13",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 4087,
+    "w": 279,
+    "h": 50,
+    "fill": "#e11e29",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        23,
+        14,
+        23
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 13 / Стать партнером",
+    "name": "Стать партнером",
+    "type": "TEXT",
+    "visible": true,
+    "x": 112,
+    "y": 4101,
+    "w": 123,
+    "h": 22,
+    "fill": "#ffffff",
+    "text": "Стать партнером",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 13 / arrow-narrow-right",
+    "name": "arrow-narrow-right",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 245,
+    "y": 4103,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5964 / Frame 5981 / Frame 13 / arrow-narrow-right / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 248,
+    "y": 4107.5,
+    "w": 12,
+    "h": 9,
+    "stroke": "#ffffff",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5988",
+    "name": "Frame 5988",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 4201,
+    "w": 375,
+    "h": 968,
+    "fill": "#f2f3f5",
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5988 / Frame 5995",
+    "name": "Frame 5995",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 4225,
+    "w": 327,
+    "h": 854,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994",
+    "name": "Frame 5994",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 4225,
+    "w": 327,
+    "h": 130,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Что говорят покупатели о LETTA",
+    "name": "Что говорят покупатели о LETTA",
+    "type": "TEXT",
+    "visible": true,
+    "x": 24,
+    "y": 4225,
+    "w": 327,
+    "h": 68,
+    "fill": "#1b1b1b",
+    "text": "Что говорят \nпокупатели о LETTA",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 600,
+      "size": 28,
+      "lineHeight": 34,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993",
+    "name": "Frame 5993",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 4309,
+    "w": 327,
+    "h": 46,
+    "layout": {
+      "direction": "row",
+      "gap": 8,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 35",
+    "name": "Frame 35",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 4309,
+    "w": 91,
+    "h": 46,
+    "fill": "#fbfbfb",
+    "radius": 8,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        16,
+        12,
+        16,
+        12
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 35 / Frame 28",
+    "name": "Frame 28",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48.97,
+    "y": 4326,
+    "w": 41.05,
+    "h": 12,
+    "layout": {
+      "direction": "row",
+      "gap": 4,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 35 / Frame 28 / yandex 1",
+    "name": "yandex 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48.97,
+    "y": 4326,
+    "w": 41.05,
+    "h": 12
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 35 / Frame 28 / yandex 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 48.97,
+    "y": 4326.16,
+    "w": 41.05,
+    "h": 11.58,
+    "fill": "image(STRETCH)"
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 36",
+    "name": "Frame 36",
+    "type": "FRAME",
+    "visible": true,
+    "x": 123,
+    "y": 4309,
+    "w": 129,
+    "h": 46,
+    "fill": "#fbfbfb",
+    "radius": 8,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        16,
+        12,
+        16,
+        12
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 36 / Frame 28",
+    "name": "Frame 28",
+    "type": "FRAME",
+    "visible": true,
+    "x": 141.06,
+    "y": 4325,
+    "w": 92.87,
+    "h": 14,
+    "layout": {
+      "direction": "row",
+      "gap": 4,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 36 / Frame 28 / Frame",
+    "name": "Frame",
+    "type": "FRAME",
+    "visible": true,
+    "x": 141.06,
+    "y": 4325,
+    "w": 92.87,
+    "h": 14
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 36 / Frame 28 / Frame / Rectangle",
+    "name": "Rectangle",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 141.06,
+    "y": 4325,
+    "w": 92.87,
+    "h": 14,
+    "fill": "image(STRETCH)"
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 37",
+    "name": "Frame 37",
+    "type": "FRAME",
+    "visible": true,
+    "x": 260,
+    "y": 4309,
+    "w": 91,
+    "h": 46,
+    "fill": "#fbfbfb",
+    "radius": 8,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        16,
+        12,
+        16,
+        12
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 37 / Frame 28",
+    "name": "Frame 28",
+    "type": "FRAME",
+    "visible": true,
+    "x": 278.09,
+    "y": 4326,
+    "w": 54.82,
+    "h": 12,
+    "layout": {
+      "direction": "row",
+      "gap": 4,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 37 / Frame 28 / OZON_2019 1",
+    "name": "OZON_2019 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 278.09,
+    "y": 4326,
+    "w": 54.82,
+    "h": 12
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5994 / Frame 5993 / Frame 37 / Frame 28 / OZON_2019 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 278.05,
+    "y": 4326,
+    "w": 54.86,
+    "h": 12,
+    "fill": "#0069ff"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854",
+    "name": "Frame 5854",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 4371,
+    "w": 327,
+    "h": 708,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861",
+    "name": "Frame 5861",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 4387,
+    "w": 295,
+    "h": 676,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 40,
+    "y": 4387,
+    "w": 295,
+    "h": 204,
+    "fill": "image(FILL)",
+    "radius": 8
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860",
+    "name": "Frame 5860",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 4615,
+    "w": 295,
+    "h": 448,
+    "layout": {
+      "direction": "column",
+      "gap": 32,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29",
+    "name": "Frame 29",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 4615,
+    "w": 295,
+    "h": 336,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26",
+    "name": "Frame 26",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 4615,
+    "w": 295,
+    "h": 48,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 40,
+    "y": 4615,
+    "w": 48,
+    "h": 48,
+    "fill": "image(FILL)",
+    "radius": 100
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25",
+    "name": "Frame 25",
+    "type": "FRAME",
+    "visible": true,
+    "x": 112,
+    "y": 4616,
+    "w": 223,
+    "h": 46,
+    "layout": {
+      "direction": "column",
+      "gap": 4,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 9,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859",
+    "name": "Frame 5859",
+    "type": "FRAME",
+    "visible": true,
+    "x": 112,
+    "y": 4616,
+    "w": 223,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": 8,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 10,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Кирилл Х.",
+    "name": "Кирилл Х.",
+    "type": "TEXT",
+    "visible": true,
+    "x": 112,
+    "y": 4616,
+    "w": 80,
+    "h": 22,
+    "fill": "#212121",
+    "text": "Кирилл Х.",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 10,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803",
+    "name": "Frame 5803",
+    "type": "FRAME",
+    "visible": true,
+    "x": 200,
+    "y": 4616.5,
+    "w": 135,
+    "h": 21,
+    "layout": {
+      "direction": "row",
+      "gap": 6,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 11,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801",
+    "name": "Frame 5801",
+    "type": "FRAME",
+    "visible": true,
+    "x": 200,
+    "y": 4618,
+    "w": 90,
+    "h": 18,
+    "layout": {
+      "direction": "row",
+      "gap": 0,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 12,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame",
+    "name": "Frame",
+    "type": "FRAME",
+    "visible": true,
+    "x": 200,
+    "y": 4618,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 13,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 202.25,
+    "y": 4620.25,
+    "w": 13.5,
+    "h": 12.75,
+    "fill": "#fa8900"
+  },
+  {
+    "depth": 12,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame",
+    "name": "Frame",
+    "type": "FRAME",
+    "visible": true,
+    "x": 218,
+    "y": 4618,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 13,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 220.25,
+    "y": 4620.25,
+    "w": 13.5,
+    "h": 12.75,
+    "fill": "#fa8900"
+  },
+  {
+    "depth": 12,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame",
+    "name": "Frame",
+    "type": "FRAME",
+    "visible": true,
+    "x": 236,
+    "y": 4618,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 13,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 238.25,
+    "y": 4620.25,
+    "w": 13.5,
+    "h": 12.75,
+    "fill": "#fa8900"
+  },
+  {
+    "depth": 12,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame",
+    "name": "Frame",
+    "type": "FRAME",
+    "visible": true,
+    "x": 254,
+    "y": 4618,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 13,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 256.25,
+    "y": 4620.25,
+    "w": 13.5,
+    "h": 12.75,
+    "fill": "#fa8900"
+  },
+  {
+    "depth": 12,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame",
+    "name": "Frame",
+    "type": "FRAME",
+    "visible": true,
+    "x": 272,
+    "y": 4618,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 13,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / Frame 5859 / Frame 5803 / Frame 5801 / Frame / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 274.25,
+    "y": 4620.25,
+    "w": 13.5,
+    "h": 12.75,
+    "fill": "#fa8900"
+  },
+  {
+    "depth": 9,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 26 / Frame 25 / 4 августа 2024",
+    "name": "4 августа 2024",
+    "type": "TEXT",
+    "visible": true,
+    "x": 112,
+    "y": 4642,
+    "w": 223,
+    "h": 20,
+    "fill": "#212121",
+    "text": "4 августа 2024",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 5811",
+    "name": "Frame 5811",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 4687,
+    "w": 295,
+    "h": 264,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 5811 / Frame 5806",
+    "name": "Frame 5806",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 4687,
+    "w": 295,
+    "h": 264,
+    "layout": {
+      "direction": "column",
+      "gap": 8,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 9,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 5811 / Frame 5806 / Frame 27",
+    "name": "Frame 27",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 4687,
+    "w": 295,
+    "h": 264,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 10,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 29 / Frame 5811 / Frame 5806 / Frame 27 / Ну так-то тумба неплохая, но повозились немного со сборкой и фасады не вровень в итоге стоят. Присадки совпадали только с 1-й стороны. Но за свои деньги думаю товар неплохой, для тех кто часто собирает думаю трудностей не было бы). Отличный стол! Пришёл быстро, очень хорошо упакован. Никаких дефектов. Красивый, ящики хорошо закрываются и открываются. Рекомендую продавца. Рекомендую к покупке. ",
+    "name": "Ну так-то тумба неплохая, но повозились немного со сборкой и фасады не вровень в итоге стоят. Присадки совпадали только с 1-й стороны. Но за свои деньги думаю товар неплохой, для тех кто часто собирает думаю трудностей не было бы). Отличный стол! Пришёл быстро, очень хорошо упакован. Никаких дефектов. Красивый, ящики хорошо закрываются и открываются. Рекомендую продавца. Рекомендую к покупке. ",
+    "type": "TEXT",
+    "visible": true,
+    "x": 40,
+    "y": 4687,
+    "w": 295,
+    "h": 264,
+    "fill": "#212121",
+    "text": "Ну так-то тумба неплохая, но повозились немного со сборкой и фасады не вровень в итоге стоят. Присадки совпадали только с 1-й стороны. Но за свои деньги думаю товар неплохой, для тех кто часто собирает думаю трудностей не было бы). \n\nОтличный стол! Пришёл быстро, очень хорошо упакован. Никаких дефектов. Красивый, ящики хорошо закрываются и открываются. Рекомендую продавца. Рекомендую к покупке. ",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 5858",
+    "name": "Frame 5858",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 4983,
+    "w": 295,
+    "h": 80,
+    "layout": {
+      "direction": "row",
+      "gap": 8,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 5858 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 40,
+    "y": 4983,
+    "w": 67.75,
+    "h": 80,
+    "fill": "image(FILL)",
+    "stroke": "#e11e29",
+    "strokeWidth": 2,
+    "radius": 8
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 5858 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 115.75,
+    "y": 4983,
+    "w": 67.75,
+    "h": 80,
+    "fill": "image(FILL)",
+    "radius": 8
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 5858 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 191.5,
+    "y": 4983,
+    "w": 67.75,
+    "h": 80,
+    "fill": "image(FILL)",
+    "radius": 8
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5854 / Frame 5861 / Frame 5860 / Frame 5858 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 267.25,
+    "y": 4983,
+    "w": 67.75,
+    "h": 80,
+    "fill": "image(FILL)",
+    "radius": 8
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5988 / Frame 33",
+    "name": "Frame 33",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 5095,
+    "w": 327,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 15,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5988 / Frame 33 / Frame 32",
+    "name": "Frame 32",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 5095,
+    "w": 50,
+    "h": 50,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 33 / Frame 32 / arrow 1",
+    "name": "arrow 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 5095,
+    "w": 50,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#f2f3f5",
+    "strokeWidth": 2,
+    "radius": 4
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 33 / Frame 32 / arrow 1 / arrow-right",
+    "name": "arrow-right",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 40,
+    "y": 5110,
+    "w": 20,
+    "h": 20
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 33 / Frame 32 / arrow 1 / arrow-right / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 44.17,
+    "y": 5114.17,
+    "w": 11.67,
+    "h": 11.67,
+    "stroke": "#2c2c2c",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5988 / Frame 33 / Просмотрено 1 / 98",
+    "name": "Просмотрено 1 / 98",
+    "type": "TEXT",
+    "visible": true,
+    "x": 89,
+    "y": 5110,
+    "w": 197,
+    "h": 20,
+    "fill": "#000000",
+    "text": "Просмотрено 1 / 98",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 20,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5988 / Frame 33 / Frame 33",
+    "name": "Frame 33",
+    "type": "FRAME",
+    "visible": true,
+    "x": 301,
+    "y": 5095,
+    "w": 50,
+    "h": 50,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 33 / Frame 33 / arrow 1",
+    "name": "arrow 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 301,
+    "y": 5095,
+    "w": 50,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#f2f3f5",
+    "strokeWidth": 2,
+    "radius": 4
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 33 / Frame 33 / arrow 1 / arrow-right",
+    "name": "arrow-right",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 315,
+    "y": 5110,
+    "w": 20,
+    "h": 20
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 33 / Frame 33 / arrow 1 / arrow-right / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 319.17,
+    "y": 5114.17,
+    "w": 11.67,
+    "h": 11.67,
+    "stroke": "#2c2c2c",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5996",
+    "name": "Frame 5996",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 5221,
+    "w": 343,
+    "h": 266,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5996 / О нас",
+    "name": "О нас",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 5221,
+    "w": 343,
+    "h": 34,
+    "fill": "#1b1b1b",
+    "text": "О нас",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 600,
+      "size": 28,
+      "lineHeight": 34,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5996 / Мы создаем продукт, который сочетает в себе функциональность, эстетику и качество. Наша команда дизайнеров тщательно продумывает каждую деталь, чтобы покупатель радовался долгие годы. Создавая мебель, мы вдохновляемся самыми разными трендами и стилями в дизайне. Каждый ваш посетитель найдет в нашем ассортименте что-то индивидуальное для себя!",
+    "name": "Мы создаем продукт, который сочетает в себе функциональность, эстетику и качество. Наша команда дизайнеров тщательно продумывает каждую деталь, чтобы покупатель радовался долгие годы. Создавая мебель, мы вдохновляемся самыми разными трендами и стилями в дизайне. Каждый ваш посетитель найдет в нашем ассортименте что-то индивидуальное для себя!",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 5271,
+    "w": 343,
+    "h": 216,
+    "fill": "#1b1b1b",
+    "text": "Мы создаем продукт, который сочетает в себе функциональность, эстетику и качество. \nНаша команда дизайнеров тщательно продумывает каждую деталь, чтобы покупатель радовался долгие годы. Создавая мебель, мы вдохновляемся самыми разными трендами и стилями в дизайне. Каждый ваш посетитель найдет в нашем ассортименте что-то индивидуальное для себя!",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5997",
+    "name": "Frame 5997",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 5519,
+    "w": 343,
+    "h": 382,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5997 / Frame 5814",
+    "name": "Frame 5814",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 5519,
+    "w": 343,
+    "h": 322,
+    "fill": "#b2b2b2",
+    "radius": 4
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5997 / Frame 5814 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 15,
+    "y": 5519,
+    "w": 344,
+    "h": 339,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5997 / Frame 5814 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 15,
+    "y": 5519,
+    "w": 344,
+    "h": 322,
+    "fill": "gradient_linear(#000000 → #000000)",
+    "opacity": 0.5
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5997 / Frame 5814 / Frame 5818",
+    "name": "Frame 5818",
+    "type": "FRAME",
+    "visible": true,
+    "x": 108,
+    "y": 5753,
+    "w": 158,
+    "h": 56,
+    "fill": "#ffffff 40%",
+    "radius": 100,
+    "effects": [
+      "BACKGROUND_BLUR 4"
+    ],
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        16,
+        24,
+        16,
+        24
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5997 / Frame 5814 / Frame 5818 / Frame",
+    "name": "Frame",
+    "type": "FRAME",
+    "visible": true,
+    "x": 132,
+    "y": 5769,
+    "w": 20,
+    "h": 24
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5997 / Frame 5814 / Frame 5818 / Frame / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 132.5,
+    "y": 5769.74,
+    "w": 19.5,
+    "h": 22.52,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5997 / Frame 5814 / Frame 5818 / 2:20 мин",
+    "name": "2:20 мин",
+    "type": "TEXT",
+    "visible": true,
+    "x": 168,
+    "y": 5771,
+    "w": 74,
+    "h": 20,
+    "fill": "#ffffff",
+    "text": "2:20 мин",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 500,
+      "size": 18,
+      "lineHeight": 20,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5997 / Frame 5837",
+    "name": "Frame 5837",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 5851,
+    "w": 343,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5835",
+    "name": "Frame 5835",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 5851,
+    "w": 60.6,
+    "h": 50,
+    "fill": "#858585",
+    "radius": 1.6666666269302368
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5835 / image 9",
+    "name": "image 9",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 16,
+    "y": 5851,
+    "w": 105.83,
+    "h": 63.33,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5836",
+    "name": "Frame 5836",
+    "type": "FRAME",
+    "visible": true,
+    "x": 86.6,
+    "y": 5851,
+    "w": 60.6,
+    "h": 50,
+    "fill": "#858585",
+    "radius": 1.6666666269302368
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5836 / image 10",
+    "name": "image 10",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 86.52,
+    "y": 5831.42,
+    "w": 119.58,
+    "h": 89.58,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5837",
+    "name": "Frame 5837",
+    "type": "FRAME",
+    "visible": true,
+    "x": 157.2,
+    "y": 5851,
+    "w": 60.6,
+    "h": 50,
+    "fill": "#858585",
+    "radius": 1.6666666269302368
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5837 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 157.2,
+    "y": 5851,
+    "w": 76.67,
+    "h": 50,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5840",
+    "name": "Frame 5840",
+    "type": "FRAME",
+    "visible": true,
+    "x": 227.8,
+    "y": 5851,
+    "w": 60.6,
+    "h": 50,
+    "fill": "#858585",
+    "radius": 1.6666666269302368
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5840 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 227.59,
+    "y": 5851,
+    "w": 76.67,
+    "h": 50,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5838",
+    "name": "Frame 5838",
+    "type": "FRAME",
+    "visible": true,
+    "x": 298.4,
+    "y": 5851,
+    "w": 60.6,
+    "h": 50,
+    "fill": "#858585",
+    "radius": 1.6666666269302368
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5997 / Frame 5837 / Frame 5838 / image",
+    "name": "image",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 298.15,
+    "y": 5847.25,
+    "w": 115.83,
+    "h": 67.08,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 5988",
+    "name": "Frame 5988",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 5953,
+    "w": 375,
+    "h": 1204,
+    "fill": "#f2f3f5",
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 5988 / Frame 5995",
+    "name": "Frame 5995",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 5977,
+    "w": 327,
+    "h": 1156,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Почему мебель стоит заказать в «LETTA»?",
+    "name": "Почему мебель стоит заказать в «LETTA»?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 24,
+    "y": 5977,
+    "w": 327,
+    "h": 68,
+    "fill": "#1b1b1b",
+    "text": "Почему мебель стоит заказать в «LETTA»?",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 600,
+      "size": 28,
+      "lineHeight": 34,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821",
+    "name": "Frame 5821",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 6061,
+    "w": 327,
+    "h": 1072,
+    "layout": {
+      "direction": "column",
+      "gap": 12,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 30",
+    "name": "Frame 30",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 6061,
+    "w": 327,
+    "h": 88,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 30 / Где можно купить продукцию вашего производства?",
+    "name": "Где можно купить продукцию вашего производства?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 40,
+    "y": 6077,
+    "w": 255,
+    "h": 56,
+    "fill": "#212121",
+    "text": "Где можно купить продукцию вашего производства?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 30 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 311,
+    "y": 6093,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 30 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 317,
+    "y": 6102,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5825",
+    "name": "Frame 5825",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 6161,
+    "w": 327,
+    "h": 88,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5825 / Работаете ли вы в праздничные дни?",
+    "name": "Работаете ли вы в праздничные дни?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 40,
+    "y": 6177,
+    "w": 255,
+    "h": 56,
+    "fill": "#212121",
+    "text": "Работаете ли вы в праздничные дни?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5825 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 311,
+    "y": 6193,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5825 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 317,
+    "y": 6202,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5826",
+    "name": "Frame 5826",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 6261,
+    "w": 327,
+    "h": 88,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5826 / Изготавливаете ли вы мебель из материала заказчика?",
+    "name": "Изготавливаете ли вы мебель из материала заказчика?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 40,
+    "y": 6277,
+    "w": 255,
+    "h": 56,
+    "fill": "#212121",
+    "text": "Изготавливаете ли вы мебель из материала заказчика?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5826 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 311,
+    "y": 6293,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5826 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 317,
+    "y": 6302,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5827",
+    "name": "Frame 5827",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 6361,
+    "w": 327,
+    "h": 88,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5827 / Занимаетесь ли вы нестандартными заказами?",
+    "name": "Занимаетесь ли вы нестандартными заказами?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 40,
+    "y": 6377,
+    "w": 255,
+    "h": 56,
+    "fill": "#212121",
+    "text": "Занимаетесь ли вы нестандартными заказами?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5827 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 311,
+    "y": 6393,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5827 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 317,
+    "y": 6402,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5828",
+    "name": "Frame 5828",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 6461,
+    "w": 327,
+    "h": 572,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5828 / Frame 5825",
+    "name": "Frame 5825",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 6477,
+    "w": 295,
+    "h": 540,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "MAX",
+      "align": null
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5828 / Frame 5825 / Frame 5831",
+    "name": "Frame 5831",
+    "type": "FRAME",
+    "visible": true,
+    "x": 40,
+    "y": 6477,
+    "w": 255,
+    "h": 540,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "CENTER",
+      "align": null
+    }
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5828 / Frame 5825 / Frame 5831 / Изготавливаете ли вы мебель для детских садов?",
+    "name": "Изготавливаете ли вы мебель для детских садов?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 40,
+    "y": 6477,
+    "w": 255,
+    "h": 56,
+    "fill": "#212121",
+    "text": "Изготавливаете ли вы мебель для детских садов?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5828 / Frame 5825 / Frame 5831 / В первую очередь тем, что мы делаем мебель на заказ по индивидуальным размерам. У нас Вы можете заказать кухню по Вашему проекту, что тоже является отличительной чертой, поскольку возможности нашей фабрики позволяют находить нестандартные решения различного уровня сложности. К тому же, ассортимент нашей фабрики значительно шире, так как мы более узкоспециализированная компания и занимаемся производством именно корпусной мебели (кухни, шкафы, гардеробные, мебель для ванной комнаты, гостиной, детской и т.п.)",
+    "name": "В первую очередь тем, что мы делаем мебель на заказ по индивидуальным размерам. У нас Вы можете заказать кухню по Вашему проекту, что тоже является отличительной чертой, поскольку возможности нашей фабрики позволяют находить нестандартные решения различного уровня сложности. К тому же, ассортимент нашей фабрики значительно шире, так как мы более узкоспециализированная компания и занимаемся производством именно корпусной мебели (кухни, шкафы, гардеробные, мебель для ванной комнаты, гостиной, детской и т.п.)",
+    "type": "TEXT",
+    "visible": true,
+    "x": 40,
+    "y": 6549,
+    "w": 255,
+    "h": 468,
+    "fill": "#676767",
+    "text": "В первую очередь тем, что мы делаем мебель на заказ по индивидуальным размерам. У нас Вы можете заказать кухню по Вашему проекту, что тоже является отличительной чертой, поскольку возможности нашей фабрики позволяют находить нестандартные решения различного уровня сложности. К тому же, ассортимент нашей фабрики значительно шире, так как мы более узкоспециализированная компания и занимаемся производством именно корпусной мебели (кухни, шкафы, гардеробные, мебель для ванной комнаты, гостиной, детской и т.п.)",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5828 / Frame 5825 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 311,
+    "y": 6477,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5828 / Frame 5825 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 317,
+    "y": 6486,
+    "w": 12,
+    "h": 6,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5829",
+    "name": "Frame 5829",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 7045,
+    "w": 327,
+    "h": 88,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5829 / Чем ваша мебель отличается от Икеи?",
+    "name": "Чем ваша мебель отличается от Икеи?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 40,
+    "y": 7061,
+    "w": 255,
+    "h": 56,
+    "fill": "#212121",
+    "text": "Чем ваша мебель отличается от Икеи?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5829 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 311,
+    "y": 7077,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 5988 / Frame 5995 / Frame 5821 / Frame 5829 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 317,
+    "y": 7086,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Frame 6003",
+    "name": "Frame 6003",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 8230,
+    "w": 375,
+    "h": 1887,
+    "layout": {
+      "direction": "column",
+      "gap": 52,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 6003 / Frame 5819",
+    "name": "Frame 5819",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 8230,
+    "w": 375,
+    "h": 1169,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        16,
+        0,
+        16
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 6003 / Frame 5819 / Добро пожаловать в интернет-магазин LETTA — надежный поставщик качественной мебели!",
+    "name": "Добро пожаловать в интернет-магазин LETTA — надежный поставщик качественной мебели!",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 8230,
+    "w": 343,
+    "h": 78,
+    "fill": "#1b1b1b",
+    "text": "Добро пожаловать в интернет-магазин LETTA — надежный поставщик качественной мебели!",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 6003 / Frame 5819 / Если вы ищете мебель для вашего дома, у нас вы найдете все необходимое. Мы предлагаем широкий ассортимент корпусной мебели, диваны, современные модульные гостиные, спальни и прихожие. Задаетесь вопросом, где купить диван по выгодной цене? В LETTA вы найдете разнообразные модели, которые удовлетворят ваши потребности и бюджет. Наши квалифицированные консультанты помогут вам подобрать идеальный диван, который станет любимым местом для отдыха. Если вам нужна корпусная мебель — новый стол или стулья по доступной цене, то мы предлагаем широкий выбор моделей для любого интерьера. Наш ассортимент включает столы и стулья различных стилей и размеров, идеально подходящие для вашего дома. Также у нас вы можете купить комод и шкаф недорого. Мы предлагаем мебель, которая сочетает в себе стильный дизайн и функциональность, позволяя вам создать уютное и удобное пространство. Не забывайте о качественных матрасах от ведущих производителей, которые обеспечат вам здоровый и комфортный сон.",
+    "name": "Если вы ищете мебель для вашего дома, у нас вы найдете все необходимое. Мы предлагаем широкий ассортимент корпусной мебели, диваны, современные модульные гостиные, спальни и прихожие. Задаетесь вопросом, где купить диван по выгодной цене? В LETTA вы найдете разнообразные модели, которые удовлетворят ваши потребности и бюджет. Наши квалифицированные консультанты помогут вам подобрать идеальный диван, который станет любимым местом для отдыха. Если вам нужна корпусная мебель — новый стол или стулья по доступной цене, то мы предлагаем широкий выбор моделей для любого интерьера. Наш ассортимент включает столы и стулья различных стилей и размеров, идеально подходящие для вашего дома. Также у нас вы можете купить комод и шкаф недорого. Мы предлагаем мебель, которая сочетает в себе стильный дизайн и функциональность, позволяя вам создать уютное и удобное пространство. Не забывайте о качественных матрасах от ведущих производителей, которые обеспечат вам здоровый и комфортный сон.",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 8332,
+    "w": 343,
+    "h": 616,
+    "fill": "#676767",
+    "text": "Если вы ищете мебель для вашего дома, у нас вы найдете все необходимое. Мы предлагаем широкий ассортимент корпусной мебели, диваны, современные модульные гостиные, спальни и прихожие.\n\nЗадаетесь вопросом, где купить диван по выгодной цене? В LETTA вы найдете разнообразные модели, которые удовлетворят ваши потребности и бюджет. Наши квалифицированные консультанты помогут вам подобрать идеальный диван, который станет любимым местом для отдыха.\n\nЕсли вам нужна корпусная мебель — новый стол или стулья по доступной цене, то мы предлагаем широкий выбор моделей для любого интерьера. Наш ассортимент включает столы и стулья различных стилей и размеров, идеально подходящие для вашего дома. Также у нас вы можете купить комод и шкаф недорого. Мы предлагаем мебель, которая сочетает в себе стильный дизайн и функциональность, позволяя вам создать уютное и удобное пространство.\n\nНе забывайте о качественных матрасах от ведущих производителей, которые обеспечат вам здоровый и комфортный сон.",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 6003 / Frame 5819 / Frame 5850",
+    "name": "Frame 5850",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 8972,
+    "w": 343,
+    "h": 427,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Frame 5819 / Frame 5850 / Модульные и готовые спальни для уютного сна",
+    "name": "Модульные и готовые спальни для уютного сна",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 8972,
+    "w": 343,
+    "h": 52,
+    "fill": "#1b1b1b",
+    "text": "Модульные и готовые спальни для уютного сна",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Frame 5819 / Frame 5850 / Если вы ищете готовые спальни или модульные варианты, у нас есть множество стильных решений, которые превратят вашу спальню в оазис умиротворения. Наши модульные спальни позволяют создать индивидуальный дизайн, который идеально впишется в ваше пространство. А готовые спальни станут прекрасным выбором для тех, кто ценит практичность и хочет закончить обновление интерьера, как можно скорее. Какую бы мебель вы не искали, уверены, что вы найдете ее в LETTA. Приходите в наши магазины или закажите онлайн — мы с радостью поможем вам с выбором!",
+    "name": "Если вы ищете готовые спальни или модульные варианты, у нас есть множество стильных решений, которые превратят вашу спальню в оазис умиротворения. Наши модульные спальни позволяют создать индивидуальный дизайн, который идеально впишется в ваше пространство. А готовые спальни станут прекрасным выбором для тех, кто ценит практичность и хочет закончить обновление интерьера, как можно скорее. Какую бы мебель вы не искали, уверены, что вы найдете ее в LETTA. Приходите в наши магазины или закажите онлайн — мы с радостью поможем вам с выбором!",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 9048,
+    "w": 343,
+    "h": 351,
+    "fill": "#676767",
+    "text": "Если вы ищете готовые спальни или модульные варианты, у нас есть множество стильных решений, которые превратят вашу спальню в оазис умиротворения. Наши модульные спальни позволяют создать индивидуальный дизайн, который идеально впишется в ваше пространство. А готовые спальни станут прекрасным выбором для тех, кто ценит практичность и хочет закончить обновление интерьера, как можно скорее.\n\nКакую бы мебель вы не искали, уверены, что вы найдете ее в LETTA. Приходите в наши магазины или закажите онлайн — мы с радостью поможем вам с выбором!\n",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Frame 6003 / Футер",
+    "name": "Футер",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 9451,
+    "w": 375,
+    "h": 666,
+    "fill": "#f2f3f5",
+    "layout": {
+      "direction": "column",
+      "gap": 52,
+      "padding": [
+        52,
+        24,
+        52,
+        24
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 6003 / Футер / Group_48292 1",
+    "name": "Group_48292 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 111.5,
+    "y": 9503,
+    "w": 152,
+    "h": 50
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 111.5,
+    "y": 9503,
+    "w": 152,
+    "h": 50,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 222.25,
+    "y": 9514.26,
+    "w": 23.09,
+    "h": 26.94,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 197.6,
+    "y": 9514.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 172.16,
+    "y": 9514.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 151.92,
+    "y": 9514.61,
+    "w": 15.22,
+    "h": 26.28,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 130,
+    "y": 9514.26,
+    "w": 15.22,
+    "h": 26.63,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 45",
+    "name": "Frame 45",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 9605,
+    "w": 327,
+    "h": 184,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "CENTER",
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 45 / Каталог",
+    "name": "Каталог",
+    "type": "TEXT",
+    "visible": true,
+    "x": 24,
+    "y": 9605,
+    "w": 327,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Каталог",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 45 / Партнерам",
+    "name": "Партнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 24,
+    "y": 9645,
+    "w": 327,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Партнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 45 / Дизайнерам",
+    "name": "Дизайнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 24,
+    "y": 9685,
+    "w": 327,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Дизайнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 45 / О нас",
+    "name": "О нас",
+    "type": "TEXT",
+    "visible": true,
+    "x": 24,
+    "y": 9725,
+    "w": 327,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "О нас",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 45 / Контакты",
+    "name": "Контакты",
+    "type": "TEXT",
+    "visible": true,
+    "x": 24,
+    "y": 9765,
+    "w": 327,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Контакты",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001",
+    "name": "Frame 6001",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 9841,
+    "w": 327,
+    "h": 156,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 6000",
+    "name": "Frame 6000",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 9841,
+    "w": 327,
+    "h": 52,
+    "layout": {
+      "direction": "column",
+      "gap": 8,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 6000 / Frame 6002",
+    "name": "Frame 6002",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 9841,
+    "w": 327,
+    "h": 28,
+    "layout": {
+      "direction": "row",
+      "gap": 8,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 6000 / Frame 6002 / tablet-01",
+    "name": "tablet-01",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 91.5,
+    "y": 9844,
+    "w": 22,
+    "h": 22
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 6000 / Frame 6002 / tablet-01 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 95.17,
+    "y": 9845.83,
+    "w": 14.67,
+    "h": 18.33,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 6000 / Frame 6002 / +7 953 577 03 04",
+    "name": "+7 953 577 03 04",
+    "type": "TEXT",
+    "visible": true,
+    "x": 121.5,
+    "y": 9841,
+    "w": 162,
+    "h": 28,
+    "fill": "#1b1b1b",
+    "text": "+7 953 577 03 04",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 22,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 6000 / Ежедневно с 10:00 до 22:00",
+    "name": "Ежедневно с 10:00 до 22:00",
+    "type": "TEXT",
+    "visible": true,
+    "x": 24,
+    "y": 9877,
+    "w": 327,
+    "h": 16,
+    "fill": "#3e3e3e",
+    "text": "Ежедневно с 10:00 до 22:00",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 4",
+    "name": "Frame 4",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 9909,
+    "w": 279,
+    "h": 50,
+    "fill": "#f2f3f5",
+    "stroke": "#e11e29",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        24,
+        14,
+        24
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 4 / Стать дилером",
+    "name": "Стать дилером",
+    "type": "TEXT",
+    "visible": true,
+    "x": 72,
+    "y": 9923,
+    "w": 231,
+    "h": 22,
+    "fill": "#e11e29",
+    "text": "Стать дилером",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 5998",
+    "name": "Frame 5998",
+    "type": "FRAME",
+    "visible": true,
+    "x": 24,
+    "y": 9975,
+    "w": 327,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 5998 / Мы на маркетплейсах",
+    "name": "Мы на маркетплейсах",
+    "type": "TEXT",
+    "visible": true,
+    "x": 87.5,
+    "y": 9978,
+    "w": 126,
+    "h": 16,
+    "fill": "#1b1b1b",
+    "text": "Мы на маркетплейсах",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 5998 / Frame 17",
+    "name": "Frame 17",
+    "type": "FRAME",
+    "visible": true,
+    "x": 229.5,
+    "y": 9975,
+    "w": 58,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": -4,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 5998 / Frame 17 / pngimg.com - ozon_PNG3 2",
+    "name": "pngimg.com - ozon_PNG3 2",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 229.5,
+    "y": 9975,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL)",
+    "radius": 100
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 5998 / Frame 17 / pngimg.com - ozon_PNG3 1",
+    "name": "pngimg.com - ozon_PNG3 1",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 247.5,
+    "y": 9975,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Frame 6003 / Футер / Frame 6001 / Frame 5998 / Frame 17 / pngimg.com - ozon_PNG3 3",
+    "name": "pngimg.com - ozon_PNG3 3",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 265.5,
+    "y": 9975,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Frame 6003 / Футер / ©Все права защищены 2010-2024",
+    "name": "©Все права защищены 2010-2024",
+    "type": "TEXT",
+    "visible": true,
+    "x": 24,
+    "y": 10049,
+    "w": 327,
+    "h": 16,
+    "fill": "#3e3e3e",
+    "opacity": 0.99,
+    "text": "©Все права защищены 2010-2024",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "CENTER",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 1,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем:",
+    "name": "Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем:",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 7209,
+    "w": 375,
+    "h": 969,
+    "fill": "#000000"
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / grunge-border-old-retro-blank 1",
+    "name": "grunge-border-old-retro-blank 1",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": -1,
+    "y": 7209,
+    "w": 376,
+    "h": 969,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Vector 2",
+    "name": "Vector 2",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 307,
+    "y": 7394,
+    "w": 36.6,
+    "h": 56.81,
+    "stroke": "#ffffff",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5881",
+    "name": "Frame 5881",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 7209,
+    "w": 375,
+    "h": 808,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        102,
+        360,
+        102,
+        360
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5996",
+    "name": "Frame 5996",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 7236,
+    "w": 343,
+    "h": 278,
+    "layout": {
+      "direction": "column",
+      "gap": 32,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5996 / Frame 6004",
+    "name": "Frame 6004",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 7236,
+    "w": 343,
+    "h": 200,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5996 / Frame 6004 / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем:",
+    "name": "Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем:",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 7236,
+    "w": 343,
+    "h": 136,
+    "fill": "#ffffff",
+    "text": "Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем:",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 600,
+      "size": 28,
+      "lineHeight": 34,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5996 / Frame 6004 / Специально для своих партнеров были созданы максимально выгодные условия.",
+    "name": "Специально для своих партнеров были созданы максимально выгодные условия.",
+    "type": "TEXT",
+    "visible": true,
+    "x": 16,
+    "y": 7388,
+    "w": 343,
+    "h": 48,
+    "fill": "#ffffff",
+    "text": "Специально для своих партнеров были \nсозданы максимально выгодные условия.",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5996 / Frame 13",
+    "name": "Frame 13",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 7468,
+    "w": 343,
+    "h": 46,
+    "fill": "#e11e29",
+    "radius": 2,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        12,
+        23,
+        12,
+        23
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5996 / Frame 13 / Получить оптовый прайс-лист",
+    "name": "Получить оптовый прайс-лист",
+    "type": "TEXT",
+    "visible": true,
+    "x": 60,
+    "y": 7480,
+    "w": 227,
+    "h": 22,
+    "fill": "#ffffff",
+    "text": "Получить оптовый прайс-лист",
+    "font": {
+      "family": "Roboto Flex",
+      "weight": 500,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5996 / Frame 13 / arrow-narrow-right",
+    "name": "arrow-narrow-right",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 297,
+    "y": 7482,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5996 / Frame 13 / arrow-narrow-right / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 300,
+    "y": 7486.5,
+    "w": 12,
+    "h": 9,
+    "stroke": "#ffffff",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 2,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891",
+    "name": "Frame 5891",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 7538,
+    "w": 343,
+    "h": 624,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "CENTER",
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20",
+    "name": "Frame 20",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 7538,
+    "w": 343,
+    "h": 198,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847",
+    "name": "Frame 5847",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 7570,
+    "w": 279,
+    "h": 134,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006",
+    "name": "Frame 6006",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 7570,
+    "w": 279,
+    "h": 52,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1",
+    "name": "group_681494 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 7570,
+    "w": 52,
+    "h": 52
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 88.47,
+    "y": 7597.76,
+    "w": 11.53,
+    "h": 20.3
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 88.47,
+    "y": 7597.76,
+    "w": 11.53,
+    "h": 20.3
+  },
+  {
+    "depth": 9,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 88.47,
+    "y": 7597.76,
+    "w": 11.53,
+    "h": 20.3,
+    "fill": "#e11e29",
+    "opacity": 0.5
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 48,
+    "y": 7597.76,
+    "w": 11.53,
+    "h": 20.3
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 48,
+    "y": 7597.76,
+    "w": 11.53,
+    "h": 20.3
+  },
+  {
+    "depth": 9,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 48,
+    "y": 7597.76,
+    "w": 11.53,
+    "h": 20.3,
+    "fill": "#e11e29",
+    "opacity": 0.5
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 61.9,
+    "y": 7593.85,
+    "w": 24.21,
+    "h": 24.21
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 61.9,
+    "y": 7593.85,
+    "w": 24.21,
+    "h": 24.21
+  },
+  {
+    "depth": 9,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 61.9,
+    "y": 7593.85,
+    "w": 24.21,
+    "h": 24.21,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 64.97,
+    "y": 7573.95,
+    "w": 18.06,
+    "h": 18.06
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 64.97,
+    "y": 7573.95,
+    "w": 18.06,
+    "h": 18.06
+  },
+  {
+    "depth": 9,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 64.97,
+    "y": 7573.95,
+    "w": 18.06,
+    "h": 18.06,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 51.4,
+    "y": 7582.36,
+    "w": 13.5,
+    "h": 13.5
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 51.4,
+    "y": 7582.36,
+    "w": 13.5,
+    "h": 13.5
+  },
+  {
+    "depth": 9,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 51.4,
+    "y": 7582.36,
+    "w": 13.5,
+    "h": 13.5,
+    "fill": "#e11e29",
+    "opacity": 0.5
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 83.1,
+    "y": 7582.36,
+    "w": 13.5,
+    "h": 13.5
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 83.1,
+    "y": 7582.36,
+    "w": 13.5,
+    "h": 13.5
+  },
+  {
+    "depth": 9,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / group_681494 1 / Group / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 83.1,
+    "y": 7582.36,
+    "w": 13.5,
+    "h": 13.5,
+    "fill": "#e11e29",
+    "opacity": 0.5
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6006 / Персональный подход",
+    "name": "Персональный подход",
+    "type": "TEXT",
+    "visible": true,
+    "x": 124,
+    "y": 7570,
+    "w": 203,
+    "h": 52,
+    "fill": "#1b1b1b",
+    "text": "Персональный \nподход",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 22,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уникальные условия",
+    "name": "Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уникальные условия",
+    "type": "TEXT",
+    "visible": true,
+    "x": 48,
+    "y": 7638,
+    "w": 279,
+    "h": 66,
+    "fill": "#676767",
+    "text": "Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уникальные условия",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20",
+    "name": "Frame 20",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 7752,
+    "w": 343,
+    "h": 212,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        24,
+        32,
+        24,
+        32
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847",
+    "name": "Frame 5847",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 7776,
+    "w": 279,
+    "h": 164,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6005",
+    "name": "Frame 6005",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 7776,
+    "w": 279,
+    "h": 52,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6005 / cart_11542073 1",
+    "name": "cart_11542073 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 7776,
+    "w": 52,
+    "h": 52
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6005 / cart_11542073 1 / Group",
+    "name": "Group",
+    "type": "GROUP",
+    "visible": true,
+    "x": 48.88,
+    "y": 7776,
+    "w": 50.28,
+    "h": 52
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6005 / cart_11542073 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 48.88,
+    "y": 7776,
+    "w": 50.28,
+    "h": 43.28,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6005 / cart_11542073 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 68.67,
+    "y": 7821.77,
+    "w": 5.9,
+    "h": 6.23,
+    "fill": "#e11e29",
+    "opacity": 0.5
+  },
+  {
+    "depth": 8,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6005 / cart_11542073 1 / Group / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 83.42,
+    "y": 7821.77,
+    "w": 5.9,
+    "h": 6.23,
+    "fill": "#e11e29",
+    "opacity": 0.5
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6005 / Ходовые товары всегда в наличии",
+    "name": "Ходовые товары всегда в наличии",
+    "type": "TEXT",
+    "visible": true,
+    "x": 124,
+    "y": 7776,
+    "w": 203,
+    "h": 52,
+    "fill": "#1b1b1b",
+    "text": "Ходовые товары \nвсегда в наличии",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 22,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Несколько фабрик и оптимизация хранения готовых изделий позволяют нам оперативно отгружать любые заказы ",
+    "name": "Несколько фабрик и оптимизация хранения готовых изделий позволяют нам оперативно отгружать любые заказы ",
+    "type": "TEXT",
+    "visible": true,
+    "x": 48,
+    "y": 7852,
+    "w": 279,
+    "h": 88,
+    "fill": "#676767",
+    "text": "Несколько фабрик и оптимизация хранения готовых изделий позволяют нам оперативно отгружать любые заказы ",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20",
+    "name": "Frame 20",
+    "type": "FRAME",
+    "visible": true,
+    "x": 16,
+    "y": 7980,
+    "w": 343,
+    "h": 182,
+    "fill": "#ffffff",
+    "radius": 4,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        24,
+        32,
+        24,
+        32
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847",
+    "name": "Frame 5847",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 8004,
+    "w": 279,
+    "h": 134,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6007",
+    "name": "Frame 6007",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 8004,
+    "w": 279,
+    "h": 52,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6007 / cart_11542073 1",
+    "name": "cart_11542073 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 48,
+    "y": 8004,
+    "w": 52,
+    "h": 52
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6007 / cart_11542073 1 / deal_4415928 1 (Traced)",
+    "name": "deal_4415928 1 (Traced)",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 49,
+    "y": 8010,
+    "w": 51,
+    "h": 41,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 7,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6007 / cart_11542073 1 / deal_4415928 1 (Traced)",
+    "name": "deal_4415928 1 (Traced)",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 48,
+    "y": 8008,
+    "w": 50,
+    "h": 42,
+    "fill": "#e11e29",
+    "opacity": 0.5
+  },
+  {
+    "depth": 6,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Frame 6007 / Поддерживаем партнеров",
+    "name": "Поддерживаем партнеров",
+    "type": "TEXT",
+    "visible": true,
+    "x": 124,
+    "y": 8004,
+    "w": 203,
+    "h": 52,
+    "fill": "#1b1b1b",
+    "text": "Поддерживаем \nпартнеров",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 22,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "path": "Главная_моб / Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: / Frame 5891 / Frame 20 / Frame 5847 / Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уникальные условия",
+    "name": "Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уникальные условия",
+    "type": "TEXT",
+    "visible": true,
+    "x": 48,
+    "y": 8072,
+    "w": 279,
+    "h": 66,
+    "fill": "#676767",
+    "text": "Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уникальные условия",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  }
+]

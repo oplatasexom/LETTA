@@ -1,0 +1,251 @@
+Доставка и оплата [FRAME 274:577]  @0,0 1920×2583  fill:#ffffff
+  card-pattern-2 1 [FRAME 274:1080]  @152,235 1719×896
+    Vector [VECTOR 274:1081]  @1511.64,411.97 7.57×7.33  fill:#f2f3f5
+    Vector [VECTOR 274:1082]  @1174.4,514.05 10.46×11.47  fill:#f2f3f5
+    Vector [VECTOR 274:1083]  @1161.78,529.32 9.28×8.94  fill:#f2f3f5
+    Vector [VECTOR 274:1084]  @1321.56,468.53 11.36×8.04  fill:#f2f3f5
+    Vector [VECTOR 274:1085]  @1350.2,447.71 7.34×11.59  fill:#f2f3f5
+    Vector [VECTOR 274:1086]  @1360.14,449.83 21.54×17.98  fill:#f2f3f5
+    Vector [VECTOR 274:1087]  @1363.69,389.73 30.77×20.11  fill:#f2f3f5
+    Vector [VECTOR 274:1088]  @1353.99,367.01 5.91×6.15  fill:#f2f3f5
+    Vector [VECTOR 274:1089]  @1312.8,405.82 45.68×42.36  fill:#f2f3f5
+    Vector [VECTOR 274:1090]  @1302.38,432.8 10.65×13.02  fill:#f2f3f5
+    Vector [VECTOR 274:1091]  @1149.72,418.72 438.61×483.94  fill:#f2f3f5
+    Vector [VECTOR 274:1092]  @1576.4,260.03 22.07×32.94  fill:#f2f3f5
+    Vector [VECTOR 274:1093]  @1548.49,236.42 223.95×267.87  fill:#f2f3f5
+    Vector [VECTOR 274:1094]  @1855.74,574.17 12.91×7.88  fill:#f2f3f5
+    Vector [VECTOR 274:1095]  @1819.05,759.3 6.98×9.03  fill:#f2f3f5
+    Vector [VECTOR 274:1096]  @1831.77,754.24 7.11×6.7  fill:#f2f3f5
+    Vector [VECTOR 274:1097]  @1828.49,762.86 9.71×19.56  fill:#f2f3f5
+    Vector [VECTOR 274:1098]  @1836.15,791.71 9.03×9.57  fill:#f2f3f5
+    Vector [VECTOR 274:1099]  @1842.34,829.72 7.47×9.14  fill:#f2f3f5
+    Vector [VECTOR 274:1100]  @1844.95,849.51 6.16×8.03  fill:#f2f3f5
+    Vector [VECTOR 274:1101]  @1844.39,863.51 10.46×10.64  fill:#f2f3f5
+    Vector [VECTOR 274:1102]  @1838.6,893.01 8.03×24.65  fill:#f2f3f5
+    Vector [VECTOR 274:1103]  @1823.28,925.12 12.88×35.47  fill:#f2f3f5
+    Vector [VECTOR 274:1104]  @1812.71,968.01 9.06×23.91  fill:#f2f3f5
+    Vector [VECTOR 274:1105]  @1831.31,971.41 5.5×8.99  fill:#f2f3f5
+    Vector [VECTOR 274:1106]  @1748.71,548.57 14.23×23.85  fill:#f2f3f5
+    Vector [VECTOR 274:1107]  @1834.29,583.36 20.79×8.97  fill:#f2f3f5
+    Vector [VECTOR 274:1108]  @1534.21,487.38 163.12×208.75  fill:#f2f3f5
+    Vector [VECTOR 274:1109]  @1597.18,970.5 87.49×158.26  fill:#f2f3f5
+    Vector [VECTOR 274:1110]  @1471.09,659.89 212.18×376.23  fill:#f2f3f5
+    Vector [VECTOR 274:1111]  @1551.36,993.15 63.3×45.05  fill:#f2f3f5
+    Vector [VECTOR 274:1112]  @1345.31,865.18 220.09×153.05  fill:#f2f3f5
+    Vector [VECTOR 274:1113]  @1625.88,812.1 123.78×166.77  fill:#f2f3f5
+    Vector [VECTOR 274:1114]  @304.14,707.75 62.5×60.85  fill:#f2f3f5
+    Vector [VECTOR 274:1115]  @279.77,689.78 40.46×55.86  fill:#f2f3f5
+    Vector [VECTOR 274:1116]  @282.57,662.45 49.05×48.41  fill:#f2f3f5
+    Vector [VECTOR 274:1117]  @278.07,612.7 51.66×49.28  fill:#f2f3f5
+    Vector [VECTOR 274:1118]  @311.61,576.26 63.13×54.04  fill:#f2f3f5
+    Vector [VECTOR 274:1119]  @309.48,650.05 38.26×47.06  fill:#f2f3f5
+    Vector [VECTOR 274:1120]  @328.78,686.14 44.06×42.53  fill:#f2f3f5
+    Vector [VECTOR 274:1121]  @354.25,704.08 43.2×49.27  fill:#f2f3f5
+    Vector [VECTOR 274:1122]  @341.59,652.36 36.83×37.98  fill:#f2f3f5
+    Vector [VECTOR 274:1123]  @366.97,672.8 54.88×43.79  fill:#f2f3f5
+    Vector [VECTOR 274:1124]  @319.03,620.92 56.91×35.73  fill:#f2f3f5
+    Vector [VECTOR 274:1125]  @368.75,612.47 47.56×62.85  fill:#f2f3f5
+    Vector [VECTOR 274:1126]  @405.33,636.55 41.42×55.66  fill:#f2f3f5
+    Vector [VECTOR 274:1127]  @426.22,643.68 41.96×36.96  fill:#f2f3f5
+    Vector [VECTOR 274:1128]  @444.82,632.31 89.76×53.83  fill:#f2f3f5
+    Vector [VECTOR 274:1129]  @343.86,558.67 98.6×71.69  fill:#f2f3f5
+    Vector [VECTOR 274:1130]  @416.52,601.75 52.04×44.89  fill:#f2f3f5
+    Vector [VECTOR 274:1131]  @455.59,797.46 119.56×140.62  fill:#f2f3f5
+    Vector [VECTOR 274:1132]  @365.11,747.06 90.46×101.88  fill:#f2f3f5
+    Vector [VECTOR 274:1133]  @445.36,778.14 63.2×53.35  fill:#f2f3f5
+    Vector [VECTOR 274:1134]  @428.9,741.84 59.81×50.66  fill:#f2f3f5
+    Vector [VECTOR 274:1135]  @387.32,716.4 50.85×61.29  fill:#f2f3f5
+    Vector [VECTOR 274:1136]  @406.13,703.64 50.55×47.39  fill:#f2f3f5
+    Vector [VECTOR 274:1137]  @455.28,718.36 34.13×34.03  fill:#f2f3f5
+    Vector [VECTOR 274:1138]  @419.43,675.32 96.15×57.83  fill:#f2f3f5
+    Vector [VECTOR 274:1139]  @473.88,702.26 47.43×41.37  fill:#f2f3f5
+    Vector [VECTOR 274:1140]  @464.13,737.44 83.04×77.22  fill:#f2f3f5
+    Vector [VECTOR 274:1141]  @523.62,724.48 56.68×57.68  fill:#f2f3f5
+    Vector [VECTOR 274:1142]  @515.79,778.3 89.33×118.37  fill:#f2f3f5
+    Vector [VECTOR 274:1143]  @494.32,642.61 105.11×115.61  fill:#f2f3f5
+    Vector [VECTOR 274:1144]  @914.35,527.91 5.8×5.51  fill:#f2f3f5
+    Vector [VECTOR 274:1145]  @927.99,546.92 9.43×7.98  fill:#f2f3f5
+    Vector [VECTOR 274:1146]  @742.28,508.63 212.72×288.17  fill:#f2f3f5
+    Vector [VECTOR 274:1147]  @676.14,799.2 130.8×104  fill:#f2f3f5
+    Vector [VECTOR 274:1148]  @622.21,832.78 81.28×63.41  fill:#f2f3f5
+    Vector [VECTOR 274:1149]  @557.38,815.23 79.61×94.18  fill:#f2f3f5
+    Vector [VECTOR 274:1150]  @587.59,705.63 119.79×136.48  fill:#f2f3f5
+    Vector [VECTOR 274:1151]  @679.97,644.17 262.71×207.01  fill:#f2f3f5
+    Vector [VECTOR 274:1152]  @362.15,524.89 70.19×64.41  fill:#f2f3f5
+    Vector [VECTOR 274:1153]  @427.87,548.38 126.74×115.77  fill:#f2f3f5
+    Vector [VECTOR 274:1154]  @328.43,499.03 57.24×77.45  fill:#f2f3f5
+    Vector [VECTOR 274:1155]  @382.18,485.25 93.99×83.57  fill:#f2f3f5
+    Vector [VECTOR 274:1156]  @539.14,384.63 84.67×121.49  fill:#f2f3f5
+    Vector [VECTOR 274:1157]  @435.55,421.3 122.65×135.98  fill:#f2f3f5
+    Vector [VECTOR 274:1158]  @551.99,565.74 252.24×143.78  fill:#f2f3f5
+    Vector [VECTOR 274:1159]  @544.29,484.58 5.1×7.07  fill:#f2f3f5
+    Vector [VECTOR 274:1160]  @752.87,487.58 4.28×9.54  fill:#f2f3f5
+    Vector [VECTOR 274:1161]  @625.88,487 185.59×128.66  fill:#f2f3f5
+    Vector [VECTOR 274:1162]  @775.57,535.26 11.51×17.76  fill:#f2f3f5
+    Vector [VECTOR 274:1163]  @690.18,503.1 17.56×17.18  fill:#f2f3f5
+    Vector [VECTOR 274:1164]  @754.19,420.51 163.13×101.6  fill:#f2f3f5
+    Vector [VECTOR 274:1165]  @487.49,497.4 162.33×157.53  fill:#f2f3f5
+    Vector [VECTOR 274:1166]  @239.18,457.18 31.9×44.23  fill:#f2f3f5
+    Vector [VECTOR 274:1167]  @244.58,762.59 87.4×92.41  fill:#f2f3f5
+    Vector [VECTOR 274:1168]  @304.37,755.55 91.35×90.35  fill:#f2f3f5
+    Vector [VECTOR 274:1169]  @318.13,835.47 46.6×77.88  fill:#f2f3f5
+    Vector [VECTOR 274:1170]  @264.05,829.95 77.68×83.96  fill:#f2f3f5
+    Vector [VECTOR 274:1171]  @247.97,900.4 56.34×91.41  fill:#f2f3f5
+    Vector [VECTOR 274:1172]  @248.51,910.39 37.68×33.02  fill:#f2f3f5
+    Vector [VECTOR 274:1173]  @244.75,912.15 18.39×19.42  fill:#f2f3f5
+    Vector [VECTOR 274:1174]  @232.92,905.77 29.85×20.18  fill:#f2f3f5
+    Vector [VECTOR 274:1175]  @224.61,884.61 34.67×23.64  fill:#f2f3f5
+    Vector [VECTOR 274:1176]  @210.12,858.52 33.42×30.63  fill:#f2f3f5
+    Vector [VECTOR 274:1177]  @194.52,780.31 65.88×83.68  fill:#f2f3f5
+    Vector [VECTOR 274:1178]  @237.97,830.84 55.74×81.74  fill:#f2f3f5
+    Vector [VECTOR 274:1179]  @208.27,814.55 26.96×39.84  fill:#f2f3f5
+    Vector [VECTOR 274:1180]  @1083,907.61 238.68×182.9  fill:#f2f3f5
+    Vector [VECTOR 274:1181]  @945.87,1012.69 142.25×90.76  fill:#f2f3f5
+    Vector [VECTOR 274:1182]  @872.36,931.29 92.11×173.85  fill:#f2f3f5
+    Vector [VECTOR 274:1183]  @801.25,968.85 123.48×92.13  fill:#f2f3f5
+    Vector [VECTOR 274:1184]  @780.02,885.98 122.69×104.93  fill:#f2f3f5
+    Vector [VECTOR 274:1185]  @723.13,837.63 84.76×120.15  fill:#f2f3f5
+    Vector [VECTOR 274:1186]  @803.86,812.22 165.33×131.56  fill:#f2f3f5
+    Vector [VECTOR 274:1187]  @931.25,961.64 59.26×95.2  fill:#f2f3f5
+    Vector [VECTOR 274:1188]  @943.67,538.65 8.13×11.9  fill:#f2f3f5
+    Vector [VECTOR 274:1189]  @957.02,500.78 5.08×7.11  fill:#f2f3f5
+    Vector [VECTOR 274:1190]  @1126.29,424.79 8.6×7.72  fill:#f2f3f5
+    Vector [VECTOR 274:1191]  @1067.69,454.96 7.02×6.14  fill:#f2f3f5
+    Vector [VECTOR 274:1192]  @1031.73,447.24 5.78×7.89  fill:#f2f3f5
+    Vector [VECTOR 274:1193]  @1063.49,466.01 4.39×5.26  fill:#f2f3f5
+    Vector [VECTOR 274:1194]  @977.77,518.19 6.53×7.54  fill:#f2f3f5
+    Vector [VECTOR 274:1195]  @987.21,522.83 3.62×5.51  fill:#f2f3f5
+    Vector [VECTOR 274:1196]  @992.87,512.97 3.48×4.64  fill:#f2f3f5
+    Vector [VECTOR 274:1197]  @995.76,506.15 5.81×6.09  fill:#f2f3f5
+    Vector [VECTOR 274:1198]  @976.9,484.68 9.14×7.54  fill:#f2f3f5
+    Vector [VECTOR 274:1199]  @986.91,476.12 4.64×5.51  fill:#f2f3f5
+    Vector [VECTOR 274:1200]  @1043.01,763.28 285.44×305.59  fill:#f2f3f5
+    Vector [VECTOR 274:1201]  @1133.85,1005.65 46.92×28.85  fill:#f2f3f5
+    Vector [VECTOR 274:1202]  @1217.48,875.93 179.87×226.67  fill:#f2f3f5
+    Vector [VECTOR 274:1203]  @1282.04,1032.81 48.31×35.76  fill:#f2f3f5
+    Vector [VECTOR 274:1204]  @922.71,442.28 269.06×609.48  fill:#f2f3f5
+    Vector [VECTOR 274:1205]  @1644.01,423.44 190.33×326.51  fill:#f2f3f5
+    Vector [VECTOR 274:1206]  @558.64,679.55 116.82×123.39  fill:#f2f3f5
+    Vector [VECTOR 274:1207]  @153.16,717.76 45.61×62.72  fill:#f2f3f5
+  Frame 5796 [FRAME 274:582]  @0,101 1920×48  flex:column gap:10 pad:16/360/16/360
+    Frame 4902 [FRAME 274:583]  @360,117 1200×16  flex:row gap:0 pad:0/0/0/0
+      Главная [TEXT 274:584]  @360,117 41×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Главная"
+      Frame 4901 [FRAME 274:585]  @401,117 22×16  flex:column gap:10 pad:8/6/8/6
+        Rectangle 22 [RECTANGLE 274:586]  @407,125 10×1  fill:#d9d9d9
+      Доставка и оплата [TEXT 274:587]  @423,117 1137×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Доставка и оплата"
+  Доставка и оплата [TEXT 274:1070]  @360,165 1200×38  fill:#1b1b1b  font:Myriad Pro 600 32/38 ls:0  "Доставка и оплата"
+  image [RECTANGLE 274:1074]  @360,235 1200×520  fill:image(FILL|98a0538922ecb4196fd6f262cab1abf574c2ec20)  opacity:0.95
+  Frame 6061 [FRAME 275:143]  @360,807 1200×684  flex:column gap:52 pad:0/0/0/0
+    Frame 6060 [FRAME 275:142]  @360,807 1200×548  flex:column gap:52 pad:0/0/0/0
+      Frame 6058 [FRAME 275:138]  @360,807 1200×122  flex:column gap:24 pad:0/0/0/0
+        Для формата маркетплейсов [TEXT 275:128]  @360,807 1200×34  fill:#1b1b1b  font:Myriad Pro 600 28/34 ls:0  "Для формата маркетплейсов"
+        У нас несколько складов, 2 из которых находятся в Пензе и Нижнем Новгороде, мы предоставляем полный цикл - хранение, этикирование, и отгрузка товаров по всем правилам МП по России и СНГ. [TEXT 274:1072]  @360,865 1200×64  fill:#000000  font:Myriad Pro 400 20/32 ls:0  "У нас несколько складов, 2 из которых находятся в Пензе и Нижнем Новгороде, мы предоставля"
+      Frame 6019 [FRAME 275:94]  @360,981 1200×374  flex:column gap:24 pad:0/0/0/0
+        Вы можете делать регулярные поставки с наших складов, вместе с нами на выгодных условиях [TEXT 275:95]  @360,981 1200×26  fill:#1b1b1b  font:Myriad Pro 400 20/26 ls:0  "Вы можете делать регулярные поставки с наших складов, вместе с нами на выгодных условиях"
+        Frame 5987 [FRAME 275:96]  @360,1031 1200×324  flex:row gap:-1 pad:0/0/0/0
+          Frame 5984 [FRAME 275:97]  @360,1031 600.5×324  stroke:#bfbfbf/1  r:4 0 0 4  flex:column gap:10 pad:52/52/52/52
+            Frame 5988 [FRAME 275:98]  @412,1083 496.5×220  flex:column gap:32 pad:0/0/0/0
+              discount_4266766 1 [FRAME 275:99]  @412,1083 72×72
+                Vector [VECTOR 275:100]  @429.44,1083.56 54×70.88  fill:#bfbfbf
+                Vector [VECTOR 275:101]  @453.06,1098.19 7.88×3.38  fill:#bfbfbf
+                Vector [VECTOR 275:102]  @453.06,1117.31 7.88×3.38  fill:#bfbfbf
+                Vector [VECTOR 275:103]  @436.19,1136.44 24.75×3.38  fill:#bfbfbf
+                Vector [VECTOR 275:104]  @464.31,1093.69 12.38×12.38  fill:#bfbfbf
+                Vector [VECTOR 275:105]  @464.31,1112.81 12.38×12.38  fill:#bfbfbf
+                Vector [VECTOR 275:106]  @464.31,1131.94 12.38×12.38  fill:#bfbfbf
+                Group [GROUP 275:107]  @412.56,1083.56 37.13×37.13
+                  Vector [VECTOR 275:108]  @424.71,1095.38 2.7×4.16  fill:#e11e29
+                  Vector [VECTOR 275:109]  @434.84,1104.71 2.7×4.16  fill:#e11e29
+                  Vector [VECTOR 275:110]  @412.56,1083.56 37.13×37.13  fill:#e11e29
+              Frame 6018 [FRAME 275:111]  @412,1187 496.5×116  flex:column gap:16 pad:0/0/0/0
+                Стоимость хранения [TEXT 275:112]  @412,1187 496.5×34  fill:#1b1b1b  font:Myriad Pro 600 28/34 ls:0  "Стоимость хранения"
+                Frame 5870 [FRAME 275:113]  @412,1237 496.5×66  flex:column gap:6 pad:0/0/0/0
+                  Стоимость хранения 1-го паллета в день 30 рублей (стоимость хранения товара на WB 55 в рублей в день за паллет по стандартному коэффициенту) [TEXT 275:114]  @412,1237 496.5×66  fill:#3e3e3e  font:Myriad Pro 400 16/22 ls:0  "Стоимость хранения 1-го паллета в день 30 рублей (стоимость хранения товара на WB 55 в руб"
+          Frame 5986 [FRAME 275:115]  @959.5,1031 600.5×324  stroke:#bfbfbf/1  r:0 4 4 0  flex:column gap:10 pad:52/52/52/52
+            Frame 5988 [FRAME 275:116]  @1011.5,1083 496.5×198  flex:column gap:32 pad:0/0/0/0
+              packages_5763224 1 [FRAME 275:117]  @1011.5,1083 72×72
+                Vector [VECTOR 275:118]  @1012.06,1083.56 70.88×70.88  fill:#bfbfbf
+                Vector [VECTOR 275:119]  @1049.19,1095.94 11.25×3.38  fill:#bfbfbf
+                Vector [VECTOR 275:120]  @1049.19,1101.56 11.25×3.38  fill:#bfbfbf
+                Vector [VECTOR 275:121]  @1026.69,1131.94 11.25×3.38  fill:#bfbfbf
+                Vector [VECTOR 275:122]  @1026.69,1137.56 11.25×3.38  fill:#bfbfbf
+                Vector [VECTOR 275:123]  @1049.19,1108.31 33.75×32.63  fill:#e11e29
+              Frame 5870 [FRAME 275:124]  @1011.5,1187 496.5×94  flex:column gap:16 pad:0/0/0/0
+                Отгрузки со склада продавца [TEXT 275:125]  @1011.5,1187 496.5×34  fill:#1b1b1b  font:Myriad Pro 600 28/34 ls:0  "Отгрузки со склада продавца"
+                Вы можете отгружать и торговать по схеме FBS (отгрузки со склада продавца), пользуясь услугами нашего склада [TEXT 275:126]  @1011.5,1237 496.5×44  fill:#3e3e3e  font:Myriad Pro 400 16/22 ls:0  "Вы можете отгружать и торговать по схеме FBS (отгрузки со склада продавца), пользуясь услу"
+    Frame 6059 [FRAME 275:141]  @360,1407 1200×84  flex:column gap:24 pad:0/0/0/0
+      Для оптовых покупателей [TEXT 275:139]  @360,1407 1200×34  fill:#1b1b1b  font:Myriad Pro 600 28/34 ls:0  "Для оптовых покупателей"
+      Помогаем организовать логистику с доставкой любой ТК РФ или самовывозом. [TEXT 275:140]  @360,1465 1200×26  fill:#1b1b1b  font:Myriad Pro 400 20/26 ls:0  "Помогаем организовать логистику с доставкой любой ТК РФ или самовывозом."
+  Frame 5925 [FRAME 275:144]  @360,1563 1200×690  flex:row gap:-103 pad:0/0/0/0
+    image [RECTANGLE 275:145]  @360,1563 790×690  fill:image(FILL|41c414b8c2d9ea28f65bbff957ed788917475ce0)
+    Frame 5868 [FRAME 275:146]  @1047,1652 513×512  fill:#ffffff  r:4  shadow:[0px 2px 12px 0px rgb(0 0 0 / 0.12)]  flex:column gap:40 pad:52/52/52/52
+      Frame 5924 [FRAME 275:147]  @1099,1704 409×120  flex:column gap:24 pad:0/0/0/0
+        Получите на почту индивидуальные условия сотрудничества [TEXT 275:148]  @1099,1704 409×120  fill:#1b1b1b  font:Myriad Pro 600 34/40 ls:-0.68  "Получите на почту индивидуальные условия сотрудничества"
+      Frame 14 [FRAME 275:149]  @1099,1864 409×248  flex:column gap:16 pad:0/0/0/0
+        Frame 11 [FRAME 275:150]  @1099,1864 409×50  fill:#ffffff  stroke:#bfbfbf/1  r:2  flex:row gap:10 pad:14/16/14/16
+          Ваше имя [TEXT 275:151]  @1115,1878 67×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "Ваше имя"
+        Frame 12 [FRAME 275:152]  @1099,1930 409×50  fill:#ffffff  stroke:#bfbfbf/1  r:2  flex:row gap:10 pad:14/16/14/16
+          Номер телефона [TEXT 275:153]  @1115,1944 116×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "Номер телефона"
+        Frame 14 [FRAME 275:154]  @1099,1996 409×50  fill:#ffffff  stroke:#bfbfbf/1  r:2  flex:row gap:10 pad:14/16/14/16
+          E-mail [TEXT 275:155]  @1115,2010 42×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "E-mail"
+        Frame 13 [FRAME 275:156]  @1099,2062 152×50  fill:#e11e29  r:2  flex:row gap:10 pad:14/23/14/23
+          Отправить [TEXT 275:157]  @1122,2076 78×22  fill:#ffffff  font:Myriad Pro 600 16/22 ls:0  "Отправить"
+          arrow-narrow-right [INSTANCE 275:158]  @1210,2078 18×18
+            Icon [VECTOR I275:158;1007:9302]  @1213,2082.5 12×9  stroke:#ffffff/2
+  Header [INSTANCE 281:2707]  @0,0 1920×102  fill:#ffffff  shadow:[0px 1px 6px 0px rgb(0 0 0 / 0.08)]
+    Frame 43 [FRAME I281:2707;281:2580]  @1203,26 357×50  flex:row gap:24 pad:0/0/0/0
+      Frame 6008 [FRAME I281:2707;281:2581]  @1203,32 182×38  flex:row gap:12 pad:0/0/0/0
+        Frame 6089 [FRAME I281:2707;281:2600]  @1203,32 38×38  fill:#e11e29 8%  r:100
+          tablet-01 [INSTANCE I281:2707;281:2601]  @1212,41 20×20
+            Icon [VECTOR I281:2707;281:2601;1007:10866]  @1215.33,42.67 13.33×16.67  stroke:#e11e29/2
+        +7 953 577 03 04 [TEXT I281:2707;281:2583]  @1253,40 132×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "+7 953 577 03 04"
+      Frame 4 [FRAME I281:2707;281:2584]  @1409,26 151×50  fill:#ffffff  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/18/14/18
+        Стать дилером [TEXT I281:2707;281:2585]  @1427,40 115×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+    Frame 6088 [FRAME I281:2707;281:2596]  @360,26 728×50  flex:row gap:24 pad:0/0/0/0
+      Group_48292 1 [FRAME I281:2707;281:2566]  @360,26 152×50
+        Vector [VECTOR I281:2707;281:2567]  @360,26 152×50  fill:#e11e29
+        Vector [VECTOR I281:2707;281:2568]  @470.75,37.26 23.09×26.94  fill:#ffffff
+        Vector [VECTOR I281:2707;281:2569]  @446.1,37.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR I281:2707;281:2570]  @420.66,37.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR I281:2707;281:2571]  @400.42,37.61 15.22×26.28  fill:#ffffff
+        Vector [VECTOR I281:2707;281:2572]  @378.5,37.26 15.22×26.63  fill:#ffffff
+      Frame 45 [FRAME I281:2707;281:2588]  @536,39 552×24  flex:row gap:24 pad:0/0/0/0
+        Каталог [TEXT I281:2707;281:2589]  @536,39 57×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+        Партнерам [TEXT I281:2707;281:2590]  @617,39 78×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+        Дизайнерам [TEXT I281:2707;281:2591]  @719,39 89×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+        О нас [TEXT I281:2707;281:2592]  @832,39 39×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+        Схема сборки [TEXT I281:2707;281:2593]  @895,39 99×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Схема сборки"
+        Контакты [TEXT I281:2707;281:2594]  @1018,39 70×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"
+  Футер [INSTANCE 281:3096]  @0,2355 1920×228  fill:#f2f3f5  flex:column gap:52 pad:52/360/52/360
+    Frame 5865 [FRAME I281:3096;281:2879]  @360,2407 1200×50  flex:row gap:225 pad:0/0/0/0
+      Frame 5864 [FRAME I281:3096;281:2880]  @360,2407 843×50  flex:row gap:32 pad:0/0/0/0
+        Group_48292 1 [FRAME I281:3096;281:2881]  @360,2407 152×50
+          Vector [VECTOR I281:3096;281:2882]  @360,2407 152×50  fill:#e11e29
+          Vector [VECTOR I281:3096;281:2883]  @470.75,2418.26 23.09×26.94  fill:#ffffff
+          Vector [VECTOR I281:3096;281:2884]  @446.1,2418.61 18.84×26.59  fill:#ffffff
+          Vector [VECTOR I281:3096;281:2885]  @420.66,2418.61 18.84×26.59  fill:#ffffff
+          Vector [VECTOR I281:3096;281:2886]  @400.42,2418.61 15.22×26.28  fill:#ffffff
+          Vector [VECTOR I281:3096;281:2887]  @378.5,2418.26 15.22×26.63  fill:#ffffff
+        Frame 45 [FRAME I281:3096;281:2888]  @544,2420 552×24  flex:row gap:24 pad:0/0/0/0
+          Каталог [TEXT I281:3096;281:2889]  @544,2420 57×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+          Партнерам [TEXT I281:3096;281:2890]  @625,2420 78×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+          Дизайнерам [TEXT I281:3096;281:2891]  @727,2420 89×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+          О нас [TEXT I281:3096;281:2892]  @840,2420 39×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+          Схема сборки [TEXT I281:3096;281:2924]  @903,2420 99×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Схема сборки"
+          Контакты [TEXT I281:3096;281:2893]  @1026,2420 70×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"
+      Frame 43 [FRAME I281:3096;281:2915]  @1203,2407 357×50  flex:row gap:24 pad:0/0/0/0
+        Frame 6008 [FRAME I281:3096;281:2916]  @1203,2413 182×38  flex:row gap:12 pad:0/0/0/0
+          Frame 6089 [FRAME I281:3096;281:2917]  @1203,2413 38×38  fill:#e11e29 8%  r:100
+            tablet-01 [INSTANCE I281:3096;281:2918]  @1212,2422 20×20
+              Icon [VECTOR I281:3096;281:2918;1007:10866]  @1215.33,2423.67 13.33×16.67  stroke:#e11e29/2
+          +7 953 577 03 04 [TEXT I281:3096;281:2919]  @1253,2421 132×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "+7 953 577 03 04"
+        Frame 4 [FRAME I281:3096;281:2920]  @1409,2407 151×50  fill:#f2f3f5  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/18/14/18
+          Стать дилером [TEXT I281:3096;281:2921]  @1427,2421 115×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+    Frame 5894 [FRAME I281:3096;281:2900]  @360,2509 1200×22  flex:row gap:247 pad:0/0/0/0
+      ©Все права защищены 2010-2024 [TEXT I281:3096;281:2901]  @360,2512 196×16  fill:#3e3e3e  opacity:0.99  font:Myriad Pro 400 12/16 ls:0  "©Все права защищены 2010-2024"
+      Frame 5895 [FRAME I281:3096;281:2902]  @556,2509 1004×22  flex:row gap:16 pad:0/0/0/0
+        Мы на маркетплейсах [TEXT I281:3096;281:2903]  @1372,2512 114×16  fill:#3e3e3e  font:Myriad Pro 400 12/16 ls:0  "Мы на маркетплейсах"
+        Frame 17 [FRAME I281:3096;281:2904]  @1502,2509 58×22  flex:row gap:-4 pad:0/0/0/0
+          pngimg.com - ozon_PNG3 2 [RECTANGLE I281:3096;281:2905]  @1502,2509 22×22  fill:image(FILL|e17db5c5a6575a9b6a233b7eaa482eaea89898a1)  r:100
+          pngimg.com - ozon_PNG3 1 [RECTANGLE I281:3096;281:2906]  @1520,2509 22×22  fill:image(FILL|f21282b1cf2744187f2f844ca1e508b507e2b29f)
+          pngimg.com - ozon_PNG3 3 [RECTANGLE I281:3096;281:2907]  @1538,2509 22×22  fill:image(FILL|fdf7e22aa70464044a051589323ac112d7a93099)

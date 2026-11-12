@@ -1,0 +1,110 @@
+{
+  "colors": [
+    {
+      "value": "#1b1b1b",
+      "count": 44
+    },
+    {
+      "value": "#ffffff",
+      "count": 28
+    },
+    {
+      "value": "#e11e29",
+      "count": 26
+    },
+    {
+      "value": "#7d7d7d",
+      "count": 12
+    },
+    {
+      "value": "#bfbfbf",
+      "count": 12
+    },
+    {
+      "value": "#424242",
+      "count": 6
+    },
+    {
+      "value": "#f2f3f5",
+      "count": 3
+    },
+    {
+      "value": "#676767",
+      "count": 2
+    },
+    {
+      "value": "#e11e29 8%",
+      "count": 2
+    },
+    {
+      "value": "#3e3e3e",
+      "count": 2
+    },
+    {
+      "value": "#d9d9d9",
+      "count": 1
+    },
+    {
+      "value": "#000000 75%",
+      "count": 1
+    },
+    {
+      "value": "#ffffff 40%",
+      "count": 1
+    }
+  ],
+  "textStyles": [
+    {
+      "value": "Myriad Pro 600 14/24 ls:0",
+      "count": 12
+    },
+    {
+      "value": "Myriad Pro 400 16/24 ls:0",
+      "count": 10
+    },
+    {
+      "value": "Myriad Pro 300 42/52 ls:0",
+      "count": 9
+    },
+    {
+      "value": "Myriad Pro 400 12/16 ls:0",
+      "count": 4
+    },
+    {
+      "value": "Myriad Pro 400 16/22 ls:0",
+      "count": 3
+    },
+    {
+      "value": "Myriad Pro 600 18/22 ls:0",
+      "count": 2
+    },
+    {
+      "value": "Myriad Pro 400 18/22 ls:0",
+      "count": 2
+    },
+    {
+      "value": "Myriad Pro 600 52/60 ls:0",
+      "count": 1
+    },
+    {
+      "value": "Roboto Flex 600 40/48 ls:0",
+      "count": 1
+    },
+    {
+      "value": "Myriad Pro 400 20/28 ls:0",
+      "count": 1
+    },
+    {
+      "value": "Myriad Pro 600 24/34 ls:0",
+      "count": 1
+    },
+    {
+      "value": "Myriad Pro 600 34/40 ls:-0.68",
+      "count": 1
+    },
+    {
+      "value": "Myriad Pro 600 16/22 ls:0",
+      "count": 1
+    }
+  ]
+}

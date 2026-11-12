@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  /* --- Бренд --- */
+  --color-brand: #e11e29;
+  --color-brand-hover: #c8121c;
+  --color-brand-active: #ab0d16;
+  --color-brand-soft: #e11e2914;
+
+  /* --- Текст --- */
+  --color-ink: #1b1b1b; /* заголовки, основной текст */
+  --color-ink-strong: #212121; /* отзывы, акцентный текст */
+  --color-nav: #424242; /* пункты навигации */
+  --color-ink-muted: #676767; /* вторичные описания */
+  --color-ink-faint: #3e3e3e; /* копирайт и мелкие подписи в футере */
+  --color-placeholder: #7d7d7d; /* плейсхолдеры полей */
+
+  /* --- Границы и поверхности --- */
+  --color-line: #bfbfbf; /* обводка полей ввода */
+  --color-divider: #d9d9d9; /* разделители в мобильной вёрстке */
+  --color-surface: #ffffff;
+  --color-surface-muted: #f2f3f5;
+  --color-surface-card: #fbfbfb; /* бейджи рейтингов на серой подложке */
+  --color-star: #fa8900; /* звёзды в отзывах */
+
+  /* --- Каталог --- */
+  --color-check: #3c9939; /* отмеченный чекбокс фильтра */
+  --color-track: #efefef; /* неактивная часть ползунка цены */
+  --color-icon-muted: #969696; /* стрелки в селектах тулбара */
+
+  /* --- Скругления из макета --- */
+  --radius-xs: 2px; /* поля и кнопка в модалке */
+  --radius-sm: 4px; /* карточки, изображения, поля в герое */
+  --radius-lg: 8px; /* модалка, карточки отзывов, страницы пагинации */
+  --radius-xl: 16px; /* чипсы подкатегорий в каталоге */
+
+  /* --- Тени из макета --- */
+  --shadow-header: 0 1px 6px 0 rgb(0 0 0 / 0.08);
+  --shadow-card: 0 2px 12px 0 rgb(0 0 0 / 0.12);
+
+  /* --- Сетка. Макет: фрейм 1920, контент 1200, поля 360.
+         Мобильный: фрейм 375, контент 343, поля 16. --- */
+  --container-site: 1200px;
+  --container-gutter: 1rem;
+
+  /* --- Брейкпоинты. Совпадают с image.screens в nuxt.config.ts --- */
+  --breakpoint-xs: 22.5rem; /* 360 */
+  --breakpoint-2xl: 90rem; /* 1440 */
+  --breakpoint-3xl: 120rem; /* 1920 */
+
+  /* --- Типографика --- */
+  --font-sans: "Myriad Pro", ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-marquee: marquee var(--marquee-duration, 48s) linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translate3d(0, 0, 0);
+    }
+
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* фокус видно при навигации с клавиатуры и не видно при клике мышью */
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background-color: var(--color-brand);
+    color: #fff;
+  }
+
+  img,
+  svg,
+  video {
+    display: block;
+    max-width: 100%;
+  }
+}
+
+@utility container-site {
+  width: 100%;
+  max-width: calc(var(--container-site) + 2 * var(--container-gutter));
+  margin-inline: auto;
+  padding-inline: var(--container-gutter);
+
+  @variant md {
+    --container-gutter: 2rem;
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "colors": [
+    {
+      "value": "#ffffff",
+      "count": 7
+    },
+    {
+      "value": "#1b1b1b",
+      "count": 6
+    },
+    {
+      "value": "#676767",
+      "count": 2
+    },
+    {
+      "value": "#ffffff 40%",
+      "count": 2
+    },
+    {
+      "value": "#e11e29",
+      "count": 1
+    },
+    {
+      "value": "#d9d9d9",
+      "count": 1
+    }
+  ],
+  "textStyles": [
+    {
+      "value": "Myriad Pro 400 12/16 ls:0",
+      "count": 2
+    },
+    {
+      "value": "Myriad Pro 600 28/34 ls:0",
+      "count": 1
+    },
+    {
+      "value": "Myriad Pro 400 16/24 ls:0",
+      "count": 1
+    }
+  ]
+}

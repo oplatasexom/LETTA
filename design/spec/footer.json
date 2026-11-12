@@ -1,0 +1,648 @@
+[
+  {
+    "depth": 0,
+    "id": "281:2925",
+    "path": "Футер",
+    "name": "Футер",
+    "type": "COMPONENT",
+    "visible": true,
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 228,
+    "fill": "#f2f3f5",
+    "layout": {
+      "direction": "column",
+      "gap": 52,
+      "padding": [
+        52,
+        360,
+        52,
+        360
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 1,
+    "id": "281:2879",
+    "path": "Футер / Frame 5865",
+    "name": "Frame 5865",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 52,
+    "w": 1200,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 225,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "SPACE_BETWEEN",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "281:2880",
+    "path": "Футер / Frame 5865 / Frame 5864",
+    "name": "Frame 5864",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 52,
+    "w": 843,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 32,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "281:2881",
+    "path": "Футер / Frame 5865 / Frame 5864 / Group_48292 1",
+    "name": "Group_48292 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 52,
+    "w": 152,
+    "h": 50
+  },
+  {
+    "depth": 4,
+    "id": "281:2882",
+    "path": "Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 360,
+    "y": 52,
+    "w": 152,
+    "h": 50,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 4,
+    "id": "281:2883",
+    "path": "Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 470.75,
+    "y": 63.26,
+    "w": 23.09,
+    "h": 26.94,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "281:2884",
+    "path": "Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 446.1,
+    "y": 63.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "281:2885",
+    "path": "Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 420.66,
+    "y": 63.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "281:2886",
+    "path": "Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 400.42,
+    "y": 63.61,
+    "w": 15.22,
+    "h": 26.28,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "281:2887",
+    "path": "Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 378.5,
+    "y": 63.26,
+    "w": 15.22,
+    "h": 26.63,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "id": "281:2888",
+    "path": "Футер / Frame 5865 / Frame 5864 / Frame 45",
+    "name": "Frame 45",
+    "type": "FRAME",
+    "visible": true,
+    "x": 544,
+    "y": 65,
+    "w": 552,
+    "h": 24,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "281:2889",
+    "path": "Футер / Frame 5865 / Frame 5864 / Frame 45 / Каталог",
+    "name": "Каталог",
+    "type": "TEXT",
+    "visible": true,
+    "x": 544,
+    "y": 65,
+    "w": 57,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Каталог",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "281:2890",
+    "path": "Футер / Frame 5865 / Frame 5864 / Frame 45 / Партнерам",
+    "name": "Партнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 625,
+    "y": 65,
+    "w": 78,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Партнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "281:2891",
+    "path": "Футер / Frame 5865 / Frame 5864 / Frame 45 / Дизайнерам",
+    "name": "Дизайнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 727,
+    "y": 65,
+    "w": 89,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Дизайнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "281:2892",
+    "path": "Футер / Frame 5865 / Frame 5864 / Frame 45 / О нас",
+    "name": "О нас",
+    "type": "TEXT",
+    "visible": true,
+    "x": 840,
+    "y": 65,
+    "w": 39,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "О нас",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "281:2924",
+    "path": "Футер / Frame 5865 / Frame 5864 / Frame 45 / Схема сборки",
+    "name": "Схема сборки",
+    "type": "TEXT",
+    "visible": true,
+    "x": 903,
+    "y": 65,
+    "w": 99,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Схема сборки",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "281:2893",
+    "path": "Футер / Frame 5865 / Frame 5864 / Frame 45 / Контакты",
+    "name": "Контакты",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1026,
+    "y": 65,
+    "w": 70,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Контакты",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "281:2915",
+    "path": "Футер / Frame 5865 / Frame 43",
+    "name": "Frame 43",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 52,
+    "w": 357,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "281:2916",
+    "path": "Футер / Frame 5865 / Frame 43 / Frame 6008",
+    "name": "Frame 6008",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 58,
+    "w": 182,
+    "h": 38,
+    "layout": {
+      "direction": "row",
+      "gap": 12,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "281:2917",
+    "path": "Футер / Frame 5865 / Frame 43 / Frame 6008 / Frame 6089",
+    "name": "Frame 6089",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 58,
+    "w": 38,
+    "h": 38,
+    "fill": "#e11e29 8%",
+    "radius": 100
+  },
+  {
+    "depth": 5,
+    "id": "281:2918",
+    "path": "Футер / Frame 5865 / Frame 43 / Frame 6008 / Frame 6089 / tablet-01",
+    "name": "tablet-01",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1212,
+    "y": 67,
+    "w": 20,
+    "h": 20
+  },
+  {
+    "depth": 6,
+    "id": "I281:2918;1007:10866",
+    "path": "Футер / Frame 5865 / Frame 43 / Frame 6008 / Frame 6089 / tablet-01 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1215.33,
+    "y": 68.67,
+    "w": 13.33,
+    "h": 16.67,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "id": "281:2919",
+    "path": "Футер / Frame 5865 / Frame 43 / Frame 6008 / +7 953 577 03 04",
+    "name": "+7 953 577 03 04",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1253,
+    "y": 66,
+    "w": 132,
+    "h": 22,
+    "fill": "#1b1b1b",
+    "text": "+7 953 577 03 04",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "281:2920",
+    "path": "Футер / Frame 5865 / Frame 43 / Frame 4",
+    "name": "Frame 4",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1409,
+    "y": 52,
+    "w": 151,
+    "h": 50,
+    "fill": "#f2f3f5",
+    "stroke": "#e11e29",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        18,
+        14,
+        18
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "281:2921",
+    "path": "Футер / Frame 5865 / Frame 43 / Frame 4 / Стать дилером",
+    "name": "Стать дилером",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1427,
+    "y": 66,
+    "w": 115,
+    "h": 22,
+    "fill": "#e11e29",
+    "text": "Стать дилером",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 1,
+    "id": "281:2900",
+    "path": "Футер / Frame 5894",
+    "name": "Frame 5894",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 154,
+    "w": 1200,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": 247,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "SPACE_BETWEEN",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "281:2901",
+    "path": "Футер / Frame 5894 / ©Все права защищены 2010-2024",
+    "name": "©Все права защищены 2010-2024",
+    "type": "TEXT",
+    "visible": true,
+    "x": 360,
+    "y": 157,
+    "w": 196,
+    "h": 16,
+    "fill": "#3e3e3e",
+    "opacity": 0.99,
+    "text": "©Все права защищены 2010-2024",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "281:2902",
+    "path": "Футер / Frame 5894 / Frame 5895",
+    "name": "Frame 5895",
+    "type": "FRAME",
+    "visible": true,
+    "x": 556,
+    "y": 154,
+    "w": 1004,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "MAX",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "281:2903",
+    "path": "Футер / Frame 5894 / Frame 5895 / Мы на маркетплейсах",
+    "name": "Мы на маркетплейсах",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1372,
+    "y": 157,
+    "w": 114,
+    "h": 16,
+    "fill": "#3e3e3e",
+    "text": "Мы на маркетплейсах",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "281:2904",
+    "path": "Футер / Frame 5894 / Frame 5895 / Frame 17",
+    "name": "Frame 17",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1502,
+    "y": 154,
+    "w": 58,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": -4,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "281:2905",
+    "path": "Футер / Frame 5894 / Frame 5895 / Frame 17 / pngimg.com - ozon_PNG3 2",
+    "name": "pngimg.com - ozon_PNG3 2",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 1502,
+    "y": 154,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL)",
+    "radius": 100
+  },
+  {
+    "depth": 4,
+    "id": "281:2906",
+    "path": "Футер / Frame 5894 / Frame 5895 / Frame 17 / pngimg.com - ozon_PNG3 1",
+    "name": "pngimg.com - ozon_PNG3 1",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 1520,
+    "y": 154,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL)"
+  },
+  {
+    "depth": 4,
+    "id": "281:2907",
+    "path": "Футер / Frame 5894 / Frame 5895 / Frame 17 / pngimg.com - ozon_PNG3 3",
+    "name": "pngimg.com - ozon_PNG3 3",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 1538,
+    "y": 154,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL)"
+  }
+]

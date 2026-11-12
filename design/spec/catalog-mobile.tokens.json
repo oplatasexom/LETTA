@@ -1,0 +1,74 @@
+{
+  "colors": [
+    {
+      "value": "#e11e29",
+      "count": 22
+    },
+    {
+      "value": "#1b1b1b",
+      "count": 22
+    },
+    {
+      "value": "#ffffff",
+      "count": 12
+    },
+    {
+      "value": "#f2f3f5",
+      "count": 7
+    },
+    {
+      "value": "#3e3e3e",
+      "count": 4
+    },
+    {
+      "value": "#bfbfbf",
+      "count": 2
+    },
+    {
+      "value": "#676767",
+      "count": 2
+    },
+    {
+      "value": "#d9d9d9",
+      "count": 2
+    }
+  ],
+  "textStyles": [
+    {
+      "value": "Myriad Pro 400 16/20 ls:0",
+      "count": 14
+    },
+    {
+      "value": "Myriad Pro 600 20/26 ls:0",
+      "count": 8
+    },
+    {
+      "value": "Myriad Pro 600 14/24 ls:0",
+      "count": 5
+    },
+    {
+      "value": "Roboto Flex 400 12/16 ls:0",
+      "count": 3
+    },
+    {
+      "value": "Myriad Pro 400 16/22 ls:0",
+      "count": 2
+    },
+    {
+      "value": "Myriad Pro 400 12/16 ls:0",
+      "count": 2
+    },
+    {
+      "value": "Myriad Pro 600 28/34 ls:0",
+      "count": 1
+    },
+    {
+      "value": "Myriad Pro 600 22/28 ls:0",
+      "count": 1
+    },
+    {
+      "value": "Myriad Pro 400 18/22 ls:0",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+Header [COMPONENT]  @0,0 1920×102  fill:#ffffff  shadow:[0px 1px 6px 0px rgb(0 0 0 / 0.08)]
+  Frame 43 [FRAME]  @1203,26 357×50  flex:row gap:24 pad:0/0/0/0
+    Frame 6008 [FRAME]  @1203,32 182×38  flex:row gap:12 pad:0/0/0/0
+      Frame 6089 [FRAME]  @1203,32 38×38  fill:#e11e29 8%  r:100
+        tablet-01 [INSTANCE]  @1212,41 20×20
+          Icon [VECTOR]  @1215.33,42.67 13.33×16.67  stroke:#e11e29/2
+      +7 953 577 03 04 [TEXT]  @1253,40 132×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "+7 953 577 03 04"
+    Frame 4 [FRAME]  @1409,26 151×50  fill:#ffffff  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/18/14/18
+      Стать дилером [TEXT]  @1427,40 115×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+  Frame 6088 [FRAME]  @360,26 728×50  flex:row gap:24 pad:0/0/0/0
+    Group_48292 1 [FRAME]  @360,26 152×50
+      Vector [VECTOR]  @360,26 152×50  fill:#e11e29
+      Vector [VECTOR]  @470.75,37.26 23.09×26.94  fill:#ffffff
+      Vector [VECTOR]  @446.1,37.61 18.84×26.59  fill:#ffffff
+      Vector [VECTOR]  @420.66,37.61 18.84×26.59  fill:#ffffff
+      Vector [VECTOR]  @400.42,37.61 15.22×26.28  fill:#ffffff
+      Vector [VECTOR]  @378.5,37.26 15.22×26.63  fill:#ffffff
+    Frame 45 [FRAME]  @536,39 552×24  flex:row gap:24 pad:0/0/0/0
+      Каталог [TEXT]  @536,39 57×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+      Партнерам [TEXT]  @617,39 78×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+      Дизайнерам [TEXT]  @719,39 89×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+      О нас [TEXT]  @832,39 39×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+      Схема сборки [TEXT]  @895,39 99×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Схема сборки"
+      Контакты [TEXT]  @1018,39 70×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"

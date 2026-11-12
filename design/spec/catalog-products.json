@@ -1,0 +1,332 @@
+[
+  {
+    "slug": "shkaf-komod-letta-frame",
+    "name": "Шкаф комод LETTA Frame",
+    "price": 1250000,
+    "image": {
+      "src": "/images/products/shkaf-komod-letta-frame.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-city-3-yaschika",
+    "name": "Комод LETTA City 3 ящика",
+    "price": 657000,
+    "image": {
+      "src": "/images/products/komod-letta-city-3-yaschika.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-city-universalnyy",
+    "name": "Комод LETTA City универсальный",
+    "price": 1250000,
+    "image": {
+      "src": "/images/products/komod-letta-city-universalnyy.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-city-3-yaschika-2",
+    "name": "Комод LETTA City 3 ящика",
+    "price": 561000,
+    "image": {
+      "src": "/images/products/komod-letta-city-3-yaschika-2.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-boston-4-yaschika",
+    "name": "Комод LETTA Boston 4 ящика",
+    "price": 811000,
+    "image": {
+      "src": "/images/products/komod-letta-boston-4-yaschika.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-city-4-yaschika",
+    "name": "Комод LETTA City 4 ящика",
+    "price": 912000,
+    "image": {
+      "src": "/images/products/komod-letta-city-4-yaschika.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-neoletta",
+    "name": "Комод LETTA Neoletta",
+    "price": 1142000,
+    "image": {
+      "src": "/images/products/komod-letta-neoletta.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-frame-3-yaschika-s-polkami",
+    "name": "Комод LETTA Frame 3 ящика с полками",
+    "price": 735600,
+    "image": {
+      "src": "/images/products/komod-letta-frame-3-yaschika-s-polkami.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-loft-new-5-dvernyy-s-yaschikami",
+    "name": "Комод LETTA Loft New 5 дверный с ящиками",
+    "price": 872000,
+    "image": {
+      "src": "/images/products/komod-letta-loft-new-5-dvernyy-s-yaschikami.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "tumba-prikrovatnaya-letta-tokyo",
+    "name": "Тумба прикроватная LETTA Tokyo",
+    "price": 330000,
+    "image": {
+      "src": "/images/products/tumba-prikrovatnaya-letta-tokyo.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-tumba-letta-frame",
+    "name": "Комод тумба LETTA Frame",
+    "price": 885000,
+    "image": {
+      "src": "/images/products/komod-tumba-letta-frame.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-loft-new-5-dvernyy-s-yaschikami-2",
+    "name": "Комод LETTA Loft New 5 дверный с ящиками",
+    "price": 872000,
+    "image": {
+      "src": "/images/products/komod-letta-loft-new-5-dvernyy-s-yaschikami-2.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-estetika-3h-dvernyy-s-yaschikami",
+    "name": "Комод LETTA Estetika 3х дверный с ящиками",
+    "price": 1047000,
+    "image": {
+      "src": "/images/products/komod-letta-estetika-3h-dvernyy-s-yaschikami.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-tumba-letta-frame-2",
+    "name": "Комод тумба LETTA Frame",
+    "price": 885000,
+    "image": {
+      "src": "/images/products/komod-tumba-letta-frame-2.jpg",
+      "width": 900,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-city-5-yaschikov-cement",
+    "name": "Комод LETTA City 5 ящиков Цемент",
+    "price": 872000,
+    "image": {
+      "src": "/images/products/komod-letta-city-5-yaschikov-cement.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "pismennyy-stol",
+    "name": "Письменный стол",
+    "price": 657000,
+    "image": {
+      "src": "/images/products/pismennyy-stol.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "stol-rabochiy-kompyuternyy",
+    "name": "Стол рабочий компьютерный",
+    "price": 1250000,
+    "image": {
+      "src": "/images/products/stol-rabochiy-kompyuternyy.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "stol-pismennyy-rabochiy-city",
+    "name": "Стол письменный рабочий City",
+    "price": 1250000,
+    "image": {
+      "src": "/images/products/stol-pismennyy-rabochiy-city.jpg",
+      "width": 900,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "stol-manikyurnyy-skladnoy",
+    "name": "Стол маникюрный складной",
+    "price": 561000,
+    "image": {
+      "src": "/images/products/stol-manikyurnyy-skladnoy.jpg",
+      "width": 900,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-boston-4-yaschika-2",
+    "name": "Комод LETTA Boston 4 ящика",
+    "price": 811000,
+    "image": {
+      "src": "/images/products/komod-letta-boston-4-yaschika-2.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-city-4-yaschika-2",
+    "name": "Комод LETTA City 4 ящика",
+    "price": 912000,
+    "image": {
+      "src": "/images/products/komod-letta-city-4-yaschika-2.jpg",
+      "width": 840,
+      "height": 840
+    }
+  },
+  {
+    "slug": "komod-letta-frame-3-yaschika-s",
+    "name": "Комод LETTA Frame 3 ящика с",
+    "price": 735600,
+    "image": {
+      "src": "/images/products/komod-letta-frame-3-yaschika-s.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-neoletta-2",
+    "name": "Комод LETTA Neoletta",
+    "price": 1142000,
+    "image": {
+      "src": "/images/products/komod-letta-neoletta-2.jpg",
+      "width": 550,
+      "height": 550
+    }
+  },
+  {
+    "slug": "kompyuternyy-stol-letta",
+    "name": "Компьютерный стол Letta",
+    "price": 872000,
+    "image": {
+      "src": "/images/products/kompyuternyy-stol-letta.jpg",
+      "width": 840,
+      "height": 1120
+    }
+  },
+  {
+    "slug": "komod-letta-frame-3-yaschika-s-2",
+    "name": "Комод LETTA Frame 3 ящика с",
+    "price": 735600,
+    "image": {
+      "src": "/images/products/komod-letta-frame-3-yaschika-s-2.jpg",
+      "width": 840,
+      "height": 840
+    }
+  },
+  {
+    "slug": "komod-letta-neoletta-3",
+    "name": "Комод LETTA Neoletta",
+    "price": 1142000,
+    "image": {
+      "src": "/images/products/komod-letta-neoletta-3.jpg",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  {
+    "slug": "kompyuternyy-stol-letta-2",
+    "name": "Компьютерный стол Letta",
+    "price": 872000,
+    "image": {
+      "src": "/images/products/kompyuternyy-stol-letta-2.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  },
+  {
+    "slug": "komod-letta-frame-3-yaschika-s-3",
+    "name": "Комод LETTA Frame 3 ящика с",
+    "price": 735600,
+    "image": {
+      "src": "/images/products/komod-letta-frame-3-yaschika-s-3.jpg",
+      "width": 840,
+      "height": 692
+    }
+  },
+  {
+    "slug": "komod-letta-neoletta-4",
+    "name": "Комод LETTA Neoletta",
+    "price": 1142000,
+    "image": {
+      "src": "/images/products/komod-letta-neoletta-4.jpg",
+      "width": 840,
+      "height": 840
+    }
+  },
+  {
+    "slug": "kompyuternyy-stol-letta-3",
+    "name": "Компьютерный стол Letta",
+    "price": 872000,
+    "image": {
+      "src": "/images/products/kompyuternyy-stol-letta-3.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  },
+  {
+    "slug": "komod-letta-frame-3-yaschika-s-4",
+    "name": "Комод LETTA Frame 3 ящика с",
+    "price": 735600,
+    "image": {
+      "src": "/images/products/komod-letta-frame-3-yaschika-s-4.jpg",
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "komod-letta-neoletta-5",
+    "name": "Комод LETTA Neoletta",
+    "price": 1142000,
+    "image": {
+      "src": "/images/products/komod-letta-neoletta-5.jpg",
+      "width": 550,
+      "height": 550
+    }
+  },
+  {
+    "slug": "kompyuternyy-stol-letta-4",
+    "name": "Компьютерный стол Letta",
+    "price": 872000,
+    "image": {
+      "src": "/images/products/kompyuternyy-stol-letta-4.jpg",
+      "width": 900,
+      "height": 1200
+    }
+  }
+]

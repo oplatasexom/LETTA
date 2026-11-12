@@ -1,0 +1,34 @@
+Сотрудничество и дизайн интерьера_моб [FRAME 281:2008]  @0,0 375×7439  fill:#ffffff
+  Header [FRAME 281:2011]  @0,0 375×76  fill:#ffffff  shadow:[0px 1px 6px 0px rgb(0 0 0 / 0.08)]
+    Group_48292 1 [FRAME 281:2012]  @125,18 124×40
+      Vector [VECTOR 281:2013]  @125,18 124×40  fill:#e11e29
+      Vector [VECTOR 281:2014]  @215.35,27.01 18.84×21.55  fill:#ffffff
+      Vector [VECTOR 281:2015]  @195.24,27.29 15.37×21.27  fill:#ffffff
+      Vector [VECTOR 281:2016]  @174.49,27.29 15.37×21.27  fill:#ffffff
+      Vector [VECTOR 281:2017]  @157.97,27.29 12.41×21.02  fill:#ffffff
+      Vector [VECTOR 281:2018]  @140.09,27.01 12.41×21.3  fill:#ffffff
+    menu-03 [INSTANCE 281:2019]  @16,26 24×24
+      Icon [VECTOR I281:2019;1007:10084]  @19,32 18×12  stroke:#1b1b1b/2
+    tablet-01 [INSTANCE 281:2020]  @335,26 24×24
+      Icon [VECTOR I281:2020;1007:10866]  @339,28 16×20  stroke:#1b1b1b/2
+  Frame 5796 [FRAME 281:3410]  @0,76 375×48  flex:column gap:10 pad:16/16/16/16
+    Frame 4902 [FRAME 281:3411]  @16,92 343×16  flex:row gap:0 pad:0/0/0/0
+      Главная [TEXT 281:3412]  @16,92 41×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Главная"
+      Frame 4901 [FRAME 281:3413]  @57,92 22×16  flex:column gap:10 pad:8/6/8/6
+        Rectangle 22 [RECTANGLE 281:3414]  @63,100 10×1  fill:#d9d9d9
+      Дизайнерам [TEXT 281:3415]  @79,92 280×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Дизайнерам"
+  Frame 6009 [FRAME 281:3417]  @16,124 343×452  flex:column gap:32 pad:0/0/0/0
+    Frame 5962 [FRAME 281:3418]  @16,124 343×240
+      Frame 5928 [FRAME 281:3420]  @16,124 343×240  fill:image(FILL|906d45a40b318efeb005593cb100311de0061073)  r:4
+        image 16 [RECTANGLE 281:3433]  @16,124 343×240  fill:image(FILL|c2c183deb7ee3dfdffa59f509d50bf51d939976f)
+      Overlay+OverlayBlur [FRAME 281:3421]  @319,228 32×32  fill:#ffffff 40%  r:36  shadow:[BACKGROUND_BLUR 17]
+        Image [FRAME 281:3422]  @330.56,239.55 8.89×8.89
+          image [FRAME 281:3423]  @328,237 14×14
+            Vector [VECTOR 281:3424]  @332.2,237.7 7.3×12.16  fill:#1b1b1b
+      Overlay+OverlayBlur [FRAME 281:3425]  @24,228 32×32  fill:#ffffff 40%  r:36  shadow:[BACKGROUND_BLUR 17]
+        Image [FRAME 281:3426]  @35.56,239.55 8.89×8.89
+          image [FRAME 281:3427]  @33,237 14×14
+            Vector [VECTOR 281:3428]  @35.5,237.7 7.3×12.16  fill:#1b1b1b
+    Frame 5815 [FRAME 281:3429]  @16,396 343×180  flex:column gap:16 pad:0/0/0/0
+      Как начать сотрудничество [TEXT 281:3430]  @16,396 343×68  fill:#1b1b1b  font:Myriad Pro 600 28/34 ls:0  "Как начать сотрудничество"
+      Приглашаем к взаимовыгодному сотрудничеству креативных дизайнеров, архитекторов и декораторов - всех, кто сделал дизайн интерьера своим призванием [TEXT 281:3431]  @16,480 343×96  fill:#1b1b1b  font:Myriad Pro 400 16/24 ls:0  "Приглашаем к взаимовыгодному сотрудничеству креативных дизайнеров, архитекторов и декорато"

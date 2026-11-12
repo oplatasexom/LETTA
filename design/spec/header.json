@@ -1,0 +1,432 @@
+[
+  {
+    "depth": 0,
+    "path": "Header",
+    "name": "Header",
+    "type": "COMPONENT",
+    "visible": true,
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 102,
+    "fill": "#ffffff",
+    "effects": [
+      "0px 1px 6px 0px rgb(0 0 0 / 0.08)"
+    ]
+  },
+  {
+    "depth": 1,
+    "path": "Header / Frame 43",
+    "name": "Frame 43",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 26,
+    "w": 357,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Header / Frame 43 / Frame 6008",
+    "name": "Frame 6008",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 32,
+    "w": 182,
+    "h": 38,
+    "layout": {
+      "direction": "row",
+      "gap": 12,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 43 / Frame 6008 / Frame 6089",
+    "name": "Frame 6089",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 32,
+    "w": 38,
+    "h": 38,
+    "fill": "#e11e29 8%",
+    "radius": 100
+  },
+  {
+    "depth": 4,
+    "path": "Header / Frame 43 / Frame 6008 / Frame 6089 / tablet-01",
+    "name": "tablet-01",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1212,
+    "y": 41,
+    "w": 20,
+    "h": 20
+  },
+  {
+    "depth": 5,
+    "path": "Header / Frame 43 / Frame 6008 / Frame 6089 / tablet-01 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1215.33,
+    "y": 42.67,
+    "w": 13.33,
+    "h": 16.67,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 43 / Frame 6008 / +7 953 577 03 04",
+    "name": "+7 953 577 03 04",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1253,
+    "y": 40,
+    "w": 132,
+    "h": 22,
+    "fill": "#1b1b1b",
+    "text": "+7 953 577 03 04",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Header / Frame 43 / Frame 4",
+    "name": "Frame 4",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1409,
+    "y": 26,
+    "w": 151,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#e11e29",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        18,
+        14,
+        18
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 43 / Frame 4 / Стать дилером",
+    "name": "Стать дилером",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1427,
+    "y": 40,
+    "w": 115,
+    "h": 22,
+    "fill": "#e11e29",
+    "text": "Стать дилером",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 1,
+    "path": "Header / Frame 6088",
+    "name": "Frame 6088",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 26,
+    "w": 728,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 2,
+    "path": "Header / Frame 6088 / Group_48292 1",
+    "name": "Group_48292 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 26,
+    "w": 152,
+    "h": 50
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 360,
+    "y": 26,
+    "w": 152,
+    "h": 50,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 470.75,
+    "y": 37.26,
+    "w": 23.09,
+    "h": 26.94,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 446.1,
+    "y": 37.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 420.66,
+    "y": 37.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 400.42,
+    "y": 37.61,
+    "w": 15.22,
+    "h": 26.28,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 378.5,
+    "y": 37.26,
+    "w": 15.22,
+    "h": 26.63,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 2,
+    "path": "Header / Frame 6088 / Frame 45",
+    "name": "Frame 45",
+    "type": "FRAME",
+    "visible": true,
+    "x": 536,
+    "y": 39,
+    "w": 552,
+    "h": 24,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Frame 45 / Каталог",
+    "name": "Каталог",
+    "type": "TEXT",
+    "visible": true,
+    "x": 536,
+    "y": 39,
+    "w": 57,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Каталог",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Frame 45 / Партнерам",
+    "name": "Партнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 617,
+    "y": 39,
+    "w": 78,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Партнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Frame 45 / Дизайнерам",
+    "name": "Дизайнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 719,
+    "y": 39,
+    "w": 89,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Дизайнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Frame 45 / О нас",
+    "name": "О нас",
+    "type": "TEXT",
+    "visible": true,
+    "x": 832,
+    "y": 39,
+    "w": 39,
+    "h": 24,
+    "fill": "#424242",
+    "text": "О нас",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Frame 45 / Схема сборки",
+    "name": "Схема сборки",
+    "type": "TEXT",
+    "visible": true,
+    "x": 895,
+    "y": 39,
+    "w": 99,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Схема сборки",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 3,
+    "path": "Header / Frame 6088 / Frame 45 / Контакты",
+    "name": "Контакты",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1018,
+    "y": 39,
+    "w": 70,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Контакты",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  }
+]

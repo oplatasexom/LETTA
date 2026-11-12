@@ -1,0 +1,303 @@
+Каталог [FRAME 156:1237]  @0,0 1920×2897  fill:#ffffff
+  Frame 5796 [FRAME 156:1243]  @0,101 1920×48  flex:column gap:10 pad:16/360/16/360
+    Frame 4902 [FRAME 156:1244]  @360,117 1200×16  flex:row gap:0 pad:0/0/0/0
+      Главная [TEXT 156:1245]  @360,117 41×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Главная"
+      Frame 4901 [FRAME 156:1246]  @401,117 22×16  flex:column gap:10 pad:8/6/8/6
+        Rectangle 22 [RECTANGLE 156:1247]  @407,125 10×1  fill:#d9d9d9
+      Каталог [TEXT 156:1248]  @423,117 1137×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Каталог"
+  Frame 5032 [FRAME 156:1389]  @360,235 201×1325  flex:column gap:24 pad:0/0/0/0
+    Frame 6124 [FRAME 335:846]  @360,235 201×191  flex:column gap:16 pad:0/0/0/0
+      Цена, ₽ [TEXT 156:1394]  @360,235 201×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "Цена, ₽"
+      Frame 5031 [FRAME 156:1395]  @360,273 201×153  flex:column gap:20 pad:0/0/0/0
+        Group 1229 [GROUP 156:1396]  @360,273 201×28
+          Rectangle 29 [RECTANGLE 156:1397]  @381,286 156×3  fill:#efefef
+          Rectangle 30 [RECTANGLE 157:80]  @381,286 104×3  fill:#e11e29
+          Frame 4990 [FRAME 156:1398]  @360,273 28×28  fill:#ffffff  r:100  shadow:[0px 2px 6px 0px rgb(0 0 0 / 0.15)]
+          Frame 4991 [FRAME 156:1399]  @533,273 28×28  fill:#ffffff  r:100  shadow:[0px 2px 6px 0px rgb(0 0 0 / 0.15)]
+        Frame 5030 [FRAME 156:1400]  @360,321 201×84  flex:column gap:8 pad:0/0/0/0
+          Frame 4992 [FRAME 156:1401]  @360,321 201×38  stroke:#d9d9d9/1  r:4  flex:column gap:10 pad:9/8/9/8
+            Frame 4994 [FRAME 156:1402]  @368,330 185×20  flex:row gap:8 pad:0/0/0/0
+              Frame 4993 [FRAME 156:1403]  @368,330 168×20  flex:row gap:6 pad:0/0/0/0
+                от [TEXT 156:1404]  @368,330 14×20  fill:#d9d9d9  font:Myriad Pro 400 14/20 ls:0  "от"
+                50 000 [TEXT 156:1405]  @388,330 148×20  fill:#212121  font:Myriad Pro 400 14/20 ls:0  "50 000"
+              ₽ [TEXT 156:1406]  @544,330 9×20  fill:#d9d9d9  font:Myriad Pro 400 14/20 ls:0  "₽"
+          Frame 4994 [FRAME 156:1407]  @360,367 201×38  stroke:#d9d9d9/1  r:4  flex:column gap:10 pad:9/8/9/8
+            Frame 4994 [FRAME 156:1408]  @368,376 185×20  flex:row gap:8 pad:0/0/0/0
+              Frame 4993 [FRAME 156:1409]  @368,376 168×20  flex:row gap:6 pad:0/0/0/0
+                от [TEXT 156:1410]  @368,376 14×20  fill:#d9d9d9  font:Myriad Pro 400 14/20 ls:0  "от"
+                250 000 [TEXT 156:1411]  @388,376 148×20  fill:#212121  font:Myriad Pro 400 14/20 ls:0  "250 000"
+              ₽ [TEXT 156:1412]  @544,376 9×20  fill:#d9d9d9  font:Myriad Pro 400 14/20 ls:0  "₽"
+        Rectangle 32 [RECTANGLE 156:1413]  @360,425 201×1  fill:#d9d9d9
+    Frame 5335 [FRAME 156:1414]  @360,450 201×243  flex:column gap:24 pad:0/0/0/0
+      Frame 5336 [FRAME 156:1415]  @360,450 201×22  flex:row gap:12 pad:0/0/0/0
+        Готовые решения [TEXT 156:1416]  @360,450 201×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "Готовые решения"
+      Frame 5012 [FRAME 337:1236]  @360,496 201×172  flex:column gap:18 pad:0/0/0/0
+        Frame 4999 [FRAME 337:1237]  @360,496 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1238]  @360,496 20×20  stroke:#d9d9d9/1  r:3
+          Для офиса [TEXT 337:1239]  @391,496 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Для офиса"
+        Frame 5001 [FRAME 337:1240]  @360,534 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1241]  @360,534 20×20  stroke:#d9d9d9/1  r:3
+          Гостиные [TEXT 337:1242]  @391,534 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Гостиные"
+        Frame 5011 [FRAME 337:1243]  @360,572 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1244]  @360,572 20×20  stroke:#d9d9d9/1  r:3
+          Спальни [TEXT 337:1245]  @391,572 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Спальни"
+        Frame 5003 [FRAME 337:1246]  @360,610 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1247]  @360,610 20×20  stroke:#d9d9d9/1  r:3
+          Детские [TEXT 337:1248]  @391,610 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Детские"
+        Frame 5004 [FRAME 337:1249]  @360,648 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1250]  @360,648 20×20  stroke:#d9d9d9/1  r:3
+          Прихожие [TEXT 337:1251]  @391,648 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Прихожие"
+      Rectangle 32 [RECTANGLE 157:128]  @360,692 201×1  fill:#d9d9d9
+    Frame 6125 [FRAME 337:1149]  @360,717 201×573  flex:column gap:24 pad:0/0/0/0
+      Frame 5336 [FRAME 337:1150]  @360,717 201×22  flex:row gap:12 pad:0/0/0/0
+        Категория [TEXT 337:1151]  @360,717 201×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "Категория"
+      Frame 5003 [FRAME 337:1152]  @360,763 201×502  flex:column gap:18 pad:0/0/0/0
+        Frame 4999 [FRAME 337:1153]  @360,763 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1154]  @360,763 20×20  stroke:#d9d9d9/1  r:3
+          Вешалки [TEXT 337:1155]  @391,763 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Вешалки"
+        Frame 5010 [FRAME 337:1156]  @360,801 201×20  flex:row gap:11 pad:0/0/0/0
+          Component 5 [INSTANCE 337:1157]  @360,801 20×20  stroke:#3c9939/1  r:3
+            check [INSTANCE I337:1157;61:2284]  @364,805 12×12
+              Icon [VECTOR I337:1157;61:2284;1007:9796]  @366,808 8×5.5  stroke:#3c9939/2
+          Столы [TEXT 337:1158]  @391,801 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Столы "
+        Frame 6120 [FRAME 337:1159]  @360,839 201×84  flex:column gap:12 pad:0/0/0/0
+          Frame 6117 [FRAME 337:1160]  @360,839 201×20  flex:column gap:10 pad:0/0/0/30
+            Frame 5000 [FRAME 337:1161]  @390,839 171×20  flex:row gap:11 pad:0/0/0/0
+              Frame 4995 [FRAME 337:1162]  @390,839 20×20  stroke:#d9d9d9/1  r:3
+              Письменные [TEXT 337:1163]  @421,839 140×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Письменные"
+          Frame 6118 [FRAME 337:1164]  @360,871 201×20  flex:column gap:10 pad:0/0/0/30
+            Frame 5000 [FRAME 337:1165]  @390,871 171×20  flex:row gap:11 pad:0/0/0/0
+              Frame 4995 [FRAME 337:1166]  @390,871 20×20  stroke:#d9d9d9/1  r:3
+              Обеденные [TEXT 337:1167]  @421,871 140×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Обеденные "
+          Frame 6119 [FRAME 337:1168]  @360,903 201×20  flex:column gap:10 pad:0/0/0/30
+            Frame 5000 [FRAME 337:1169]  @390,903 171×20  flex:row gap:11 pad:0/0/0/0
+              Frame 4995 [FRAME 337:1170]  @390,903 20×20  stroke:#d9d9d9/1  r:3
+              Журнальные [TEXT 337:1171]  @421,903 140×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Журнальные"
+        Frame 5001 [FRAME 337:1172]  @360,941 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1173]  @360,941 20×20  stroke:#d9d9d9/1  r:3
+          Комоды [TEXT 337:1174]  @391,941 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Комоды"
+        Frame 5011 [FRAME 337:1175]  @360,979 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1176]  @360,979 20×20  stroke:#d9d9d9/1  r:3
+          Тумбы [TEXT 337:1177]  @391,979 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Тумбы"
+        Frame 5003 [FRAME 337:1178]  @360,1017 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1179]  @360,1017 20×20  stroke:#d9d9d9/1  r:3
+          Стеллажи [TEXT 337:1180]  @391,1017 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Стеллажи"
+        Frame 5004 [FRAME 337:1181]  @360,1055 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1182]  @360,1055 20×20  stroke:#d9d9d9/1  r:3
+          Шкафы [TEXT 337:1183]  @391,1055 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Шкафы"
+        Frame 5005 [FRAME 337:1184]  @360,1093 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1185]  @360,1093 20×20  stroke:#d9d9d9/1  r:3
+          Кресла [TEXT 337:1186]  @391,1093 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Кресла"
+        Frame 5006 [FRAME 337:1187]  @360,1131 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1188]  @360,1131 20×20  stroke:#d9d9d9/1  r:3
+          Обувницы [TEXT 337:1189]  @391,1131 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Обувницы"
+        Frame 5007 [FRAME 337:1190]  @360,1169 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1191]  @360,1169 20×20  stroke:#d9d9d9/1  r:3
+          Коробки для хранения [TEXT 337:1192]  @391,1169 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Коробки для хранения"
+        Frame 5008 [FRAME 337:1193]  @360,1207 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1194]  @360,1207 20×20  stroke:#d9d9d9/1  r:3
+          Полки [TEXT 337:1195]  @391,1207 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Полки"
+        Frame 5009 [FRAME 337:1196]  @360,1245 201×20  flex:row gap:11 pad:0/0/0/0
+          Frame 4995 [FRAME 337:1197]  @360,1245 20×20  stroke:#d9d9d9/1  r:3
+          Матрасы [TEXT 337:1198]  @391,1245 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "Матрасы"
+      Rectangle 32 [RECTANGLE 337:1199]  @360,1289 201×1  fill:#d9d9d9
+    Frame 5337 [FRAME 157:130]  @360,1314 201×246  flex:column gap:24 pad:0/0/0/0
+      Frame 5336 [FRAME 157:131]  @360,1314 201×22  flex:row gap:12 pad:0/0/0/0
+        Цвет [TEXT 157:132]  @360,1314 201×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "Цвет"
+      Frame 5022 [FRAME 157:133]  @360,1360 201×200  flex:column gap:18 pad:0/0/0/0
+        Frame 5003 [FRAME 157:134]  @360,1360 201×200  flex:column gap:16 pad:0/0/0/0
+          Frame 5000 [FRAME 157:138]  @360,1360 201×20  flex:row gap:11 pad:0/0/0/0
+            Frame 4995 [FRAME 157:139]  @360,1360 20×20  stroke:#d9d9d9/1  r:3
+            белый [TEXT 157:140]  @391,1360 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "белый"
+          Frame 5005 [FRAME 157:171]  @360,1396 201×20  flex:row gap:11 pad:0/0/0/0
+            Frame 4995 [FRAME 157:172]  @360,1396 20×20  stroke:#d9d9d9/1  r:3
+            черный [TEXT 157:173]  @391,1396 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "черный"
+          Frame 5001 [FRAME 157:141]  @360,1432 201×20  flex:row gap:11 pad:0/0/0/0
+            Frame 4995 [FRAME 157:142]  @360,1432 20×20  stroke:#d9d9d9/1  r:3
+            орех [TEXT 157:143]  @391,1432 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "орех"
+          Frame 5002 [FRAME 157:144]  @360,1468 201×20  flex:row gap:11 pad:0/0/0/0
+            Frame 4995 [FRAME 157:145]  @360,1468 20×20  stroke:#d9d9d9/1  r:3
+            серый [TEXT 157:146]  @391,1468 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "серый"
+          Frame 5003 [FRAME 157:147]  @360,1504 201×20  flex:row gap:11 pad:0/0/0/0
+            Frame 4995 [FRAME 157:148]  @360,1504 20×20  stroke:#d9d9d9/1  r:3
+            дуб [TEXT 157:149]  @391,1504 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "дуб"
+          Frame 5004 [FRAME 157:150]  @360,1540 201×20  flex:row gap:11 pad:0/0/0/0
+            Frame 4995 [FRAME 157:151]  @360,1540 20×20  stroke:#d9d9d9/1  r:3
+            дуб сонома [TEXT 157:152]  @391,1540 170×20  fill:#212121  font:Myriad Pro 400 16/20 ls:0  "дуб сонома"
+  Каталог [TEXT 156:1586]  @360,165 1200×38  fill:#1b1b1b  font:Myriad Pro 600 32/38 ls:0  "Каталог"
+  Frame 5941 [FRAME 157:182]  @593,235 967×2332  flex:column gap:24 pad:0/0/0/0
+    Frame 6121 [FRAME 332:864]  @593,235 967×40  flex:row gap:24 pad:0/0/0/0
+      Frame 4992 [FRAME 157:174]  @593,235 306×40  stroke:#d9d9d9/1  r:4  flex:column gap:10 pad:10/16/10/16
+        Frame 4993 [FRAME 157:175]  @609,245 274×20  flex:row gap:6 pad:0/0/0/0
+          Популярные [TEXT 157:176]  @609,245 248×20  fill:#050505  font:Myriad Pro 400 16/20 ls:0  "Популярные"
+          CaretRight [INSTANCE 157:177]  @863,245 20×20
+            CaretRight [GROUP I157:177;6:6079]  @863,245 20×20
+              Vector [VECTOR I157:177;6:6080]  @863,245 20×20
+              Vector [VECTOR I157:177;6:6081]  @866.75,252.5 12.5×6.25  stroke:#969696/2
+      Frame 5946 [FRAME 332:857]  @1362,235 198×40  stroke:#d9d9d9/1  r:4  flex:column gap:10 pad:10/16/10/16
+        Frame 4993 [FRAME 332:858]  @1378,245 166×20  flex:row gap:6 pad:0/0/0/0
+          Показывать 10 фото [TEXT 332:859]  @1378,245 140×20  fill:#050505  font:Myriad Pro 400 16/20 ls:0  "Показывать 10 фото"
+          CaretRight [INSTANCE 332:860]  @1524,245 20×20
+            CaretRight [GROUP I332:860;6:6079]  @1524,245 20×20
+              Vector [VECTOR I332:860;6:6080]  @1524,245 20×20
+              Vector [VECTOR I332:860;6:6081]  @1527.75,252.5 12.5×6.25  stroke:#969696/2
+    Frame 5945 [FRAME 157:241]  @593,299 967×2126  flex:column gap:32 pad:0/0/0/0
+      Frame 5940 [FRAME 156:1613]  @593,299 967×384  flex:row gap:24 pad:0/0/0/0
+        Frame 5942 [FRAME 157:195]  @593,299 306.33×384  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:196]  @593,299 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:197]  @593,299 306×306  fill:image(FILL|93bed126eff8cbd4f1be10f17adad181a8801b8a)
+          Шкаф комод LETTA Frame [TEXT 157:198]  @593,621 306.33×26  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Шкаф комод LETTA Frame"
+          12 500 ₽ [TEXT 157:199]  @593,663 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "12 500 ₽"
+        Frame 5943 [FRAME 157:215]  @923.33,299 306.33×384  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:216]  @923.33,299 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:217]  @923.33,299 306×306  fill:image(FILL|bd05be7430301a2ca00293140610235c5840cc85)
+          Комод LETTA City 3 ящика [TEXT 157:218]  @923.33,621 306.33×26  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA City 3 ящика "
+          6 570 ₽ [TEXT 157:219]  @923.33,663 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "6 570 ₽"
+        Frame 5944 [FRAME 157:220]  @1253.67,299 306.33×384  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:221]  @1253.67,299 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:222]  @1253.67,299 306×306  fill:image(FILL|1a4590fa51c90cd26cb2555c7fd31378900dabbb)
+          Комод LETTA City универсальный [TEXT 157:223]  @1253.67,621 306.33×26  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA City универсальный "
+          12 500 ₽ [TEXT 157:224]  @1253.67,663 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "12 500 ₽"
+      Frame 5941 [FRAME 157:225]  @593,715 967×384  flex:row gap:24 pad:0/0/0/0
+        Frame 5942 [FRAME 157:226]  @593,715 306.33×384  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:227]  @593,715 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:228]  @593,715 306×306  fill:image(FILL|c2a6f8f6b6493230f24cbc9913d6d8740e30f303)
+          Комод LETTA City 3 ящика [TEXT 157:229]  @593,1037 306.33×26  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA City 3 ящика "
+          5 610 ₽ [TEXT 157:230]  @593,1079 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "5 610 ₽"
+        Frame 5943 [FRAME 157:231]  @923.33,715 306.33×384  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:232]  @923.33,715 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:233]  @923.33,715 306×306  fill:image(FILL|5dc8d4b830b7a9f1907b3de30ce870745b978054)
+          Комод LETTA Boston 4 ящика [TEXT 157:234]  @923.33,1037 306.33×26  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA Boston 4 ящика "
+          8 110 ₽ [TEXT 157:235]  @923.33,1079 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "8 110 ₽"
+        Frame 5944 [FRAME 157:236]  @1253.67,715 306.33×384  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:237]  @1253.67,715 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:238]  @1253.67,715 306×306  fill:image(FILL|da4a2522778d6ea1c1cd4ec77c623000d89ca547)
+          Комод LETTA City 4 ящика [TEXT 157:239]  @1253.67,1037 306.33×26  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA City 4 ящика "
+          9 120 ₽ [TEXT 157:240]  @1253.67,1079 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "9 120 ₽"
+      Frame 5942 [FRAME 157:242]  @593,1131 967×410  flex:row gap:24 pad:0/0/0/0
+        Frame 5942 [FRAME 157:243]  @593,1131 306.33×410  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:244]  @593,1131 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:245]  @593,1131 306×306  fill:image(FILL|5bc6521cd11aaac472b50b67b727144676f510f8)
+          Комод LETTA Neoletta [TEXT 157:246]  @593,1453 306.33×52  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA Neoletta "
+          11 420 ₽ [TEXT 157:247]  @593,1521 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "11 420 ₽"
+        Frame 5943 [FRAME 157:248]  @923.33,1131 306.33×410  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:249]  @923.33,1131 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:250]  @923.33,1131 306×306  fill:image(FILL|c5d05688f129d4a281de583b9ba395f0f9b4cb7e)
+          Комод LETTA Frame 3 ящика с полками [TEXT 157:251]  @923.33,1453 306.33×52  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA Frame 3 ящика с полками"
+          7 356 ₽ [TEXT 157:252]  @923.33,1521 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "7 356 ₽"
+        Frame 5944 [FRAME 157:253]  @1253.67,1131 306.33×410  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:254]  @1253.67,1131 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:255]  @1253.67,1131 306×306  fill:image(FILL|33612a8dd7f834e787569b56bc8a8c2667ed41dd)
+          Комод LETTA Loft New 5 дверный с ящиками [TEXT 157:256]  @1253.67,1453 306.33×52  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA Loft New 5 дверный с ящиками "
+          8 720 ₽ [TEXT 157:257]  @1253.67,1521 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "8 720 ₽"
+      Frame 5943 [FRAME 157:261]  @593,1573 967×410  flex:row gap:24 pad:0/0/0/0
+        Frame 5942 [FRAME 157:262]  @593,1573 306.33×410  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:263]  @593,1573 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:264]  @593,1573 306×306  fill:image(FILL|3f8af5d4b4a809fbdcf2b7cc4317a72646113d2c)
+          Тумба прикроватная LETTA Tokyo [TEXT 157:265]  @593,1895 306.33×52  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Тумба прикроватная LETTA Tokyo "
+          3 300 ₽ [TEXT 157:266]  @593,1963 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "3 300 ₽"
+        Frame 5943 [FRAME 157:267]  @923.33,1573 306.33×410  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:268]  @923.33,1573 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:269]  @923.33,1573 306×306  fill:image(FILL|faf3c4bdab446fa2839916a2dca4f497024774a5)
+          Комод тумба LETTA Frame [TEXT 157:270]  @923.33,1895 306.33×52  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод тумба LETTA Frame "
+          8 850 ₽ [TEXT 157:271]  @923.33,1963 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "8 850 ₽"
+        Frame 5944 [FRAME 157:272]  @1253.67,1573 306.33×410  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:273]  @1253.67,1573 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:274]  @1253.67,1573 306×306  fill:image(FILL|8fdaca47b7efe764419c4317a64b3dc04c707762)
+          Комод LETTA Loft New 5 дверный с ящиками [TEXT 157:275]  @1253.67,1895 306.33×52  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA Loft New 5 дверный с ящиками "
+          8 720 ₽ [TEXT 157:276]  @1253.67,1963 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "8 720 ₽"
+      Frame 5944 [FRAME 157:277]  @593,2015 967×410  flex:row gap:24 pad:0/0/0/0
+        Frame 5942 [FRAME 157:278]  @593,2015 306.33×410  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:279]  @593,2015 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:280]  @593,2015 306×306  fill:image(FILL|b024bcf587b93f8b41eaf861ef705445080180dd)
+          Комод LETTA Estetika 3х дверный с ящиками [TEXT 157:281]  @593,2337 306.33×52  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA Estetika 3х дверный с ящиками "
+          10 470 ₽ [TEXT 157:282]  @593,2405 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "10 470 ₽"
+        Frame 5943 [FRAME 157:283]  @923.33,2015 306.33×410  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:284]  @923.33,2015 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:285]  @923.33,2015 306×306  fill:image(FILL|34ccc1d6540234bc0d6c6b6399ec45e4a6bf94b6)
+          Комод тумба LETTA Frame [TEXT 157:286]  @923.33,2337 306.33×52  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод тумба LETTA Frame "
+          8 850 ₽ [TEXT 157:287]  @923.33,2405 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "8 850 ₽"
+        Frame 5944 [FRAME 157:288]  @1253.67,2015 306.33×410  flex:column gap:16 pad:0/0/0/0
+          Frame 5876 [FRAME 157:289]  @1253.67,2015 306.33×306  fill:#f2f3f5  r:4
+            image [RECTANGLE 157:290]  @1253.67,2015 306×306  fill:image(FILL|f9f58cb2ec39c6df0feea59ae7d27ab9137f2b6a)
+          Комод LETTA City 5 ящиков Цемент [TEXT 157:291]  @1253.67,2337 306.33×52  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "Комод LETTA City 5 ящиков Цемент"
+          8 720 ₽ [TEXT 157:292]  @1253.67,2405 306.33×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "8 720 ₽"
+    Frame 5047 [FRAME 157:300]  @593,2449 967×118  flex:column gap:24 pad:0/0/0/0
+      Frame 4887 [FRAME 157:301]  @593,2449 967×52  fill:#f2f3f5  r:4  flex:row gap:10 pad:16/407/16/407
+        ArrowsClockwise [COMPONENT 157:302]  @1014,2465 20×20
+          ArrowsClockwise [GROUP 157:303]  @1014,2465 20×20
+            Vector [VECTOR 157:304]  @1014,2465 20×20
+            Vector [VECTOR 157:305]  @1027.76,2469.04 3.75×3.75  stroke:#e11e29/2
+            Vector [VECTOR 157:306]  @1019.14,2468.13 12.37×4.67  stroke:#e11e29/2
+            Vector [VECTOR 157:307]  @1016.49,2477.21 3.75×3.75  stroke:#e11e29/2
+            Vector [VECTOR 157:308]  @1016.49,2477.21 12.37×4.67  stroke:#e11e29/2
+        Показать еще [TEXT 157:309]  @1044,2465 95×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "Показать еще"
+      Frame 5046 [FRAME 157:310]  @593,2525 967×42  flex:row gap:24 pad:0/0/0/0
+        Frame 5044 [FRAME 157:311]  @932.5,2525 41×42  stroke:#e11e29/1  r:8  flex:column gap:10 pad:11/16/11/16
+          1 [TEXT 157:312]  @948.5,2536 9×20  fill:#e11e29  font:Myriad Pro 400 16/20 ls:0  "1"
+        Frame 5045 [FRAME 157:313]  @997.5,2536 223×20  flex:row gap:40 pad:0/0/0/0
+          2 [TEXT 157:314]  @997.5,2536 9×20  fill:#1b1b1b  font:Myriad Pro 400 16/20 ls:0  "2"
+          3 [TEXT 157:315]  @1046.5,2536 9×20  fill:#1b1b1b  font:Myriad Pro 400 16/20 ls:0  "3"
+          ... [TEXT 157:316]  @1095.5,2536 10×20  fill:#1b1b1b  font:Myriad Pro 400 16/20 ls:0  "..."
+          34 [TEXT 157:317]  @1145.5,2536 17×20  fill:#1b1b1b  font:Myriad Pro 400 16/20 ls:0  "34"
+          CaretDown [INSTANCE 157:318]  @1202.5,2537 18×18
+            CaretDown [GROUP I157:318;38:1914]  @1202.5,2537 18×18
+              Vector [VECTOR I157:318;38:1915]  @1202.5,2537 18×18
+              Vector [VECTOR I157:318;38:1916]  @1209.25,2540.38 5.63×11.25  stroke:#d9d9d9/2
+  Header [INSTANCE 281:2706]  @0,0 1920×102  fill:#ffffff  shadow:[0px 1px 6px 0px rgb(0 0 0 / 0.08)]
+    Frame 43 [FRAME I281:2706;281:2580]  @1203,26 357×50  flex:row gap:24 pad:0/0/0/0
+      Frame 6008 [FRAME I281:2706;281:2581]  @1203,32 182×38  flex:row gap:12 pad:0/0/0/0
+        Frame 6089 [FRAME I281:2706;281:2600]  @1203,32 38×38  fill:#e11e29 8%  r:100
+          tablet-01 [INSTANCE I281:2706;281:2601]  @1212,41 20×20
+            Icon [VECTOR I281:2706;281:2601;1007:10866]  @1215.33,42.67 13.33×16.67  stroke:#e11e29/2
+        +7 953 577 03 04 [TEXT I281:2706;281:2583]  @1253,40 132×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "+7 953 577 03 04"
+      Frame 4 [FRAME I281:2706;281:2584]  @1409,26 151×50  fill:#ffffff  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/18/14/18
+        Стать дилером [TEXT I281:2706;281:2585]  @1427,40 115×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+    Frame 6088 [FRAME I281:2706;281:2596]  @360,26 728×50  flex:row gap:24 pad:0/0/0/0
+      Group_48292 1 [FRAME I281:2706;281:2566]  @360,26 152×50
+        Vector [VECTOR I281:2706;281:2567]  @360,26 152×50  fill:#e11e29
+        Vector [VECTOR I281:2706;281:2568]  @470.75,37.26 23.09×26.94  fill:#ffffff
+        Vector [VECTOR I281:2706;281:2569]  @446.1,37.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR I281:2706;281:2570]  @420.66,37.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR I281:2706;281:2571]  @400.42,37.61 15.22×26.28  fill:#ffffff
+        Vector [VECTOR I281:2706;281:2572]  @378.5,37.26 15.22×26.63  fill:#ffffff
+      Frame 45 [FRAME I281:2706;281:2588]  @536,39 552×24  flex:row gap:24 pad:0/0/0/0
+        Каталог [TEXT I281:2706;281:2589]  @536,39 57×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+        Партнерам [TEXT I281:2706;281:2590]  @617,39 78×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+        Дизайнерам [TEXT I281:2706;281:2591]  @719,39 89×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+        О нас [TEXT I281:2706;281:2592]  @832,39 39×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+        Схема сборки [TEXT I281:2706;281:2593]  @895,39 99×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Схема сборки"
+        Контакты [TEXT I281:2706;281:2594]  @1018,39 70×24  fill:#424242  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"
+  Футер [INSTANCE 281:2994]  @0,2669 1920×228  fill:#f2f3f5  flex:column gap:52 pad:52/360/52/360
+    Frame 5865 [FRAME I281:2994;281:2879]  @360,2721 1200×50  flex:row gap:225 pad:0/0/0/0
+      Frame 5864 [FRAME I281:2994;281:2880]  @360,2721 843×50  flex:row gap:32 pad:0/0/0/0
+        Group_48292 1 [FRAME I281:2994;281:2881]  @360,2721 152×50
+          Vector [VECTOR I281:2994;281:2882]  @360,2721 152×50  fill:#e11e29
+          Vector [VECTOR I281:2994;281:2883]  @470.75,2732.26 23.09×26.94  fill:#ffffff
+          Vector [VECTOR I281:2994;281:2884]  @446.1,2732.61 18.84×26.59  fill:#ffffff
+          Vector [VECTOR I281:2994;281:2885]  @420.66,2732.61 18.84×26.59  fill:#ffffff
+          Vector [VECTOR I281:2994;281:2886]  @400.42,2732.61 15.22×26.28  fill:#ffffff
+          Vector [VECTOR I281:2994;281:2887]  @378.5,2732.26 15.22×26.63  fill:#ffffff
+        Frame 45 [FRAME I281:2994;281:2888]  @544,2734 552×24  flex:row gap:24 pad:0/0/0/0
+          Каталог [TEXT I281:2994;281:2889]  @544,2734 57×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+          Партнерам [TEXT I281:2994;281:2890]  @625,2734 78×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+          Дизайнерам [TEXT I281:2994;281:2891]  @727,2734 89×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+          О нас [TEXT I281:2994;281:2892]  @840,2734 39×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+          Схема сборки [TEXT I281:2994;281:2924]  @903,2734 99×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Схема сборки"
+          Контакты [TEXT I281:2994;281:2893]  @1026,2734 70×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"
+      Frame 43 [FRAME I281:2994;281:2915]  @1203,2721 357×50  flex:row gap:24 pad:0/0/0/0
+        Frame 6008 [FRAME I281:2994;281:2916]  @1203,2727 182×38  flex:row gap:12 pad:0/0/0/0
+          Frame 6089 [FRAME I281:2994;281:2917]  @1203,2727 38×38  fill:#e11e29 8%  r:100
+            tablet-01 [INSTANCE I281:2994;281:2918]  @1212,2736 20×20
+              Icon [VECTOR I281:2994;281:2918;1007:10866]  @1215.33,2737.67 13.33×16.67  stroke:#e11e29/2
+          +7 953 577 03 04 [TEXT I281:2994;281:2919]  @1253,2735 132×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "+7 953 577 03 04"
+        Frame 4 [FRAME I281:2994;281:2920]  @1409,2721 151×50  fill:#f2f3f5  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/18/14/18
+          Стать дилером [TEXT I281:2994;281:2921]  @1427,2735 115×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+    Frame 5894 [FRAME I281:2994;281:2900]  @360,2823 1200×22  flex:row gap:247 pad:0/0/0/0
+      ©Все права защищены 2010-2024 [TEXT I281:2994;281:2901]  @360,2826 196×16  fill:#3e3e3e  opacity:0.99  font:Myriad Pro 400 12/16 ls:0  "©Все права защищены 2010-2024"
+      Frame 5895 [FRAME I281:2994;281:2902]  @556,2823 1004×22  flex:row gap:16 pad:0/0/0/0
+        Мы на маркетплейсах [TEXT I281:2994;281:2903]  @1372,2826 114×16  fill:#3e3e3e  font:Myriad Pro 400 12/16 ls:0  "Мы на маркетплейсах"
+        Frame 17 [FRAME I281:2994;281:2904]  @1502,2823 58×22  flex:row gap:-4 pad:0/0/0/0
+          pngimg.com - ozon_PNG3 2 [RECTANGLE I281:2994;281:2905]  @1502,2823 22×22  fill:image(FILL|e17db5c5a6575a9b6a233b7eaa482eaea89898a1)  r:100
+          pngimg.com - ozon_PNG3 1 [RECTANGLE I281:2994;281:2906]  @1520,2823 22×22  fill:image(FILL|f21282b1cf2744187f2f844ca1e508b507e2b29f)
+          pngimg.com - ozon_PNG3 3 [RECTANGLE I281:2994;281:2907]  @1538,2823 22×22  fill:image(FILL|fdf7e22aa70464044a051589323ac112d7a93099)

@@ -1,0 +1,359 @@
+Главная_моб [FRAME]  @0,0 375×10117  fill:#ffffff
+  Frame 5962 [FRAME]  @16,92 343×240
+    image [RECTANGLE]  @16,92 343×240  fill:image(FILL)  r:4
+    Overlay+OverlayBlur [FRAME]  @319,196 32×32  fill:#ffffff 40%  r:36  shadow:[BACKGROUND_BLUR 17]
+      Image [FRAME]  @330.56,207.55 8.89×8.89
+        image [FRAME]  @328,205 14×14
+          Vector [VECTOR]  @332.2,205.7 7.3×12.16  fill:#1b1b1b
+    Overlay+OverlayBlur [FRAME]  @24,196 32×32  fill:#ffffff 40%  r:36  shadow:[BACKGROUND_BLUR 17]
+      Image [FRAME]  @35.56,207.55 8.89×8.89
+        image [FRAME]  @33,205 14×14
+          Vector [VECTOR]  @35.5,205.7 7.3×12.16  fill:#1b1b1b
+  Header [FRAME]  @0,0 375×76  fill:#ffffff  shadow:[0px 1px 6px 0px rgb(0 0 0 / 0.08)]
+    Group_48292 1 [FRAME]  @125,18 124×40
+      Vector [VECTOR]  @125,18 124×40  fill:#e11e29
+      Vector [VECTOR]  @215.35,27.01 18.84×21.55  fill:#ffffff
+      Vector [VECTOR]  @195.24,27.29 15.37×21.27  fill:#ffffff
+      Vector [VECTOR]  @174.49,27.29 15.37×21.27  fill:#ffffff
+      Vector [VECTOR]  @157.97,27.29 12.41×21.02  fill:#ffffff
+      Vector [VECTOR]  @140.09,27.01 12.41×21.3  fill:#ffffff
+    menu-03 [INSTANCE]  @16,26 24×24
+      Icon [VECTOR]  @19,32 18×12  stroke:#1b1b1b/2
+    tablet-01 [INSTANCE]  @335,26 24×24
+      Icon [VECTOR]  @339,28 16×20  stroke:#1b1b1b/2
+  Frame 5868 [FRAME]  @16,348 343×370  fill:#ffffff  r:4  shadow:[0px 2px 12px 0px rgb(0 0 0 / 0.12)]  flex:column gap:24 pad:24/24/24/24
+    Станьте партнером лидирующего мебельного бренда России! [TEXT]  @40,372 295×128  fill:#1b1b1b  font:Myriad Pro 600 28/32 ls:0  "Станьте партнером лидирующего мебельного бренда России!"
+    Frame 14 [FRAME]  @40,524 295×170  flex:column gap:16 pad:0/0/0/0
+      Frame 11 [FRAME]  @40,524 295×46  fill:#ffffff  stroke:#bfbfbf/1  r:4  flex:row gap:10 pad:12/16/12/16
+        Ваше имя [TEXT]  @56,536 67×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "Ваше имя"
+      Frame 12 [FRAME]  @40,586 295×46  fill:#ffffff  stroke:#bfbfbf/1  r:4  flex:row gap:10 pad:12/16/12/16
+        Номер телефона [TEXT]  @56,598 116×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "Номер телефона"
+      Frame 13 [FRAME]  @40,648 295×46  fill:#e11e29  r:4  flex:row gap:10 pad:12/23/12/23
+        Отправить [TEXT]  @134.5,660 78×22  fill:#ffffff  font:Myriad Pro 600 16/22 ls:0  "Отправить"
+        arrow-narrow-right [INSTANCE]  @222.5,662 18×18
+          Icon [VECTOR]  @225.5,666.5 12×9  stroke:#ffffff/2
+  Frame 5869 [FRAME]  @-141,760 920.98×177  flex:row gap:14.39 pad:0/0/0/0
+    image [RECTANGLE]  @-141,760 158.29×177  fill:image(FILL)  r:1.9186991453170776
+    image [RECTANGLE]  @31.68,760 158.29×177  fill:image(FILL)  r:1.9186991453170776
+    image [RECTANGLE]  @204.37,760 230.24×177  fill:image(FILL)  r:1.9186991453170776
+    image [RECTANGLE]  @449,760 158.29×177  fill:image(FILL)  r:1.9186991453170776
+    image [RECTANGLE]  @621.68,760 158.29×177  fill:image(FILL)  r:1.9186991453170776
+  Frame 5871 [FRAME]  @16,969 343×756  flex:column gap:52 pad:0/0/0/0
+    Frame 9 [FRAME]  @16,969 343×386  flex:column gap:32 pad:0/0/0/0
+      Мебель LETTA - продукт с высоким спросом [TEXT]  @16,969 343×68  fill:#1b1b1b  font:Myriad Pro 600 28/34 ls:0  "Мебель LETTA - продукт с высоким спросом"
+      С уходом ИКЕИ из России вопрос обустройства дома встал очень остро. Старые, необоснованно дорогие бренды не могут удовлетворить потребность в недорогой, но качественной и практичной мебели. Поэтому мы запустили предложение для партнеров только в августе 2024 года, поэтому вы можете стать самым первым представителем в своем городе! [TEXT]  @16,1069 343×286  fill:#1b1b1b  font:Myriad Pro 400 18/26 ls:0  "С уходом ИКЕИ из России вопрос обустройства дома встал очень остро. Старые, необоснованно "
+    Frame 5867 [FRAME]  @16,1407 343×318  flex:column gap:24 pad:0/0/0/0
+      Frame 5 [FRAME]  @16,1407 343×66  flex:row gap:24 pad:0/0/0/0
+        ecommerce_4224850 1 [FRAME]  @16,1407 42×42
+          Group [GROUP]  @16,1408.31 42×39.38
+            Vector [VECTOR]  @16,1413.23 42×34.45  fill:#e11e29
+            Vector [VECTOR]  @33.31,1408.31 19.69×9.84  fill:#e11e29
+        Frame 5870 [FRAME]  @82,1407 277×66  flex:column gap:2 pad:0/0/0/0
+          80 000 [TEXT]  @82,1407 277×42  fill:#1b1b1b  font:Myriad Pro 600 34/42 ls:0  "80 000"
+          Продаж мебели ежемесячно [TEXT]  @82,1451 277×22  fill:#1b1b1b  font:Myriad Pro 400 16/22 ls:0  "Продаж мебели ежемесячно"
+      Rectangle 35 [RECTANGLE]  @16,1497 343×1  fill:#d9d9d9
+      Frame 6 [FRAME]  @16,1522 343×88  flex:row gap:24 pad:0/0/0/0
+        factory_7927935 1 [FRAME]  @16,1522 42×42
+          Group [GROUP]  @16,1522 42×42
+            Vector [VECTOR]  @22.23,1551.2 7.38×7.38  fill:#e11e29
+            Vector [VECTOR]  @21.08,1528.48 7.39×5.57  fill:#e11e29
+            Vector [VECTOR]  @16,1522 17.72×17.72  fill:#e11e29
+            Vector [VECTOR]  @16,1527.66 42×36.34  fill:#e11e29
+        Frame 5870 [FRAME]  @82,1522 277×88  flex:column gap:2 pad:0/0/0/0
+          17 фабрик [TEXT]  @82,1522 277×42  fill:#1b1b1b  font:Myriad Pro 600 34/42 ls:0  "17 фабрик"
+          В России: Нижний Новгород, Пенза, Брянск, Ижевск и др [TEXT]  @82,1566 277×44  fill:#1b1b1b  font:Myriad Pro 400 16/22 ls:0  "В России: Нижний Новгород, Пенза, Брянск, Ижевск и др"
+      Rectangle 36 [RECTANGLE]  @16,1634 343×1  fill:#d9d9d9
+      Frame 7 [FRAME]  @16,1659 343×66  flex:row gap:24 pad:0/0/0/0
+        good-feedback_3594679 1 [FRAME]  @16,1659 42×42
+          Group [GROUP]  @16,1661.88 42×36.24
+            Vector [VECTOR]  @16,1661.88 42×36.24  fill:#e11e29
+            Vector [VECTOR]  @30.3,1666.8 21×2.46  fill:#e11e29
+            Vector [VECTOR]  @38.62,1671.72 12.69×2.46  fill:#e11e29
+            Vector [VECTOR]  @38.62,1676.64 12.69×2.46  fill:#e11e29
+        Frame 5870 [FRAME]  @82,1659 277×66  flex:column gap:2 pad:0/0/0/0
+          500 000+ [TEXT]  @82,1659 277×42  fill:#1b1b1b  font:Myriad Pro 600 34/42 ls:0  "500 000+"
+          Положительных отзывов покупателей [TEXT]  @82,1703 277×22  fill:#1b1b1b  font:Myriad Pro 400 16/22 ls:0  "Положительных отзывов покупателей"
+  Frame 5992 [FRAME]  @16,1787 343×1900  flex:column gap:24 pad:0/0/0/0
+    Популярные категории [TEXT]  @16,1787 343×34  fill:#1b1b1b  font:Roboto Flex 600 28/34 ls:0  "Популярные категории"
+    Frame 5872 [FRAME]  @16,1845 343×1842  flex:column gap:16 pad:0/0/0/0
+      Frame 5875 [FRAME]  @16,1845 343×240  fill:#f2f3f5  r:4
+        Rectangle 25 [RECTANGLE]  @16,1845 343×240  fill:image(STRETCH)
+        Rectangle 26 [RECTANGLE]  @16,1976 343×109  fill:gradient_linear(#000000 → #000000)  opacity:0.33
+        Вешалки [TEXT]  @36,2039 81×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Вешалки"
+      Frame 5876 [FRAME]  @16,2101 343×240  fill:#f2f3f5  r:4
+        Rectangle 25 [RECTANGLE]  @16,2101 343×240  fill:image(STRETCH)
+        Rectangle 26 [RECTANGLE]  @16,2232 343×109  fill:gradient_linear(#000000 → #000000)  opacity:0.33
+        Столы [TEXT]  @36,2295 57×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Столы"
+      Frame 5877 [FRAME]  @16,2357 343×240  fill:#f2f3f5  r:4
+        Rectangle 25 [RECTANGLE]  @16,2357 343×240  fill:image(FILL)
+        Rectangle 26 [RECTANGLE]  @16,2488 343×109  fill:gradient_linear(#000000 → #000000)  opacity:0.33
+        Комоды и тумбы [TEXT]  @36,2551 152×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Комоды и тумбы"
+      Frame 5878 [FRAME]  @16,2613 343×240  fill:#f2f3f5  r:4
+        Rectangle 25 [RECTANGLE]  @16,2613 343×240  fill:image(FILL)
+        Rectangle 27 [RECTANGLE]  @16,2613 343×240  fill:image(STRETCH)
+        Rectangle 26 [RECTANGLE]  @16,2744 343×109  fill:gradient_linear(#000000 → #000000)  opacity:0.33
+        Стеллажи [TEXT]  @36,2807 88×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Стеллажи"
+      Frame 5879 [FRAME]  @16,2869 343×240  fill:#f2f3f5  r:4
+        Rectangle 25 [RECTANGLE]  @16,2869 343×240  fill:image(FILL)
+        Rectangle 27 [RECTANGLE]  @16,2869 343×240  fill:image(STRETCH)
+        Rectangle 26 [RECTANGLE]  @16,3000 343×109  fill:gradient_linear(#000000 → #000000)  opacity:0.33
+        Обувницы [TEXT]  @36,3063 95×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Обувницы"
+      Frame 5880 [FRAME]  @16,3125 343×240  fill:#f2f3f5  r:4
+        Rectangle 25 [RECTANGLE]  @16,3125 343×240  fill:image(FILL)
+        Rectangle 27 [RECTANGLE]  @16,3125 343×240  fill:image(STRETCH)
+        Rectangle 28 [RECTANGLE]  @16,3125 343×240  fill:image(FILL)
+        Rectangle 26 [RECTANGLE]  @16,3256 343×109  fill:gradient_linear(#000000 → #000000)  opacity:0.33
+        Шкафы [TEXT]  @36,3319 67×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Шкафы"
+      Frame 5881 [FRAME]  @16,3381 343×240  fill:#f2f3f5  r:4
+        Rectangle 25 [RECTANGLE]  @16,3381 343×240  fill:image(FILL)
+        Rectangle 27 [RECTANGLE]  @16,3381 343×240  fill:image(STRETCH)
+        Rectangle 28 [RECTANGLE]  @16,3381 343×240  fill:image(FILL)
+        Rectangle 29 [RECTANGLE]  @16,3381 343×240  fill:image(FILL)
+        Rectangle 26 [RECTANGLE]  @16,3512 343×109  fill:gradient_linear(#000000 → #000000)  opacity:0.33
+        Детская мебель [TEXT]  @36,3575 143×26  fill:#ffffff  font:Myriad Pro 600 20/26 ls:0  "Детская мебель"
+      Frame 13 [FRAME]  @16,3637 343×50  fill:#ffffff  stroke:#7d7d7d/1  r:4  flex:row gap:10 pad:14/23/14/23
+        Все категории [TEXT]  @119.5,3651 108×22  fill:#1b1b1b  font:Roboto Flex 500 16/22 ls:0  "Все категории"
+        arrow-narrow-right [INSTANCE]  @237.5,3653 18×18
+          Icon [VECTOR]  @240.5,3657.5 12×9  stroke:#1b1b1b/1.6
+  Frame 5964 [FRAME]  @16,3719 343×450  fill:#ffffff  stroke:#e11e29/2  r:4  shadow:[0px 2px 12px 0px rgb(0 0 0 / 0.12)]  flex:column gap:10 pad:32/32/32/32
+    Frame 5981 [FRAME]  @48,3751 279×386  flex:column gap:24 pad:0/0/0/0
+      Frame 5982 [FRAME]  @48,3751 279×312  flex:column gap:52 pad:0/0/0/0
+        Frame 5979 [FRAME]  @48,3751 279×52  flex:row gap:28 pad:0/0/0/0
+          factory_6036116 1 [FRAME]  @48,3751 52×52
+            Group [GROUP]  @48.41,3775.78 22.75×26.81
+              Vector [VECTOR]  @54.7,3781.88 10.16×3.25  fill:#e11e29
+              Vector [VECTOR]  @54.7,3793.25 10.16×3.25  fill:#e11e29
+              Vector [VECTOR]  @48.41,3775.78 22.75×26.81  fill:#e11e29
+            Vector [VECTOR]  @52.27,3751.41 15.03×21.94  fill:#1b1b1b
+            Vector [VECTOR]  @80.12,3751.41 8.72×8.94  fill:#1b1b1b
+            Vector [VECTOR]  @90.63,3751.41 8.72×8.94  fill:#1b1b1b
+            Vector [VECTOR]  @73.59,3762.78 26×39.81  fill:#1b1b1b
+            Vector [VECTOR]  @79.28,3785.53 14.63×2.44  fill:#1b1b1b
+          Собственное производство [TEXT]  @128,3751 199×52  fill:#1b1b1b  font:Myriad Pro 400 18/26 ls:0  "Собственное производство"
+        Frame 5980 [FRAME]  @48,3855 279×78  flex:row gap:28 pad:0/0/0/0
+          papers_3288551 1 [FRAME]  @48,3855 52×52
+            Vector [VECTOR]  @70.75,3855.41 26.81×26.81  fill:#e11e29
+            Vector [VECTOR]  @80.5,3865.16 7.31×7.31  fill:#e11e29
+            Vector [VECTOR]  @55.31,3896.03 25.19×2.44  fill:#1b1b1b
+            Vector [VECTOR]  @55.31,3887.91 17.06×2.44  fill:#1b1b1b
+            Vector [VECTOR]  @55.31,3879.78 17.06×2.44  fill:#1b1b1b
+            Vector [VECTOR]  @55.31,3871.66 13×2.44  fill:#1b1b1b
+            Vector [VECTOR]  @55.31,3863.53 13×2.44  fill:#1b1b1b
+            Vector [VECTOR]  @74.81,3881.58 18.69×9.58  fill:#1b1b1b
+            Vector [VECTOR]  @50.44,3855.41 34.94×51.19  fill:#1b1b1b
+          Официально зарегистрированный товарный знак [TEXT]  @128,3855 199×78  fill:#1b1b1b  font:Myriad Pro 400 18/26 ls:0  "Официально зарегистрированный товарный знак"
+        Frame 5981 [FRAME]  @48,3985 279×78  flex:row gap:28 pad:0/0/0/0
+          bar-chart_3288602 1 [FRAME]  @48,3985 52×52
+            Vector [VECTOR]  @48.41,4009.8 17.06×21.91  fill:#e11e29
+            Vector [VECTOR]  @65.47,3997.62 17.06×34.1  fill:#1b1b1b
+            Vector [VECTOR]  @48.41,4034.16 51.19×2.44  fill:#1b1b1b
+            Vector [VECTOR]  @82.53,3985.41 17.06×46.29  fill:#1b1b1b
+          Брендбук и маркетинговая поддержка [TEXT]  @128,3985 199×78  fill:#1b1b1b  font:Myriad Pro 400 18/26 ls:0  "Брендбук и маркетинговая поддержка"
+      Frame 13 [FRAME]  @48,4087 279×50  fill:#e11e29  r:4  flex:row gap:10 pad:14/23/14/23
+        Стать партнером [TEXT]  @112,4101 123×22  fill:#ffffff  font:Myriad Pro 600 16/22 ls:0  "Стать партнером"
+        arrow-narrow-right [INSTANCE]  @245,4103 18×18
+          Icon [VECTOR]  @248,4107.5 12×9  stroke:#ffffff/2
+  Frame 5988 [FRAME]  @0,4201 375×968  fill:#f2f3f5  flex:column gap:16 pad:24/24/24/24
+    Frame 5995 [FRAME]  @24,4225 327×854  flex:column gap:16 pad:0/0/0/0
+      Frame 5994 [FRAME]  @24,4225 327×130  flex:column gap:16 pad:0/0/0/0
+        Что говорят покупатели о LETTA [TEXT]  @24,4225 327×68  fill:#1b1b1b  font:Roboto Flex 600 28/34 ls:0  "Что говорят покупатели о LETTA"
+        Frame 5993 [FRAME]  @24,4309 327×46  flex:row gap:8 pad:0/0/0/0
+          Frame 35 [FRAME]  @24,4309 91×46  fill:#fbfbfb  r:8  flex:column gap:10 pad:16/12/16/12
+            Frame 28 [FRAME]  @48.97,4326 41.05×12  flex:row gap:4 pad:0/0/0/0
+              yandex 1 [FRAME]  @48.97,4326 41.05×12
+                Vector [VECTOR]  @48.97,4326.16 41.05×11.58  fill:image(STRETCH)
+          Frame 36 [FRAME]  @123,4309 129×46  fill:#fbfbfb  r:8  flex:column gap:10 pad:16/12/16/12
+            Frame 28 [FRAME]  @141.06,4325 92.87×14  flex:row gap:4 pad:0/0/0/0
+              Frame [FRAME]  @141.06,4325 92.87×14
+                Rectangle [RECTANGLE]  @141.06,4325 92.87×14  fill:image(STRETCH)
+          Frame 37 [FRAME]  @260,4309 91×46  fill:#fbfbfb  r:8  flex:column gap:10 pad:16/12/16/12
+            Frame 28 [FRAME]  @278.09,4326 54.82×12  flex:row gap:4 pad:0/0/0/0
+              OZON_2019 1 [FRAME]  @278.09,4326 54.82×12
+                Vector [VECTOR]  @278.05,4326 54.86×12  fill:#0069ff
+      Frame 5854 [FRAME]  @24,4371 327×708  fill:#ffffff  r:4  flex:column gap:10 pad:16/16/16/16
+        Frame 5861 [FRAME]  @40,4387 295×676  flex:column gap:24 pad:0/0/0/0
+          image [RECTANGLE]  @40,4387 295×204  fill:image(FILL)  r:8
+          Frame 5860 [FRAME]  @40,4615 295×448  flex:column gap:32 pad:0/0/0/0
+            Frame 29 [FRAME]  @40,4615 295×336  flex:column gap:24 pad:0/0/0/0
+              Frame 26 [FRAME]  @40,4615 295×48  flex:row gap:24 pad:0/0/0/0
+                image [RECTANGLE]  @40,4615 48×48  fill:image(FILL)  r:100
+                Frame 25 [FRAME]  @112,4616 223×46  flex:column gap:4 pad:0/0/0/0
+                  Frame 5859 [FRAME]  @112,4616 223×22  flex:row gap:8 pad:0/0/0/0
+                    Кирилл Х. [TEXT]  @112,4616 80×22  fill:#212121  font:Myriad Pro 600 18/22 ls:0  "Кирилл Х."
+                    Frame 5803 [FRAME]  @200,4616.5 135×21  flex:row gap:6 pad:0/0/0/0
+                      Frame 5801 [FRAME]  @200,4618 90×18  flex:row gap:0 pad:0/0/0/0
+                        Frame [FRAME]  @200,4618 18×18
+                          Vector [VECTOR]  @202.25,4620.25 13.5×12.75  fill:#fa8900
+                        Frame [FRAME]  @218,4618 18×18
+                          Vector [VECTOR]  @220.25,4620.25 13.5×12.75  fill:#fa8900
+                        Frame [FRAME]  @236,4618 18×18
+                          Vector [VECTOR]  @238.25,4620.25 13.5×12.75  fill:#fa8900
+                        Frame [FRAME]  @254,4618 18×18
+                          Vector [VECTOR]  @256.25,4620.25 13.5×12.75  fill:#fa8900
+                        Frame [FRAME]  @272,4618 18×18
+                          Vector [VECTOR]  @274.25,4620.25 13.5×12.75  fill:#fa8900
+                  4 августа 2024 [TEXT]  @112,4642 223×20  fill:#212121  font:Myriad Pro 400 14/20 ls:0  "4 августа 2024"
+              Frame 5811 [FRAME]  @40,4687 295×264  flex:column gap:24 pad:0/0/0/0
+                Frame 5806 [FRAME]  @40,4687 295×264  flex:column gap:8 pad:0/0/0/0
+                  Frame 27 [FRAME]  @40,4687 295×264  flex:column gap:16 pad:0/0/0/0
+                    Ну так-то тумба неплохая, но повозились немного со сборкой и фасады не вровень в итоге стоят. Присадки совпадали только с 1-й стороны. Но за свои деньги думаю товар неплохой, для тех кто часто собирает думаю трудностей не было бы). Отличный стол! Пришёл быстро, очень хорошо упакован. Никаких дефектов. Красивый, ящики хорошо закрываются и открываются. Рекомендую продавца. Рекомендую к покупке.  [TEXT]  @40,4687 295×264  fill:#212121  font:Myriad Pro 400 16/22 ls:0  "Ну так-то тумба неплохая, но повозились немного со сборкой и фасады не вровень в итоге сто"
+            Frame 5858 [FRAME]  @40,4983 295×80  flex:row gap:8 pad:0/0/0/0
+              image [RECTANGLE]  @40,4983 67.75×80  fill:image(FILL)  stroke:#e11e29/2  r:8
+              image [RECTANGLE]  @115.75,4983 67.75×80  fill:image(FILL)  r:8
+              image [RECTANGLE]  @191.5,4983 67.75×80  fill:image(FILL)  r:8
+              image [RECTANGLE]  @267.25,4983 67.75×80  fill:image(FILL)  r:8
+    Frame 33 [FRAME]  @24,5095 327×50  flex:row gap:15 pad:0/0/0/0
+      Frame 32 [FRAME]  @24,5095 50×50  r:4  flex:row gap:10 pad:0/0/0/0
+        arrow 1 [FRAME]  @24,5095 50×50  fill:#ffffff  stroke:#f2f3f5/2  r:4
+          arrow-right [INSTANCE]  @40,5110 20×20
+            Icon [VECTOR]  @44.17,5114.17 11.67×11.67  stroke:#2c2c2c/2
+      Просмотрено 1 / 98 [TEXT]  @89,5110 197×20  fill:#000000  font:Myriad Pro 400 16/20 ls:0  "Просмотрено 1 / 98"
+      Frame 33 [FRAME]  @301,5095 50×50  r:4  flex:row gap:10 pad:0/0/0/0
+        arrow 1 [FRAME]  @301,5095 50×50  fill:#ffffff  stroke:#f2f3f5/2  r:4
+          arrow-right [INSTANCE]  @315,5110 20×20
+            Icon [VECTOR]  @319.17,5114.17 11.67×11.67  stroke:#2c2c2c/2
+  Frame 5996 [FRAME]  @16,5221 343×266  flex:column gap:16 pad:0/0/0/0
+    О нас [TEXT]  @16,5221 343×34  fill:#1b1b1b  font:Roboto Flex 600 28/34 ls:0  "О нас"
+    Мы создаем продукт, который сочетает в себе функциональность, эстетику и качество. Наша команда дизайнеров тщательно продумывает каждую деталь, чтобы покупатель радовался долгие годы. Создавая мебель, мы вдохновляемся самыми разными трендами и стилями в дизайне. Каждый ваш посетитель найдет в нашем ассортименте что-то индивидуальное для себя! [TEXT]  @16,5271 343×216  fill:#1b1b1b  font:Myriad Pro 400 16/24 ls:0  "Мы создаем продукт, который сочетает в себе функциональность, эстетику и качество. Наша ко"
+  Frame 5997 [FRAME]  @16,5519 343×382  flex:column gap:10 pad:0/0/0/0
+    Frame 5814 [FRAME]  @16,5519 343×322  fill:#b2b2b2  r:4
+      image [RECTANGLE]  @15,5519 344×339  fill:image(FILL)
+      image [RECTANGLE]  @15,5519 344×322  fill:gradient_linear(#000000 → #000000)  opacity:0.5
+      Frame 5818 [FRAME]  @108,5753 158×56  fill:#ffffff 40%  r:100  shadow:[BACKGROUND_BLUR 4]  flex:row gap:16 pad:16/24/16/24
+        Frame [FRAME]  @132,5769 20×24
+          Vector [VECTOR]  @132.5,5769.74 19.5×22.52  fill:#ffffff
+        2:20 мин [TEXT]  @168,5771 74×20  fill:#ffffff  font:Roboto Flex 500 18/20 ls:0  "2:20 мин"
+    Frame 5837 [FRAME]  @16,5851 343×50  flex:row gap:10 pad:0/0/0/0
+      Frame 5835 [FRAME]  @16,5851 60.6×50  fill:#858585  r:1.6666666269302368
+        image 9 [RECTANGLE]  @16,5851 105.83×63.33  fill:image(FILL)
+      Frame 5836 [FRAME]  @86.6,5851 60.6×50  fill:#858585  r:1.6666666269302368
+        image 10 [RECTANGLE]  @86.52,5831.42 119.58×89.58  fill:image(FILL)
+      Frame 5837 [FRAME]  @157.2,5851 60.6×50  fill:#858585  r:1.6666666269302368
+        image [RECTANGLE]  @157.2,5851 76.67×50  fill:image(FILL)
+      Frame 5840 [FRAME]  @227.8,5851 60.6×50  fill:#858585  r:1.6666666269302368
+        image [RECTANGLE]  @227.59,5851 76.67×50  fill:image(FILL)
+      Frame 5838 [FRAME]  @298.4,5851 60.6×50  fill:#858585  r:1.6666666269302368
+        image [RECTANGLE]  @298.15,5847.25 115.83×67.08  fill:image(FILL)
+  Frame 5988 [FRAME]  @0,5953 375×1204  fill:#f2f3f5  flex:column gap:16 pad:24/24/24/24
+    Frame 5995 [FRAME]  @24,5977 327×1156  flex:column gap:16 pad:0/0/0/0
+      Почему мебель стоит заказать в «LETTA»? [TEXT]  @24,5977 327×68  fill:#1b1b1b  font:Roboto Flex 600 28/34 ls:0  "Почему мебель стоит заказать в «LETTA»?"
+      Frame 5821 [FRAME]  @24,6061 327×1072  flex:column gap:12 pad:0/0/0/0
+        Frame 30 [FRAME]  @24,6061 327×88  fill:#ffffff  r:4  flex:row gap:16 pad:16/16/16/16
+          Где можно купить продукцию вашего производства? [TEXT]  @40,6077 255×56  fill:#212121  font:Myriad Pro 600 18/28 ls:0  "Где можно купить продукцию вашего производства?"
+          chevron-left [INSTANCE]  @311,6093 24×24
+            Icon [VECTOR]  @317,6102 12×6  stroke:#939599/2
+        Frame 5825 [FRAME]  @24,6161 327×88  fill:#ffffff  r:4  flex:row gap:16 pad:16/16/16/16
+          Работаете ли вы в праздничные дни? [TEXT]  @40,6177 255×56  fill:#212121  font:Myriad Pro 600 18/28 ls:0  "Работаете ли вы в праздничные дни?"
+          chevron-left [INSTANCE]  @311,6193 24×24
+            Icon [VECTOR]  @317,6202 12×6  stroke:#939599/2
+        Frame 5826 [FRAME]  @24,6261 327×88  fill:#ffffff  r:4  flex:row gap:16 pad:16/16/16/16
+          Изготавливаете ли вы мебель из материала заказчика? [TEXT]  @40,6277 255×56  fill:#212121  font:Myriad Pro 600 18/28 ls:0  "Изготавливаете ли вы мебель из материала заказчика?"
+          chevron-left [INSTANCE]  @311,6293 24×24
+            Icon [VECTOR]  @317,6302 12×6  stroke:#939599/2
+        Frame 5827 [FRAME]  @24,6361 327×88  fill:#ffffff  r:4  flex:row gap:16 pad:16/16/16/16
+          Занимаетесь ли вы нестандартными заказами? [TEXT]  @40,6377 255×56  fill:#212121  font:Myriad Pro 600 18/28 ls:0  "Занимаетесь ли вы нестандартными заказами?"
+          chevron-left [INSTANCE]  @311,6393 24×24
+            Icon [VECTOR]  @317,6402 12×6  stroke:#939599/2
+        Frame 5828 [FRAME]  @24,6461 327×572  fill:#ffffff  r:4  flex:row gap:16 pad:16/16/16/16
+          Frame 5825 [FRAME]  @40,6477 295×540  flex:row gap:16 pad:0/0/0/0
+            Frame 5831 [FRAME]  @40,6477 255×540  flex:column gap:16 pad:0/0/0/0
+              Изготавливаете ли вы мебель для детских садов? [TEXT]  @40,6477 255×56  fill:#212121  font:Myriad Pro 600 18/28 ls:0  "Изготавливаете ли вы мебель для детских садов?"
+              В первую очередь тем, что мы делаем мебель на заказ по индивидуальным размерам. У нас Вы можете заказать кухню по Вашему проекту, что тоже является отличительной чертой, поскольку возможности нашей фабрики позволяют находить нестандартные решения различного уровня сложности. К тому же, ассортимент нашей фабрики значительно шире, так как мы более узкоспециализированная компания и занимаемся производством именно корпусной мебели (кухни, шкафы, гардеробные, мебель для ванной комнаты, гостиной, детской и т.п.) [TEXT]  @40,6549 255×468  fill:#676767  font:Myriad Pro 400 16/26 ls:0  "В первую очередь тем, что мы делаем мебель на заказ по индивидуальным размерам. У нас Вы м"
+            chevron-left [INSTANCE]  @311,6477 24×24
+              Icon [VECTOR]  @317,6486 12×6  stroke:#e11e29/2
+        Frame 5829 [FRAME]  @24,7045 327×88  fill:#ffffff  r:4  flex:row gap:16 pad:16/16/16/16
+          Чем ваша мебель отличается от Икеи? [TEXT]  @40,7061 255×56  fill:#212121  font:Myriad Pro 600 18/28 ls:0  "Чем ваша мебель отличается от Икеи?"
+          chevron-left [INSTANCE]  @311,7077 24×24
+            Icon [VECTOR]  @317,7086 12×6  stroke:#939599/2
+  Frame 6003 [FRAME]  @0,8230 375×1887  flex:column gap:52 pad:0/0/0/0
+    Frame 5819 [FRAME]  @0,8230 375×1169  flex:column gap:24 pad:0/16/0/16
+      Добро пожаловать в интернет-магазин LETTA — надежный поставщик качественной мебели! [TEXT]  @16,8230 343×78  fill:#1b1b1b  font:Myriad Pro 600 18/26 ls:0  "Добро пожаловать в интернет-магазин LETTA — надежный поставщик качественной мебели!"
+      Если вы ищете мебель для вашего дома, у нас вы найдете все необходимое. Мы предлагаем широкий ассортимент корпусной мебели, диваны, современные модульные гостиные, спальни и прихожие. Задаетесь вопросом, где купить диван по выгодной цене? В LETTA вы найдете разнообразные модели, которые удовлетворят ваши потребности и бюджет. Наши квалифицированные консультанты помогут вам подобрать идеальный диван, который станет любимым местом для отдыха. Если вам нужна корпусная мебель — новый стол или стулья по доступной цене, то мы предлагаем широкий выбор моделей для любого интерьера. Наш ассортимент включает столы и стулья различных стилей и размеров, идеально подходящие для вашего дома. Также у нас вы можете купить комод и шкаф недорого. Мы предлагаем мебель, которая сочетает в себе стильный дизайн и функциональность, позволяя вам создать уютное и удобное пространство. Не забывайте о качественных матрасах от ведущих производителей, которые обеспечат вам здоровый и комфортный сон. [TEXT]  @16,8332 343×616  fill:#676767  font:Roboto Flex 400 16/22 ls:0  "Если вы ищете мебель для вашего дома, у нас вы найдете все необходимое. Мы предлагаем широ"
+      Frame 5850 [FRAME]  @16,8972 343×427  flex:column gap:24 pad:0/0/0/0
+        Модульные и готовые спальни для уютного сна [TEXT]  @16,8972 343×52  fill:#1b1b1b  font:Myriad Pro 600 18/26 ls:0  "Модульные и готовые спальни для уютного сна"
+        Если вы ищете готовые спальни или модульные варианты, у нас есть множество стильных решений, которые превратят вашу спальню в оазис умиротворения. Наши модульные спальни позволяют создать индивидуальный дизайн, который идеально впишется в ваше пространство. А готовые спальни станут прекрасным выбором для тех, кто ценит практичность и хочет закончить обновление интерьера, как можно скорее. Какую бы мебель вы не искали, уверены, что вы найдете ее в LETTA. Приходите в наши магазины или закажите онлайн — мы с радостью поможем вам с выбором! [TEXT]  @16,9048 343×351  fill:#676767  font:Roboto Flex 400 16/22 ls:0  "Если вы ищете готовые спальни или модульные варианты, у нас есть множество стильных решени"
+    Футер [FRAME]  @0,9451 375×666  fill:#f2f3f5  flex:column gap:52 pad:52/24/52/24
+      Group_48292 1 [FRAME]  @111.5,9503 152×50
+        Vector [VECTOR]  @111.5,9503 152×50  fill:#e11e29
+        Vector [VECTOR]  @222.25,9514.26 23.09×26.94  fill:#ffffff
+        Vector [VECTOR]  @197.6,9514.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR]  @172.16,9514.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR]  @151.92,9514.61 15.22×26.28  fill:#ffffff
+        Vector [VECTOR]  @130,9514.26 15.22×26.63  fill:#ffffff
+      Frame 45 [FRAME]  @24,9605 327×184  flex:column gap:16 pad:0/0/0/0
+        Каталог [TEXT]  @24,9605 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+        Партнерам [TEXT]  @24,9645 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+        Дизайнерам [TEXT]  @24,9685 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+        О нас [TEXT]  @24,9725 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+        Контакты [TEXT]  @24,9765 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"
+      Frame 6001 [FRAME]  @24,9841 327×156  flex:column gap:16 pad:0/0/0/0
+        Frame 6000 [FRAME]  @24,9841 327×52  flex:column gap:8 pad:0/0/0/0
+          Frame 6002 [FRAME]  @24,9841 327×28  flex:row gap:8 pad:0/0/0/0
+            tablet-01 [INSTANCE]  @91.5,9844 22×22
+              Icon [VECTOR]  @95.17,9845.83 14.67×18.33  stroke:#e11e29/2
+            +7 953 577 03 04 [TEXT]  @121.5,9841 162×28  fill:#1b1b1b  font:Myriad Pro 600 22/28 ls:0  "+7 953 577 03 04"
+          Ежедневно с 10:00 до 22:00 [TEXT]  @24,9877 327×16  fill:#3e3e3e  font:Roboto Flex 400 12/16 ls:0  "Ежедневно с 10:00 до 22:00"
+        Frame 4 [FRAME]  @48,9909 279×50  fill:#f2f3f5  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/24/14/24
+          Стать дилером [TEXT]  @72,9923 231×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+        Frame 5998 [FRAME]  @24,9975 327×22  flex:row gap:16 pad:0/0/0/0
+          Мы на маркетплейсах [TEXT]  @87.5,9978 126×16  fill:#1b1b1b  font:Roboto Flex 400 12/16 ls:0  "Мы на маркетплейсах"
+          Frame 17 [FRAME]  @229.5,9975 58×22  flex:row gap:-4 pad:0/0/0/0
+            pngimg.com - ozon_PNG3 2 [RECTANGLE]  @229.5,9975 22×22  fill:image(FILL)  r:100
+            pngimg.com - ozon_PNG3 1 [RECTANGLE]  @247.5,9975 22×22  fill:image(FILL)
+            pngimg.com - ozon_PNG3 3 [RECTANGLE]  @265.5,9975 22×22  fill:image(FILL)
+      ©Все права защищены 2010-2024 [TEXT]  @24,10049 327×16  fill:#3e3e3e  opacity:0.99  font:Roboto Flex 400 12/16 ls:0  "©Все права защищены 2010-2024"
+  Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: [FRAME]  @0,7209 375×969  fill:#000000
+    grunge-border-old-retro-blank 1 [RECTANGLE]  @-1,7209 376×969  fill:image(FILL)
+    Vector 2 [VECTOR]  @307,7394 36.6×56.81  stroke:#ffffff/2
+    Frame 5881 [FRAME]  @0,7209 375×808  flex:column gap:10 pad:102/360/102/360
+    Frame 5996 [FRAME]  @16,7236 343×278  flex:column gap:32 pad:0/0/0/0
+      Frame 6004 [FRAME]  @16,7236 343×200  flex:column gap:16 pad:0/0/0/0
+        Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем: [TEXT]  @16,7236 343×136  fill:#ffffff  font:Roboto Flex 600 28/34 ls:0  "Мы предлагаем сотрудничество на постоянной основе, поэтому гарантируем:"
+        Специально для своих партнеров были созданы максимально выгодные условия. [TEXT]  @16,7388 343×48  fill:#ffffff  font:Myriad Pro 400 16/24 ls:0  "Специально для своих партнеров были созданы максимально выгодные условия."
+      Frame 13 [FRAME]  @16,7468 343×46  fill:#e11e29  r:2  flex:row gap:10 pad:12/23/12/23
+        Получить оптовый прайс-лист [TEXT]  @60,7480 227×22  fill:#ffffff  font:Roboto Flex 500 16/22 ls:0  "Получить оптовый прайс-лист"
+        arrow-narrow-right [INSTANCE]  @297,7482 18×18
+          Icon [VECTOR]  @300,7486.5 12×9  stroke:#ffffff/2
+    Frame 5891 [FRAME]  @16,7538 343×624  flex:column gap:16 pad:0/0/0/0
+      Frame 20 [FRAME]  @16,7538 343×198  fill:#ffffff  r:4  flex:column gap:10 pad:32/32/32/32
+        Frame 5847 [FRAME]  @48,7570 279×134  flex:column gap:16 pad:0/0/0/0
+          Frame 6006 [FRAME]  @48,7570 279×52  flex:row gap:24 pad:0/0/0/0
+            group_681494 1 [FRAME]  @48,7570 52×52
+              Group [GROUP]  @88.47,7597.76 11.53×20.3
+                Group [GROUP]  @88.47,7597.76 11.53×20.3
+                  Vector [VECTOR]  @88.47,7597.76 11.53×20.3  fill:#e11e29  opacity:0.5
+              Group [GROUP]  @48,7597.76 11.53×20.3
+                Group [GROUP]  @48,7597.76 11.53×20.3
+                  Vector [VECTOR]  @48,7597.76 11.53×20.3  fill:#e11e29  opacity:0.5
+              Group [GROUP]  @61.9,7593.85 24.21×24.21
+                Group [GROUP]  @61.9,7593.85 24.21×24.21
+                  Vector [VECTOR]  @61.9,7593.85 24.21×24.21  fill:#e11e29
+              Group [GROUP]  @64.97,7573.95 18.06×18.06
+                Group [GROUP]  @64.97,7573.95 18.06×18.06
+                  Vector [VECTOR]  @64.97,7573.95 18.06×18.06  fill:#e11e29
+              Group [GROUP]  @51.4,7582.36 13.5×13.5
+                Group [GROUP]  @51.4,7582.36 13.5×13.5
+                  Vector [VECTOR]  @51.4,7582.36 13.5×13.5  fill:#e11e29  opacity:0.5
+              Group [GROUP]  @83.1,7582.36 13.5×13.5
+                Group [GROUP]  @83.1,7582.36 13.5×13.5
+                  Vector [VECTOR]  @83.1,7582.36 13.5×13.5  fill:#e11e29  opacity:0.5
+            Персональный подход [TEXT]  @124,7570 203×52  fill:#1b1b1b  font:Myriad Pro 600 22/26 ls:0  "Персональный подход"
+          Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уникальные условия [TEXT]  @48,7638 279×66  fill:#676767  font:Myriad Pro 400 16/22 ls:0  "Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уни"
+      Frame 20 [FRAME]  @16,7752 343×212  fill:#ffffff  r:4  flex:column gap:10 pad:24/32/24/32
+        Frame 5847 [FRAME]  @48,7776 279×164  flex:column gap:24 pad:0/0/0/0
+          Frame 6005 [FRAME]  @48,7776 279×52  flex:row gap:24 pad:0/0/0/0
+            cart_11542073 1 [FRAME]  @48,7776 52×52
+              Group [GROUP]  @48.88,7776 50.28×52
+                Vector [VECTOR]  @48.88,7776 50.28×43.28  fill:#e11e29
+                Vector [VECTOR]  @68.67,7821.77 5.9×6.23  fill:#e11e29  opacity:0.5
+                Vector [VECTOR]  @83.42,7821.77 5.9×6.23  fill:#e11e29  opacity:0.5
+            Ходовые товары всегда в наличии [TEXT]  @124,7776 203×52  fill:#1b1b1b  font:Myriad Pro 600 22/26 ls:0  "Ходовые товары всегда в наличии"
+          Несколько фабрик и оптимизация хранения готовых изделий позволяют нам оперативно отгружать любые заказы  [TEXT]  @48,7852 279×88  fill:#676767  font:Myriad Pro 400 16/22 ls:0  "Несколько фабрик и оптимизация хранения готовых изделий позволяют нам оперативно отгружать"
+      Frame 20 [FRAME]  @16,7980 343×182  fill:#ffffff  r:4  flex:column gap:10 pad:24/32/24/32
+        Frame 5847 [FRAME]  @48,8004 279×134  flex:column gap:16 pad:0/0/0/0
+          Frame 6007 [FRAME]  @48,8004 279×52  flex:row gap:24 pad:0/0/0/0
+            cart_11542073 1 [FRAME]  @48,8004 52×52
+              deal_4415928 1 (Traced) [VECTOR]  @49,8010 51×41  fill:#e11e29
+              deal_4415928 1 (Traced) [VECTOR]  @48,8008 50×42  fill:#e11e29  opacity:0.5
+            Поддерживаем партнеров [TEXT]  @124,8004 203×52  fill:#1b1b1b  font:Myriad Pro 600 22/26 ls:0  "Поддерживаем партнеров"
+          Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уникальные условия [TEXT]  @48,8072 279×66  fill:#676767  font:Myriad Pro 400 16/22 ls:0  "Личный менеджер который всегда на связи, следит за каждым заказом, дает рекомендации и уни"

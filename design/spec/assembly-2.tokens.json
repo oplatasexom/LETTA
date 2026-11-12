@@ -1,0 +1,78 @@
+{
+  "colors": [
+    {
+      "value": "#ffffff",
+      "count": 15
+    },
+    {
+      "value": "#e11e29",
+      "count": 11
+    },
+    {
+      "value": "#1b1b1b",
+      "count": 9
+    },
+    {
+      "value": "#424242",
+      "count": 6
+    },
+    {
+      "value": "#3e3e3e",
+      "count": 3
+    },
+    {
+      "value": "#676767",
+      "count": 2
+    },
+    {
+      "value": "#e11e29 8%",
+      "count": 2
+    },
+    {
+      "value": "#f2f3f5",
+      "count": 2
+    },
+    {
+      "value": "#d9d9d9",
+      "count": 1
+    },
+    {
+      "value": "#bfbfbf",
+      "count": 1
+    },
+    {
+      "value": "#7d7d7d",
+      "count": 1
+    }
+  ],
+  "textStyles": [
+    {
+      "value": "Myriad Pro 600 14/24 ls:0",
+      "count": 12
+    },
+    {
+      "value": "Myriad Pro 400 12/16 ls:0",
+      "count": 5
+    },
+    {
+      "value": "Myriad Pro 600 18/22 ls:0",
+      "count": 2
+    },
+    {
+      "value": "Myriad Pro 400 18/22 ls:0",
+      "count": 2
+    },
+    {
+      "value": "Myriad Pro 400 16/22 ls:0",
+      "count": 2
+    },
+    {
+      "value": "Myriad Pro 600 32/38 ls:0",
+      "count": 1
+    },
+    {
+      "value": "Myriad Pro 400 16/26 ls:0",
+      "count": 1
+    }
+  ]
+}

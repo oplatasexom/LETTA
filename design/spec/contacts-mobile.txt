@@ -1,0 +1,98 @@
+Контакты_моб [FRAME 281:3297]  @0,0 375×2275  fill:#ffffff
+  Header [FRAME 281:3300]  @0,0 375×76  fill:#ffffff  shadow:[0px 1px 6px 0px rgb(0 0 0 / 0.08)]
+    Group_48292 1 [FRAME 281:3301]  @125,18 124×40
+      Vector [VECTOR 281:3302]  @125,18 124×40  fill:#e11e29
+      Vector [VECTOR 281:3303]  @215.35,27.01 18.84×21.55  fill:#ffffff
+      Vector [VECTOR 281:3304]  @195.24,27.29 15.37×21.27  fill:#ffffff
+      Vector [VECTOR 281:3305]  @174.48,27.29 15.37×21.27  fill:#ffffff
+      Vector [VECTOR 281:3306]  @157.97,27.29 12.41×21.02  fill:#ffffff
+      Vector [VECTOR 281:3307]  @140.09,27.01 12.41×21.3  fill:#ffffff
+    menu-03 [INSTANCE 281:3308]  @16,26 24×24
+      Icon [VECTOR I281:3308;1007:10084]  @19,32 18×12  stroke:#1b1b1b/2
+    tablet-01 [INSTANCE 281:3309]  @335,26 24×24
+      Icon [VECTOR I281:3309;1007:10866]  @339,28 16×20  stroke:#1b1b1b/2
+  Контакты [TEXT 281:3357]  @16,124 343×34  fill:#1b1b1b  font:Myriad Pro 600 28/34 ls:0  "Контакты"
+  Frame 5796 [FRAME 284:1047]  @0,76 375×48  flex:column gap:10 pad:16/16/16/16
+    Frame 4902 [FRAME 284:1048]  @16,92 343×16  flex:row gap:0 pad:0/0/0/0
+      Главная [TEXT 284:1049]  @16,92 41×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Главная"
+      Frame 4901 [FRAME 284:1050]  @57,92 22×16  flex:column gap:10 pad:8/6/8/6
+        Rectangle 22 [RECTANGLE 284:1051]  @63,100 10×1  fill:#d9d9d9
+      Контакты [TEXT 284:1052]  @79,92 280×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Контакты"
+  Frame 6115 [FRAME 284:1371]  @16,190 343×692  flex:column gap:16 pad:0/0/0/0
+    Frame 5948 [FRAME 284:1307]  @16,190 343×276  fill:#f2f3f5  r:4  flex:column gap:10 pad:24/24/24/24
+      Frame 5895 [FRAME 284:1308]  @40,214 295×228  flex:column gap:16 pad:0/0/0/0
+        Frame 6111 [FRAME 284:1316]  @40,214 295×228  flex:column gap:24 pad:0/0/0/0
+          Frame 6106 [FRAME 284:1309]  @40,214 295×152  flex:column gap:16 pad:0/0/0/0
+            Для розничных покупателей [TEXT 284:1310]  @40,214 295×64  fill:#1b1b1b  font:Myriad Pro 600 24/32 ls:0  "Для розничных покупателей"
+            Нажмите на значок любимого маркетплейса и откроется выбранная категория наших товаров Letta [TEXT 284:1311]  @40,294 295×72  fill:#303030  font:Roboto Flex 400 16/24 ls:0  "Нажмите на значок любимого маркетплейса и откроется выбранная категория наших товаров Lett"
+          Frame 17 [FRAME 284:1312]  @40,390 295×52  flex:row gap:-4 pad:0/0/0/0
+            pngimg.com - ozon_PNG3 2 [RECTANGLE 284:1313]  @113.5,390 52×52  fill:image(FILL|e17db5c5a6575a9b6a233b7eaa482eaea89898a1)  r:100
+            pngimg.com - ozon_PNG3 1 [RECTANGLE 284:1314]  @161.5,390 52×52  fill:image(FILL|f21282b1cf2744187f2f844ca1e508b507e2b29f)
+            pngimg.com - ozon_PNG3 3 [RECTANGLE 284:1315]  @209.5,390 52×52  fill:image(FILL|fdf7e22aa70464044a051589323ac112d7a93099)
+    Frame 5949 [FRAME 284:1317]  @16,482 343×400  fill:#f2f3f5  r:4  flex:column gap:10 pad:24/24/24/24
+      Frame 6111 [FRAME 284:1319]  @40,506 295×352  flex:column gap:24 pad:0/0/0/0
+        Для оптовиков [TEXT 284:1321]  @40,506 295×32  fill:#1b1b1b  font:Myriad Pro 600 24/32 ls:0  "Для оптовиков"
+        Frame 6113 [FRAME 284:1352]  @40,562 295×136  flex:column gap:16 pad:0/0/0/0
+          Frame 6089 [FRAME 284:1353]  @151.5,562 72×72  fill:#ffffff  r:100
+            tablet-01 [INSTANCE 284:1354]  @172,582 32×32
+              Icon [VECTOR I284:1354;1007:10866]  @177.33,584.67 21.33×26.67  stroke:#e11e29/2
+          Frame 6112 [FRAME 284:1355]  @40,650 295×48  flex:column gap:6 pad:0/0/0/0
+            +7 953 577 03 04 [TEXT 284:1357]  @40,650 295×26  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "+7 953 577 03 04"
+            Ежедневно с 10:00 до 22:00 [TEXT 284:1356]  @40,682 295×16  fill:#7d7d7d  font:Roboto Flex 400 12/16 ls:0  "Ежедневно с 10:00 до 22:00"
+        Frame 6114 [FRAME 284:1360]  @40,722 295×136  flex:column gap:16 pad:0/0/0/0
+          Frame 6113 [FRAME 284:1367]  @151.5,722 72×72  fill:#ffffff  r:100
+            mail-02 [INSTANCE 284:1368]  @172,742 32×32
+              Icon [VECTOR I284:1368;1007:11050]  @174.67,747.33 26.67×21.33  stroke:#e11e29/2
+          Frame 6112 [FRAME 284:1363]  @40,810 295×48  flex:column gap:6 pad:0/0/0/0
+            opt@letta.ru [TEXT 284:1365]  @40,810 295×26  fill:#1b1b1b  font:Myriad Pro 600 20/26 ls:0  "opt@letta.ru"
+            E-mail [TEXT 284:1364]  @40,842 295×16  fill:#7d7d7d  font:Roboto Flex 400 12/16 ls:0  "E-mail"
+  Frame 6010 [FRAME 284:1372]  @0,954 375×1530  flex:column gap:72 pad:0/0/0/0
+    Group 4253 [GROUP 284:1373]  @0,954 375×792
+      Rectangle 31 [RECTANGLE 284:1428]  @0,954 375×383  fill:image(FILL|369a1d97e7369710ef5214eaaa9ed3efd188290b)
+      Frame 5868 [FRAME 284:1375]  @16,1217 343×529  fill:#ffffff  r:4  shadow:[0px 2px 12px 0px rgb(0 0 0 / 0.12)]  flex:column gap:24 pad:24/24/24/24
+        Frame 6116 [FRAME 284:1421]  @40,1241 295×88  flex:column gap:8 pad:0/0/0/0
+          Остались вопросы? [TEXT 284:1376]  @40,1241 295×32  fill:#1b1b1b  font:Myriad Pro 600 28/32 ls:0  "Остались вопросы?"
+          Напишите нам - мы всегда рады помочь вам! [TEXT 284:1419]  @40,1281 295×48  fill:#303030  font:Roboto Flex 400 16/24 ls:0  "Напишите нам - мы всегда рады помочь вам!"
+        Frame 14 [FRAME 284:1377]  @40,1353 295×369  flex:column gap:16 pad:0/0/0/0
+          Frame 11 [FRAME 284:1378]  @40,1353 295×46  fill:#ffffff  stroke:#bfbfbf/1  r:4  flex:row gap:10 pad:12/16/12/16
+            Ваше имя [TEXT 284:1379]  @56,1365 263×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "Ваше имя"
+          Frame 12 [FRAME 284:1380]  @40,1415 295×46  fill:#ffffff  stroke:#bfbfbf/1  r:4  flex:row gap:10 pad:12/16/12/16
+            Номер телефона [TEXT 284:1381]  @56,1427 263×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "Номер телефона"
+          Frame 14 [FRAME 284:1382]  @40,1477 295×46  fill:#ffffff  stroke:#bfbfbf/1  r:4  flex:row gap:10 pad:12/16/12/16
+            E-mail [TEXT 284:1383]  @56,1489 263×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "E-mail"
+          Frame 15 [FRAME 284:1425]  @40,1539 295×121  fill:#ffffff  stroke:#bfbfbf/1  r:2  flex:row gap:10 pad:14/16/14/16
+            Комментарий [TEXT 284:1426]  @56,1553 96×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "Комментарий"
+          Frame 13 [FRAME 284:1384]  @40,1676 295×46  fill:#e11e29  r:4  flex:row gap:10 pad:12/23/12/23
+            Отправить [TEXT 284:1385]  @134.5,1688 78×22  fill:#ffffff  font:Myriad Pro 600 16/22 ls:0  "Отправить"
+            arrow-narrow-right [INSTANCE 284:1386]  @222.5,1690 18×18
+              Icon [VECTOR I284:1386;1007:9302]  @225.5,1694.5 12×9  stroke:#ffffff/2
+    Футер [FRAME 284:1387]  @0,1818 375×666  fill:#f2f3f5  flex:column gap:52 pad:52/24/52/24
+      Group_48292 1 [FRAME 284:1388]  @111.5,1870 152×50
+        Vector [VECTOR 284:1389]  @111.5,1870 152×50  fill:#e11e29
+        Vector [VECTOR 284:1390]  @222.25,1881.26 23.09×26.94  fill:#ffffff
+        Vector [VECTOR 284:1391]  @197.6,1881.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR 284:1392]  @172.16,1881.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR 284:1393]  @151.92,1881.61 15.22×26.28  fill:#ffffff
+        Vector [VECTOR 284:1394]  @130,1881.26 15.22×26.63  fill:#ffffff
+      Frame 45 [FRAME 284:1395]  @24,1972 327×184  flex:column gap:16 pad:0/0/0/0
+        Каталог [TEXT 284:1396]  @24,1972 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+        Партнерам [TEXT 284:1397]  @24,2012 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+        Дизайнерам [TEXT 284:1398]  @24,2052 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+        О нас [TEXT 284:1399]  @24,2092 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+        Контакты [TEXT 284:1400]  @24,2132 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"
+      Frame 6001 [FRAME 284:1401]  @24,2208 327×156  flex:column gap:16 pad:0/0/0/0
+        Frame 6000 [FRAME 284:1402]  @24,2208 327×52  flex:column gap:8 pad:0/0/0/0
+          Frame 6002 [FRAME 284:1403]  @24,2208 327×28  flex:row gap:8 pad:0/0/0/0
+            tablet-01 [INSTANCE 284:1404]  @91.5,2211 22×22
+              Icon [VECTOR I284:1404;1007:10866]  @95.17,2212.83 14.67×18.33  stroke:#e11e29/2
+            +7 953 577 03 04 [TEXT 284:1405]  @121.5,2208 162×28  fill:#1b1b1b  font:Myriad Pro 600 22/28 ls:0  "+7 953 577 03 04"
+          Ежедневно с 10:00 до 22:00 [TEXT 284:1406]  @24,2244 327×16  fill:#3e3e3e  font:Roboto Flex 400 12/16 ls:0  "Ежедневно с 10:00 до 22:00"
+        Frame 4 [FRAME 284:1407]  @48,2276 279×50  fill:#f2f3f5  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/24/14/24
+          Стать дилером [TEXT 284:1408]  @72,2290 231×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+        Frame 5998 [FRAME 284:1409]  @24,2342 327×22  flex:row gap:16 pad:0/0/0/0
+          Мы на маркетплейсах [TEXT 284:1410]  @87.5,2345 126×16  fill:#1b1b1b  font:Roboto Flex 400 12/16 ls:0  "Мы на маркетплейсах"
+          Frame 17 [FRAME 284:1411]  @229.5,2342 58×22  flex:row gap:-4 pad:0/0/0/0
+            pngimg.com - ozon_PNG3 2 [RECTANGLE 284:1412]  @229.5,2342 22×22  fill:image(FILL|e17db5c5a6575a9b6a233b7eaa482eaea89898a1)  r:100
+            pngimg.com - ozon_PNG3 1 [RECTANGLE 284:1413]  @247.5,2342 22×22  fill:image(FILL|f21282b1cf2744187f2f844ca1e508b507e2b29f)
+            pngimg.com - ozon_PNG3 3 [RECTANGLE 284:1414]  @265.5,2342 22×22  fill:image(FILL|fdf7e22aa70464044a051589323ac112d7a93099)
+      ©Все права защищены 2010-2024 [TEXT 284:1415]  @24,2416 327×16  fill:#3e3e3e  opacity:0.99  font:Roboto Flex 400 12/16 ls:0  "©Все права защищены 2010-2024"

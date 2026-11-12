@@ -1,0 +1,33 @@
+Футер [COMPONENT 281:2925]  @0,0 1920×228  fill:#f2f3f5  flex:column gap:52 pad:52/360/52/360
+  Frame 5865 [FRAME 281:2879]  @360,52 1200×50  flex:row gap:225 pad:0/0/0/0
+    Frame 5864 [FRAME 281:2880]  @360,52 843×50  flex:row gap:32 pad:0/0/0/0
+      Group_48292 1 [FRAME 281:2881]  @360,52 152×50
+        Vector [VECTOR 281:2882]  @360,52 152×50  fill:#e11e29
+        Vector [VECTOR 281:2883]  @470.75,63.26 23.09×26.94  fill:#ffffff
+        Vector [VECTOR 281:2884]  @446.1,63.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR 281:2885]  @420.66,63.61 18.84×26.59  fill:#ffffff
+        Vector [VECTOR 281:2886]  @400.42,63.61 15.22×26.28  fill:#ffffff
+        Vector [VECTOR 281:2887]  @378.5,63.26 15.22×26.63  fill:#ffffff
+      Frame 45 [FRAME 281:2888]  @544,65 552×24  flex:row gap:24 pad:0/0/0/0
+        Каталог [TEXT 281:2889]  @544,65 57×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+        Партнерам [TEXT 281:2890]  @625,65 78×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+        Дизайнерам [TEXT 281:2891]  @727,65 89×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+        О нас [TEXT 281:2892]  @840,65 39×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+        Схема сборки [TEXT 281:2924]  @903,65 99×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Схема сборки"
+        Контакты [TEXT 281:2893]  @1026,65 70×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"
+    Frame 43 [FRAME 281:2915]  @1203,52 357×50  flex:row gap:24 pad:0/0/0/0
+      Frame 6008 [FRAME 281:2916]  @1203,58 182×38  flex:row gap:12 pad:0/0/0/0
+        Frame 6089 [FRAME 281:2917]  @1203,58 38×38  fill:#e11e29 8%  r:100
+          tablet-01 [INSTANCE 281:2918]  @1212,67 20×20
+            Icon [VECTOR I281:2918;1007:10866]  @1215.33,68.67 13.33×16.67  stroke:#e11e29/2
+        +7 953 577 03 04 [TEXT 281:2919]  @1253,66 132×22  fill:#1b1b1b  font:Myriad Pro 600 18/22 ls:0  "+7 953 577 03 04"
+      Frame 4 [FRAME 281:2920]  @1409,52 151×50  fill:#f2f3f5  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/18/14/18
+        Стать дилером [TEXT 281:2921]  @1427,66 115×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+  Frame 5894 [FRAME 281:2900]  @360,154 1200×22  flex:row gap:247 pad:0/0/0/0
+    ©Все права защищены 2010-2024 [TEXT 281:2901]  @360,157 196×16  fill:#3e3e3e  opacity:0.99  font:Myriad Pro 400 12/16 ls:0  "©Все права защищены 2010-2024"
+    Frame 5895 [FRAME 281:2902]  @556,154 1004×22  flex:row gap:16 pad:0/0/0/0
+      Мы на маркетплейсах [TEXT 281:2903]  @1372,157 114×16  fill:#3e3e3e  font:Myriad Pro 400 12/16 ls:0  "Мы на маркетплейсах"
+      Frame 17 [FRAME 281:2904]  @1502,154 58×22  flex:row gap:-4 pad:0/0/0/0
+        pngimg.com - ozon_PNG3 2 [RECTANGLE 281:2905]  @1502,154 22×22  fill:image(FILL)  r:100
+        pngimg.com - ozon_PNG3 1 [RECTANGLE 281:2906]  @1520,154 22×22  fill:image(FILL)
+        pngimg.com - ozon_PNG3 3 [RECTANGLE 281:2907]  @1538,154 22×22  fill:image(FILL)

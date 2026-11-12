@@ -1,0 +1,60 @@
+Схемы сборки_моб [FRAME 284:1024]  @0,0 375×1324  fill:#ffffff
+  Header [FRAME 284:1027]  @0,0 375×76  fill:#ffffff  shadow:[0px 1px 6px 0px rgb(0 0 0 / 0.08)]
+    Group_48292 1 [FRAME 284:1028]  @125,18 124×40
+      Vector [VECTOR 284:1029]  @125,18 124×40  fill:#e11e29
+      Vector [VECTOR 284:1030]  @215.35,27.01 18.84×21.55  fill:#ffffff
+      Vector [VECTOR 284:1031]  @195.24,27.29 15.37×21.27  fill:#ffffff
+      Vector [VECTOR 284:1032]  @174.48,27.29 15.37×21.27  fill:#ffffff
+      Vector [VECTOR 284:1033]  @157.97,27.29 12.41×21.02  fill:#ffffff
+      Vector [VECTOR 284:1034]  @140.09,27.01 12.41×21.3  fill:#ffffff
+    menu-03 [INSTANCE 284:1035]  @16,26 24×24
+      Icon [VECTOR I284:1035;1007:10084]  @19,32 18×12  stroke:#1b1b1b/2
+    tablet-01 [INSTANCE 284:1036]  @335,26 24×24
+      Icon [VECTOR I284:1036;1007:10866]  @339,28 16×20  stroke:#1b1b1b/2
+  Frame 5796 [FRAME 284:1054]  @0,76 375×48  flex:column gap:10 pad:16/16/16/16
+    Frame 4902 [FRAME 284:1055]  @16,92 343×16  flex:row gap:0 pad:0/0/0/0
+      Главная [TEXT 284:1056]  @16,92 41×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Главная"
+      Frame 4901 [FRAME 284:1057]  @57,92 22×16  flex:column gap:10 pad:8/6/8/6
+        Rectangle 22 [RECTANGLE 284:1058]  @63,100 10×1  fill:#d9d9d9
+      Схемы сборки [TEXT 284:1059]  @79,92 280×16  fill:#676767  font:Myriad Pro 400 12/16 ls:0  "Схемы сборки"
+  Frame 6101 [FRAME 284:1063]  @16,124 343×314  flex:column gap:16 pad:0/0/0/0
+    Схемы сборки [TEXT 284:1037]  @16,124 343×34  fill:#1b1b1b  font:Myriad Pro 600 28/34 ls:0  "Схемы сборки"
+    Продукция Мебельной компании “LETTA” поставляется в разобранном виде: пакеты с деталями мебели и отдельный пакет “Комплект фурнитуры”, в котором находится инструкция по сборке мебели. В случае порчи, утраты, невозможности прочитать – инструкцию по сборке мебели вы можете скачать на этой странице.  Для этого необходимо знать артикул того модуля, который Вы собираете. [TEXT 284:1061]  @16,174 343×264  fill:#3e3e3e  font:Myriad Pro 400 16/24 ls:0  "Продукция Мебельной компании “LETTA” поставляется в разобранном виде: пакеты с деталями ме"
+  Frame 6102 [FRAME 284:1073]  @16,470 343×116  flex:column gap:16 pad:0/0/0/0
+    Frame 6094 [FRAME 284:1065]  @16,470 343×50  flex:column gap:8 pad:0/0/0/0
+      Frame 11 [FRAME 284:1066]  @16,470 343×50  fill:#ffffff  stroke:#bfbfbf/1  r:4  flex:row gap:10 pad:14/16/14/16
+        search-md [INSTANCE 284:1067]  @32,485 20×20
+          Icon [VECTOR I284:1067;1007:10141]  @34.5,487.5 15×15  stroke:#bfbfbf/2
+        Введите артикул [TEXT 284:1068]  @62,484 116×22  fill:#7d7d7d  font:Myriad Pro 400 16/22 ls:0  "Введите артикул"
+    Frame 11 [FRAME 284:1069]  @16,536 343×50  fill:#e11e29  r:4  flex:row gap:10 pad:14/24/14/24
+      Найти [TEXT 284:1070]  @166,550 43×22  fill:#ffffff  font:Myriad Pro 400 16/22 ls:0  "Найти"
+  Футер [FRAME 284:1074]  @0,658 375×666  fill:#f2f3f5  flex:column gap:52 pad:52/24/52/24
+    Group_48292 1 [FRAME 284:1075]  @111.5,710 152×50
+      Vector [VECTOR 284:1076]  @111.5,710 152×50  fill:#e11e29
+      Vector [VECTOR 284:1077]  @222.25,721.26 23.09×26.94  fill:#ffffff
+      Vector [VECTOR 284:1078]  @197.6,721.61 18.84×26.59  fill:#ffffff
+      Vector [VECTOR 284:1079]  @172.16,721.61 18.84×26.59  fill:#ffffff
+      Vector [VECTOR 284:1080]  @151.92,721.61 15.22×26.28  fill:#ffffff
+      Vector [VECTOR 284:1081]  @130,721.26 15.22×26.63  fill:#ffffff
+    Frame 45 [FRAME 284:1082]  @24,812 327×184  flex:column gap:16 pad:0/0/0/0
+      Каталог [TEXT 284:1083]  @24,812 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Каталог"
+      Партнерам [TEXT 284:1084]  @24,852 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Партнерам"
+      Дизайнерам [TEXT 284:1085]  @24,892 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Дизайнерам"
+      О нас [TEXT 284:1086]  @24,932 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "О нас"
+      Контакты [TEXT 284:1087]  @24,972 327×24  fill:#1b1b1b  font:Myriad Pro 600 14/24 ls:0 UPPER  "Контакты"
+    Frame 6001 [FRAME 284:1088]  @24,1048 327×156  flex:column gap:16 pad:0/0/0/0
+      Frame 6000 [FRAME 284:1089]  @24,1048 327×52  flex:column gap:8 pad:0/0/0/0
+        Frame 6002 [FRAME 284:1090]  @24,1048 327×28  flex:row gap:8 pad:0/0/0/0
+          tablet-01 [INSTANCE 284:1091]  @91.5,1051 22×22
+            Icon [VECTOR I284:1091;1007:10866]  @95.17,1052.83 14.67×18.33  stroke:#e11e29/2
+          +7 953 577 03 04 [TEXT 284:1092]  @121.5,1048 162×28  fill:#1b1b1b  font:Myriad Pro 600 22/28 ls:0  "+7 953 577 03 04"
+        Ежедневно с 10:00 до 22:00 [TEXT 284:1093]  @24,1084 327×16  fill:#3e3e3e  font:Roboto Flex 400 12/16 ls:0  "Ежедневно с 10:00 до 22:00"
+      Frame 4 [FRAME 284:1094]  @48,1116 279×50  fill:#f2f3f5  stroke:#e11e29/1  r:4  flex:row gap:10 pad:14/24/14/24
+        Стать дилером [TEXT 284:1095]  @72,1130 231×22  fill:#e11e29  font:Myriad Pro 400 18/22 ls:0  "Стать дилером"
+      Frame 5998 [FRAME 284:1096]  @24,1182 327×22  flex:row gap:16 pad:0/0/0/0
+        Мы на маркетплейсах [TEXT 284:1097]  @87.5,1185 126×16  fill:#1b1b1b  font:Roboto Flex 400 12/16 ls:0  "Мы на маркетплейсах"
+        Frame 17 [FRAME 284:1098]  @229.5,1182 58×22  flex:row gap:-4 pad:0/0/0/0
+          pngimg.com - ozon_PNG3 2 [RECTANGLE 284:1099]  @229.5,1182 22×22  fill:image(FILL|e17db5c5a6575a9b6a233b7eaa482eaea89898a1)  r:100
+          pngimg.com - ozon_PNG3 1 [RECTANGLE 284:1100]  @247.5,1182 22×22  fill:image(FILL|f21282b1cf2744187f2f844ca1e508b507e2b29f)
+          pngimg.com - ozon_PNG3 3 [RECTANGLE 284:1101]  @265.5,1182 22×22  fill:image(FILL|fdf7e22aa70464044a051589323ac112d7a93099)
+    ©Все права защищены 2010-2024 [TEXT 284:1102]  @24,1256 327×16  fill:#3e3e3e  opacity:0.99  font:Roboto Flex 400 12/16 ls:0  "©Все права защищены 2010-2024"

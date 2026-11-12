@@ -1,0 +1,40 @@
+# Nuxt
+.nuxt
+.output
+.nitro
+.cache
+dist
+
+# Node
+node_modules
+*.log*
+.pnpm-store
+
+# Env — секреты не коммитим
+.env
+.env.*
+!.env.example
+
+# Дизайн-конвейер: сырые выгрузки и эталонные рендеры тяжёлые и восстановимы
+design/raw
+design/renders
+design/source-photos
+
+# Исходники шрифтов — лицензионные бинарники Adobe, в репозиторий не кладём.
+# Готовые сабсеты public/fonts/*.woff2 коммитятся, сборка из клона работает.
+design/fonts
+
+# Локальные логи моков
+server/mocks/leads.log.json
+
+# Редакторы / ОС
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Тесты
+coverage
+.vitest

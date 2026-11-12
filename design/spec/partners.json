@@ -1,0 +1,2835 @@
+[
+  {
+    "depth": 0,
+    "id": "183:63",
+    "path": "Сотрудничество и дизайн интерьера",
+    "name": "Сотрудничество и дизайн интерьера",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 3047,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 1,
+    "id": "183:67",
+    "path": "Сотрудничество и дизайн интерьера / Rectangle 19",
+    "name": "Rectangle 19",
+    "type": "VECTOR",
+    "visible": false,
+    "x": 60,
+    "y": 3777,
+    "w": 1800,
+    "h": 1070,
+    "fill": "gradient_linear(#ffffff → #f2f3f5)",
+    "radius": 100
+  },
+  {
+    "depth": 1,
+    "id": "183:68",
+    "path": "Сотрудничество и дизайн интерьера / image 3 (Traced)",
+    "name": "image 3 (Traced)",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 625,
+    "y": 188,
+    "w": 1434.8,
+    "h": 621.12,
+    "fill": "#f6f6f6"
+  },
+  {
+    "depth": 1,
+    "id": "183:69",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5796",
+    "name": "Frame 5796",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 101,
+    "w": 1920,
+    "h": 48,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        16,
+        360,
+        16,
+        360
+      ],
+      "justify": "CENTER",
+      "align": null
+    }
+  },
+  {
+    "depth": 2,
+    "id": "183:70",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5796 / Frame 4902",
+    "name": "Frame 4902",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 117,
+    "w": 1200,
+    "h": 16,
+    "layout": {
+      "direction": "row",
+      "gap": 0,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "id": "183:71",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5796 / Frame 4902 / Главная",
+    "name": "Главная",
+    "type": "TEXT",
+    "visible": true,
+    "x": 360,
+    "y": 117,
+    "w": 41,
+    "h": 16,
+    "fill": "#676767",
+    "text": "Главная",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "183:72",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5796 / Frame 4902 / Frame 4901",
+    "name": "Frame 4901",
+    "type": "FRAME",
+    "visible": true,
+    "x": 401,
+    "y": 117,
+    "w": 22,
+    "h": 16,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        8,
+        6,
+        8,
+        6
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "id": "183:73",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5796 / Frame 4902 / Frame 4901 / Rectangle 22",
+    "name": "Rectangle 22",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 407,
+    "y": 125,
+    "w": 10,
+    "h": 1,
+    "fill": "#d9d9d9"
+  },
+  {
+    "depth": 3,
+    "id": "183:74",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5796 / Frame 4902 / Дизайнерам",
+    "name": "Дизайнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 423,
+    "y": 117,
+    "w": 1137,
+    "h": 16,
+    "fill": "#676767",
+    "text": "Дизайнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 1,
+    "id": "183:75",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929",
+    "name": "Frame 5929",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 149,
+    "w": 1920,
+    "h": 2898,
+    "layout": {
+      "direction": "column",
+      "gap": 72,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "183:76",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5928",
+    "name": "Frame 5928",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 149,
+    "w": 1200,
+    "h": 700,
+    "fill": "image(STRETCH|77d39e0b2a960216d083986d6c7f406df171593d)",
+    "radius": 4,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "justify": "MAX",
+      "align": null
+    }
+  },
+  {
+    "depth": 3,
+    "id": "183:77",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5928 / Frame 5922",
+    "name": "Frame 5922",
+    "type": "FRAME",
+    "visible": true,
+    "x": 392,
+    "y": 529,
+    "w": 676,
+    "h": 288,
+    "fill": "#000000 75%",
+    "radius": 4,
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        52,
+        52,
+        52,
+        52
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "id": "183:78",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5928 / Frame 5922 / Frame 5921",
+    "name": "Frame 5921",
+    "type": "FRAME",
+    "visible": true,
+    "x": 444,
+    "y": 581,
+    "w": 572,
+    "h": 184,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "id": "183:79",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5928 / Frame 5922 / Frame 5921 / Сотрудничество и дизайн интерьера",
+    "name": "Сотрудничество и дизайн интерьера",
+    "type": "TEXT",
+    "visible": true,
+    "x": 444,
+    "y": 581,
+    "w": 572,
+    "h": 120,
+    "fill": "#ffffff",
+    "text": "Сотрудничество и дизайн интерьера",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 52,
+      "lineHeight": 60,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "183:80",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5928 / Frame 5922 / Frame 5921 / Станьте частью нашей команды или воплотите свой проект в жизнь с нашей помощью! Поддержка на каждом этапе: от идеи и чертежа до выпуска образца.",
+    "name": "Станьте частью нашей команды или воплотите свой проект в жизнь с нашей помощью! Поддержка на каждом этапе: от идеи и чертежа до выпуска образца.",
+    "type": "TEXT",
+    "visible": true,
+    "x": 444,
+    "y": 717,
+    "w": 572,
+    "h": 48,
+    "fill": "#ffffff",
+    "text": "Станьте частью нашей команды или воплотите свой проект в жизнь с нашей помощью! Поддержка на каждом этапе: от идеи и чертежа до выпуска образца.",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "183:81",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927",
+    "name": "Frame 5927",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 921,
+    "w": 1920,
+    "h": 2126,
+    "layout": {
+      "direction": "column",
+      "gap": 0,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "183:82",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926",
+    "name": "Frame 5926",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 921,
+    "w": 1200,
+    "h": 1178,
+    "layout": {
+      "direction": "column",
+      "gap": 72,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "id": "183:83",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923",
+    "name": "Frame 5923",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 921,
+    "w": 1200,
+    "h": 316,
+    "layout": {
+      "direction": "column",
+      "gap": 32,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "id": "183:84",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Мы предлагаем",
+    "name": "Мы предлагаем",
+    "type": "TEXT",
+    "visible": true,
+    "x": 360,
+    "y": 921,
+    "w": 1200,
+    "h": 32,
+    "fill": "#1b1b1b",
+    "text": "Мы предлагаем",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 26,
+      "lineHeight": 32,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "183:85",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891",
+    "name": "Frame 5891",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 985,
+    "w": 1200,
+    "h": 252,
+    "layout": {
+      "direction": "row",
+      "gap": 29,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 6,
+    "id": "183:86",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20",
+    "name": "Frame 20",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 985,
+    "w": 380.67,
+    "h": 252,
+    "fill": "#f2f3f5",
+    "radius": 4,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        52,
+        52,
+        52,
+        52
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:87",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / target-04",
+    "name": "target-04",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 412,
+    "y": 1037,
+    "w": 72,
+    "h": 72
+  },
+  {
+    "depth": 8,
+    "id": "I183:87;1007:9928",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / target-04 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 418,
+    "y": 1043,
+    "w": 60,
+    "h": 60,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 7,
+    "id": "183:88",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / Frame 5847",
+    "name": "Frame 5847",
+    "type": "FRAME",
+    "visible": true,
+    "x": 412,
+    "y": 1133,
+    "w": 276.67,
+    "h": 52,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:89",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / Frame 5847 / Бесплатные 3Д модели мебели для ваших проектов",
+    "name": "Бесплатные 3Д модели мебели для ваших проектов",
+    "type": "TEXT",
+    "visible": true,
+    "x": 412,
+    "y": 1133,
+    "w": 276.67,
+    "h": 52,
+    "fill": "#1b1b1b",
+    "text": "Бесплатные 3Д модели мебели для ваших проектов",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 6,
+    "id": "183:90",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20",
+    "name": "Frame 20",
+    "type": "FRAME",
+    "visible": true,
+    "x": 769.67,
+    "y": 985,
+    "w": 380.67,
+    "h": 252,
+    "fill": "#f2f3f5",
+    "radius": 4,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        52,
+        52,
+        52,
+        52
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:91",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / sale-01",
+    "name": "sale-01",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 821.67,
+    "y": 1037,
+    "w": 72,
+    "h": 72
+  },
+  {
+    "depth": 8,
+    "id": "I183:91;1007:9673",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / sale-01 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 827.67,
+    "y": 1043,
+    "w": 60,
+    "h": 60,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 7,
+    "id": "183:92",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / Frame 5847",
+    "name": "Frame 5847",
+    "type": "FRAME",
+    "visible": true,
+    "x": 821.67,
+    "y": 1133,
+    "w": 276.67,
+    "h": 52,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:93",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / Frame 5847 / Индивидуальные условия покупки для вас и ваших клиентов",
+    "name": "Индивидуальные условия покупки для вас и ваших клиентов",
+    "type": "TEXT",
+    "visible": true,
+    "x": 821.67,
+    "y": 1133,
+    "w": 276.67,
+    "h": 52,
+    "fill": "#1b1b1b",
+    "text": "Индивидуальные условия покупки для вас и ваших клиентов",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacing": -0.18,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 6,
+    "id": "183:94",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20",
+    "name": "Frame 20",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1179.33,
+    "y": 985,
+    "w": 380.67,
+    "h": 252,
+    "fill": "#f2f3f5",
+    "radius": 4,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        52,
+        52,
+        52,
+        52
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:95",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / cube-04",
+    "name": "cube-04",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1231.33,
+    "y": 1037,
+    "w": 72,
+    "h": 72
+  },
+  {
+    "depth": 8,
+    "id": "I183:95;1007:10409",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / cube-04 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1240.33,
+    "y": 1046,
+    "w": 54,
+    "h": 54,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 7,
+    "id": "183:96",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / Frame 5847",
+    "name": "Frame 5847",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1231.33,
+    "y": 1133,
+    "w": 276.67,
+    "h": 52,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:97",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5923 / Frame 5891 / Frame 20 / Frame 5847 / Публикация ваших проектов или портфолио на наших страницах",
+    "name": "Публикация ваших проектов или портфолио на наших страницах",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1231.33,
+    "y": 1133,
+    "w": 276.67,
+    "h": 52,
+    "fill": "#1b1b1b",
+    "text": "Публикация ваших проектов или портфолио на наших страницах",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "183:98",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925",
+    "name": "Frame 5925",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 1309,
+    "w": 1200,
+    "h": 790,
+    "layout": {
+      "direction": "row",
+      "gap": -103,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "183:99",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Rectangle 31",
+    "name": "Rectangle 31",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 360,
+    "y": 1309,
+    "w": 790,
+    "h": 790,
+    "fill": "image(FILL|369a1d97e7369710ef5214eaaa9ed3efd188290b)"
+  },
+  {
+    "depth": 5,
+    "id": "183:100",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868",
+    "name": "Frame 5868",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1047,
+    "y": 1379.5,
+    "w": 513,
+    "h": 649,
+    "fill": "#ffffff",
+    "radius": 4,
+    "effects": [
+      "0px 2px 12px 0px rgb(0 0 0 / 0.12)"
+    ],
+    "layout": {
+      "direction": "column",
+      "gap": 40,
+      "padding": [
+        52,
+        52,
+        52,
+        52
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 6,
+    "id": "183:101",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 5924",
+    "name": "Frame 5924",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1099,
+    "y": 1431.5,
+    "w": 409,
+    "h": 120,
+    "layout": {
+      "direction": "column",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:102",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 5924 / Получите на почту индивидуальные условия сотрудничества",
+    "name": "Получите на почту индивидуальные условия сотрудничества",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1099,
+    "y": 1431.5,
+    "w": 409,
+    "h": 120,
+    "fill": "#1b1b1b",
+    "text": "Получите на почту индивидуальные условия сотрудничества",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 34,
+      "lineHeight": 40,
+      "letterSpacing": -0.68,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 6,
+    "id": "183:104",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14",
+    "name": "Frame 14",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1099,
+    "y": 1591.5,
+    "w": 409,
+    "h": 385,
+    "layout": {
+      "direction": "column",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:105",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 11",
+    "name": "Frame 11",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1099,
+    "y": 1591.5,
+    "w": 409,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#bfbfbf",
+    "strokeWidth": 1,
+    "radius": 2,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:106",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 11 / Ваше имя",
+    "name": "Ваше имя",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1115,
+    "y": 1605.5,
+    "w": 67,
+    "h": 22,
+    "fill": "#7d7d7d",
+    "text": "Ваше имя",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:107",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 12",
+    "name": "Frame 12",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1099,
+    "y": 1657.5,
+    "w": 409,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#bfbfbf",
+    "strokeWidth": 1,
+    "radius": 2,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:108",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 12 / Номер телефона",
+    "name": "Номер телефона",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1115,
+    "y": 1671.5,
+    "w": 116,
+    "h": 22,
+    "fill": "#7d7d7d",
+    "text": "Номер телефона",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:109",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 14",
+    "name": "Frame 14",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1099,
+    "y": 1723.5,
+    "w": 409,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#bfbfbf",
+    "strokeWidth": 1,
+    "radius": 2,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:110",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 14 / E-mail",
+    "name": "E-mail",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1115,
+    "y": 1737.5,
+    "w": 42,
+    "h": 22,
+    "fill": "#7d7d7d",
+    "text": "E-mail",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:196",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 15",
+    "name": "Frame 15",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1099,
+    "y": 1789.5,
+    "w": 409,
+    "h": 121,
+    "fill": "#ffffff",
+    "stroke": "#bfbfbf",
+    "strokeWidth": 1,
+    "radius": 2,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        16,
+        14,
+        16
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:197",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 15 / Комментарий",
+    "name": "Комментарий",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1115,
+    "y": 1803.5,
+    "w": 96,
+    "h": 22,
+    "fill": "#7d7d7d",
+    "text": "Комментарий",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:111",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 13",
+    "name": "Frame 13",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1099,
+    "y": 1926.5,
+    "w": 152,
+    "h": 50,
+    "fill": "#e11e29",
+    "radius": 2,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        23,
+        14,
+        23
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:112",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 13 / Отправить",
+    "name": "Отправить",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1122,
+    "y": 1940.5,
+    "w": 78,
+    "h": 22,
+    "fill": "#ffffff",
+    "text": "Отправить",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 16,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:113",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 13 / arrow-narrow-right",
+    "name": "arrow-narrow-right",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1210,
+    "y": 1942.5,
+    "w": 18,
+    "h": 18
+  },
+  {
+    "depth": 9,
+    "id": "I183:113;1007:9302",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5926 / Frame 5925 / Frame 5868 / Frame 14 / Frame 13 / arrow-narrow-right / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1213,
+    "y": 1947,
+    "w": 12,
+    "h": 9,
+    "stroke": "#ffffff",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 3,
+    "id": "183:114",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917",
+    "name": "Frame 5917",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 2099,
+    "w": 1920,
+    "h": 948,
+    "layout": {
+      "direction": "column",
+      "gap": 0,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 4,
+    "id": "183:115",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880",
+    "name": "Frame 5880",
+    "type": "FRAME",
+    "visible": true,
+    "x": 0,
+    "y": 2099,
+    "w": 1920,
+    "h": 720,
+    "fill": "#ffffff",
+    "layout": {
+      "direction": "column",
+      "gap": 10,
+      "padding": [
+        102,
+        360,
+        102,
+        360
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "id": "183:116",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832",
+    "name": "Frame 5832",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 2201,
+    "w": 1200,
+    "h": 516,
+    "layout": {
+      "direction": "row",
+      "gap": 52,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 6,
+    "id": "183:117",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Часто задаваемые вопросы",
+    "name": "Часто задаваемые вопросы",
+    "type": "TEXT",
+    "visible": true,
+    "x": 360,
+    "y": 2201,
+    "w": 341,
+    "h": 96,
+    "fill": "#1b1b1b",
+    "text": "Часто задаваемые \nвопросы",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 40,
+      "lineHeight": 48,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 6,
+    "id": "183:118",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821",
+    "name": "Frame 5821",
+    "type": "FRAME",
+    "visible": true,
+    "x": 753,
+    "y": 2201,
+    "w": 807,
+    "h": 516,
+    "layout": {
+      "direction": "column",
+      "gap": 12,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 7,
+    "id": "183:119",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 30",
+    "name": "Frame 30",
+    "type": "FRAME",
+    "visible": true,
+    "x": 753,
+    "y": 2201,
+    "w": 807,
+    "h": 76,
+    "fill": "#f2f3f5",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        24,
+        24,
+        24,
+        32
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:120",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 30 / Вы сотрудничаете с дизайнерами?",
+    "name": "Вы сотрудничаете с дизайнерами?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 785,
+    "y": 2225,
+    "w": 717,
+    "h": 28,
+    "fill": "#212121",
+    "text": "Вы сотрудничаете с дизайнерами?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:121",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 30 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1512,
+    "y": 2227,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 9,
+    "id": "I183:121;1007:9371",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 30 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1518,
+    "y": 2236,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 7,
+    "id": "183:122",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5825",
+    "name": "Frame 5825",
+    "type": "FRAME",
+    "visible": true,
+    "x": 753,
+    "y": 2289,
+    "w": 807,
+    "h": 76,
+    "fill": "#f2f3f5",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        24,
+        24,
+        24,
+        32
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:123",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5825 / Что требуется для сотрудничества?",
+    "name": "Что требуется для сотрудничества?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 785,
+    "y": 2313,
+    "w": 717,
+    "h": 28,
+    "fill": "#212121",
+    "text": "Что требуется для сотрудничества?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:124",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5825 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1512,
+    "y": 2315,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 9,
+    "id": "I183:124;1007:9371",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5825 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1518,
+    "y": 2324,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 7,
+    "id": "183:125",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5826",
+    "name": "Frame 5826",
+    "type": "FRAME",
+    "visible": true,
+    "x": 753,
+    "y": 2377,
+    "w": 807,
+    "h": 76,
+    "fill": "#f2f3f5",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        24,
+        24,
+        24,
+        32
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:126",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5826 / Какие у вас условия сотрудничества?",
+    "name": "Какие у вас условия сотрудничества?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 785,
+    "y": 2401,
+    "w": 717,
+    "h": 28,
+    "fill": "#212121",
+    "text": "Какие у вас условия сотрудничества?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:127",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5826 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1512,
+    "y": 2403,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 9,
+    "id": "I183:127;1007:9371",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5826 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1518,
+    "y": 2412,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 7,
+    "id": "183:128",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5827",
+    "name": "Frame 5827",
+    "type": "FRAME",
+    "visible": true,
+    "x": 753,
+    "y": 2465,
+    "w": 807,
+    "h": 76,
+    "fill": "#f2f3f5",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        24,
+        24,
+        24,
+        32
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:129",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5827 / Вы предоставляете 3д модели всем или только дизайнерам?",
+    "name": "Вы предоставляете 3д модели всем или только дизайнерам?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 785,
+    "y": 2489,
+    "w": 717,
+    "h": 28,
+    "fill": "#212121",
+    "text": "Вы предоставляете 3д модели всем или только дизайнерам?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:130",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5827 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1512,
+    "y": 2491,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 9,
+    "id": "I183:130;1007:9371",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5827 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1518,
+    "y": 2500,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 7,
+    "id": "183:131",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5829",
+    "name": "Frame 5829",
+    "type": "FRAME",
+    "visible": true,
+    "x": 753,
+    "y": 2553,
+    "w": 807,
+    "h": 76,
+    "fill": "#f2f3f5",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        24,
+        24,
+        24,
+        32
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:132",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5829 / Я дизайнер. Могу ли рассчитывать на публикацию своего проекта?",
+    "name": "Я дизайнер. Могу ли рассчитывать на публикацию своего проекта?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 785,
+    "y": 2577,
+    "w": 717,
+    "h": 28,
+    "fill": "#212121",
+    "text": "Я дизайнер. Могу ли рассчитывать на публикацию своего проекта?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:133",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5829 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1512,
+    "y": 2579,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 9,
+    "id": "I183:133;1007:9371",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5829 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1518,
+    "y": 2588,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 7,
+    "id": "183:134",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5830",
+    "name": "Frame 5830",
+    "type": "FRAME",
+    "visible": true,
+    "x": 753,
+    "y": 2641,
+    "w": 807,
+    "h": 76,
+    "fill": "#f2f3f5",
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        24,
+        24,
+        24,
+        32
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:135",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5830 / Возможно ли использовать Вашу мебель для фотосессии на объекте?",
+    "name": "Возможно ли использовать Вашу мебель для фотосессии на объекте?",
+    "type": "TEXT",
+    "visible": true,
+    "x": 785,
+    "y": 2665,
+    "w": 717,
+    "h": 28,
+    "fill": "#212121",
+    "text": "Возможно ли использовать Вашу мебель для фотосессии на объекте?",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "183:136",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5830 / chevron-left",
+    "name": "chevron-left",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1512,
+    "y": 2667,
+    "w": 24,
+    "h": 24
+  },
+  {
+    "depth": 9,
+    "id": "I183:136;1007:9371",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Frame 5821 / Frame 5830 / chevron-left / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1518,
+    "y": 2676,
+    "w": 12,
+    "h": 6,
+    "stroke": "#939599",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 6,
+    "id": "183:137",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Frame 5880 / Frame 5832 / Vector 1",
+    "name": "Vector 1",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 360,
+    "y": 2349,
+    "w": 147,
+    "h": 0,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "id": "281:3130",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер",
+    "name": "Футер",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 0,
+    "y": 2819,
+    "w": 1920,
+    "h": 228,
+    "fill": "#f2f3f5",
+    "layout": {
+      "direction": "column",
+      "gap": 52,
+      "padding": [
+        52,
+        360,
+        52,
+        360
+      ],
+      "justify": null,
+      "align": null
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I281:3130;281:2879",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865",
+    "name": "Frame 5865",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 2871,
+    "w": 1200,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 225,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "SPACE_BETWEEN",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "id": "I281:3130;281:2880",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864",
+    "name": "Frame 5864",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 2871,
+    "w": 843,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 32,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 7,
+    "id": "I281:3130;281:2881",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Group_48292 1",
+    "name": "Group_48292 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 2871,
+    "w": 152,
+    "h": 50
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2882",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 360,
+    "y": 2871,
+    "w": 152,
+    "h": 50,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2883",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 470.75,
+    "y": 2882.26,
+    "w": 23.09,
+    "h": 26.94,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2884",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 446.1,
+    "y": 2882.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2885",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 420.66,
+    "y": 2882.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2886",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 400.42,
+    "y": 2882.61,
+    "w": 15.22,
+    "h": 26.28,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2887",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 378.5,
+    "y": 2882.26,
+    "w": 15.22,
+    "h": 26.63,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 7,
+    "id": "I281:3130;281:2888",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Frame 45",
+    "name": "Frame 45",
+    "type": "FRAME",
+    "visible": true,
+    "x": 544,
+    "y": 2884,
+    "w": 552,
+    "h": 24,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2889",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Frame 45 / Каталог",
+    "name": "Каталог",
+    "type": "TEXT",
+    "visible": true,
+    "x": 544,
+    "y": 2884,
+    "w": 57,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Каталог",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2890",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Frame 45 / Партнерам",
+    "name": "Партнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 625,
+    "y": 2884,
+    "w": 78,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Партнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2891",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Frame 45 / Дизайнерам",
+    "name": "Дизайнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 727,
+    "y": 2884,
+    "w": 89,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Дизайнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2892",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Frame 45 / О нас",
+    "name": "О нас",
+    "type": "TEXT",
+    "visible": true,
+    "x": 840,
+    "y": 2884,
+    "w": 39,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "О нас",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2924",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Frame 45 / Схема сборки",
+    "name": "Схема сборки",
+    "type": "TEXT",
+    "visible": true,
+    "x": 903,
+    "y": 2884,
+    "w": 99,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Схема сборки",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2893",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 5864 / Frame 45 / Контакты",
+    "name": "Контакты",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1026,
+    "y": 2884,
+    "w": 70,
+    "h": 24,
+    "fill": "#1b1b1b",
+    "text": "Контакты",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 6,
+    "id": "I281:3130;281:2915",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 43",
+    "name": "Frame 43",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 2871,
+    "w": 357,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 7,
+    "id": "I281:3130;281:2916",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 43 / Frame 6008",
+    "name": "Frame 6008",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 2877,
+    "w": 182,
+    "h": 38,
+    "layout": {
+      "direction": "row",
+      "gap": 12,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2917",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 43 / Frame 6008 / Frame 6089",
+    "name": "Frame 6089",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 2877,
+    "w": 38,
+    "h": 38,
+    "fill": "#e11e29 8%",
+    "radius": 100
+  },
+  {
+    "depth": 9,
+    "id": "I281:3130;281:2918",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 43 / Frame 6008 / Frame 6089 / tablet-01",
+    "name": "tablet-01",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1212,
+    "y": 2886,
+    "w": 20,
+    "h": 20
+  },
+  {
+    "depth": 10,
+    "id": "I281:3130;281:2918;1007:10866",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 43 / Frame 6008 / Frame 6089 / tablet-01 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1215.33,
+    "y": 2887.67,
+    "w": 13.33,
+    "h": 16.67,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2919",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 43 / Frame 6008 / +7 953 577 03 04",
+    "name": "+7 953 577 03 04",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1253,
+    "y": 2885,
+    "w": 132,
+    "h": 22,
+    "fill": "#1b1b1b",
+    "text": "+7 953 577 03 04",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 7,
+    "id": "I281:3130;281:2920",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 43 / Frame 4",
+    "name": "Frame 4",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1409,
+    "y": 2871,
+    "w": 151,
+    "h": 50,
+    "fill": "#f2f3f5",
+    "stroke": "#e11e29",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        18,
+        14,
+        18
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2921",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5865 / Frame 43 / Frame 4 / Стать дилером",
+    "name": "Стать дилером",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1427,
+    "y": 2885,
+    "w": 115,
+    "h": 22,
+    "fill": "#e11e29",
+    "text": "Стать дилером",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 5,
+    "id": "I281:3130;281:2900",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5894",
+    "name": "Frame 5894",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 2973,
+    "w": 1200,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": 247,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "SPACE_BETWEEN",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 6,
+    "id": "I281:3130;281:2901",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5894 / ©Все права защищены 2010-2024",
+    "name": "©Все права защищены 2010-2024",
+    "type": "TEXT",
+    "visible": true,
+    "x": 360,
+    "y": 2976,
+    "w": 196,
+    "h": 16,
+    "fill": "#3e3e3e",
+    "opacity": 0.99,
+    "text": "©Все права защищены 2010-2024",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 6,
+    "id": "I281:3130;281:2902",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5894 / Frame 5895",
+    "name": "Frame 5895",
+    "type": "FRAME",
+    "visible": true,
+    "x": 556,
+    "y": 2973,
+    "w": 1004,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": 16,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": "MAX",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 7,
+    "id": "I281:3130;281:2903",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5894 / Frame 5895 / Мы на маркетплейсах",
+    "name": "Мы на маркетплейсах",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1372,
+    "y": 2976,
+    "w": 114,
+    "h": 16,
+    "fill": "#3e3e3e",
+    "text": "Мы на маркетплейсах",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 7,
+    "id": "I281:3130;281:2904",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5894 / Frame 5895 / Frame 17",
+    "name": "Frame 17",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1502,
+    "y": 2973,
+    "w": 58,
+    "h": 22,
+    "layout": {
+      "direction": "row",
+      "gap": -4,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2905",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5894 / Frame 5895 / Frame 17 / pngimg.com - ozon_PNG3 2",
+    "name": "pngimg.com - ozon_PNG3 2",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 1502,
+    "y": 2973,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL|e17db5c5a6575a9b6a233b7eaa482eaea89898a1)",
+    "radius": 100
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2906",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5894 / Frame 5895 / Frame 17 / pngimg.com - ozon_PNG3 1",
+    "name": "pngimg.com - ozon_PNG3 1",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 1520,
+    "y": 2973,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL|f21282b1cf2744187f2f844ca1e508b507e2b29f)"
+  },
+  {
+    "depth": 8,
+    "id": "I281:3130;281:2907",
+    "path": "Сотрудничество и дизайн интерьера / Frame 5929 / Frame 5927 / Frame 5917 / Футер / Frame 5894 / Frame 5895 / Frame 17 / pngimg.com - ozon_PNG3 3",
+    "name": "pngimg.com - ozon_PNG3 3",
+    "type": "RECTANGLE",
+    "visible": true,
+    "x": 1538,
+    "y": 2973,
+    "w": 22,
+    "h": 22,
+    "fill": "image(FILL|fdf7e22aa70464044a051589323ac112d7a93099)"
+  },
+  {
+    "depth": 1,
+    "id": "281:2705",
+    "path": "Сотрудничество и дизайн интерьера / Header",
+    "name": "Header",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 102,
+    "fill": "#ffffff",
+    "effects": [
+      "0px 1px 6px 0px rgb(0 0 0 / 0.08)"
+    ]
+  },
+  {
+    "depth": 2,
+    "id": "I281:2705;281:2580",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 43",
+    "name": "Frame 43",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 26,
+    "w": 357,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I281:2705;281:2581",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 43 / Frame 6008",
+    "name": "Frame 6008",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 32,
+    "w": 182,
+    "h": 38,
+    "layout": {
+      "direction": "row",
+      "gap": 12,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2600",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 43 / Frame 6008 / Frame 6089",
+    "name": "Frame 6089",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1203,
+    "y": 32,
+    "w": 38,
+    "h": 38,
+    "fill": "#e11e29 8%",
+    "radius": 100
+  },
+  {
+    "depth": 5,
+    "id": "I281:2705;281:2601",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 43 / Frame 6008 / Frame 6089 / tablet-01",
+    "name": "tablet-01",
+    "type": "INSTANCE",
+    "visible": true,
+    "x": 1212,
+    "y": 41,
+    "w": 20,
+    "h": 20
+  },
+  {
+    "depth": 6,
+    "id": "I281:2705;281:2601;1007:10866",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 43 / Frame 6008 / Frame 6089 / tablet-01 / Icon",
+    "name": "Icon",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 1215.33,
+    "y": 42.67,
+    "w": 13.33,
+    "h": 16.67,
+    "stroke": "#e11e29",
+    "strokeWidth": 2
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2583",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 43 / Frame 6008 / +7 953 577 03 04",
+    "name": "+7 953 577 03 04",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1253,
+    "y": 40,
+    "w": 132,
+    "h": 22,
+    "fill": "#1b1b1b",
+    "text": "+7 953 577 03 04",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I281:2705;281:2584",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 43 / Frame 4",
+    "name": "Frame 4",
+    "type": "FRAME",
+    "visible": true,
+    "x": 1409,
+    "y": 26,
+    "w": 151,
+    "h": 50,
+    "fill": "#ffffff",
+    "stroke": "#e11e29",
+    "strokeWidth": 1,
+    "radius": 4,
+    "layout": {
+      "direction": "row",
+      "gap": 10,
+      "padding": [
+        14,
+        18,
+        14,
+        18
+      ],
+      "justify": "CENTER",
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2585",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 43 / Frame 4 / Стать дилером",
+    "name": "Стать дилером",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1427,
+    "y": 40,
+    "w": 115,
+    "h": 22,
+    "fill": "#e11e29",
+    "text": "Стать дилером",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 22,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "ORIGINAL"
+    }
+  },
+  {
+    "depth": 2,
+    "id": "I281:2705;281:2596",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088",
+    "name": "Frame 6088",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 26,
+    "w": 728,
+    "h": 50,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 3,
+    "id": "I281:2705;281:2566",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Group_48292 1",
+    "name": "Group_48292 1",
+    "type": "FRAME",
+    "visible": true,
+    "x": 360,
+    "y": 26,
+    "w": 152,
+    "h": 50
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2567",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 360,
+    "y": 26,
+    "w": 152,
+    "h": 50,
+    "fill": "#e11e29"
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2568",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 470.75,
+    "y": 37.26,
+    "w": 23.09,
+    "h": 26.94,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2569",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 446.1,
+    "y": 37.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2570",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 420.66,
+    "y": 37.61,
+    "w": 18.84,
+    "h": 26.59,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2571",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 400.42,
+    "y": 37.61,
+    "w": 15.22,
+    "h": 26.28,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2572",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Group_48292 1 / Vector",
+    "name": "Vector",
+    "type": "VECTOR",
+    "visible": true,
+    "x": 378.5,
+    "y": 37.26,
+    "w": 15.22,
+    "h": 26.63,
+    "fill": "#ffffff"
+  },
+  {
+    "depth": 3,
+    "id": "I281:2705;281:2588",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Frame 45",
+    "name": "Frame 45",
+    "type": "FRAME",
+    "visible": true,
+    "x": 536,
+    "y": 39,
+    "w": 552,
+    "h": 24,
+    "layout": {
+      "direction": "row",
+      "gap": 24,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "justify": null,
+      "align": "CENTER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2589",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Frame 45 / Каталог",
+    "name": "Каталог",
+    "type": "TEXT",
+    "visible": true,
+    "x": 536,
+    "y": 39,
+    "w": 57,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Каталог",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2590",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Frame 45 / Партнерам",
+    "name": "Партнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 617,
+    "y": 39,
+    "w": 78,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Партнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2591",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Frame 45 / Дизайнерам",
+    "name": "Дизайнерам",
+    "type": "TEXT",
+    "visible": true,
+    "x": 719,
+    "y": 39,
+    "w": 89,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Дизайнерам",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2592",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Frame 45 / О нас",
+    "name": "О нас",
+    "type": "TEXT",
+    "visible": true,
+    "x": 832,
+    "y": 39,
+    "w": 39,
+    "h": 24,
+    "fill": "#424242",
+    "text": "О нас",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2593",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Frame 45 / Схема сборки",
+    "name": "Схема сборки",
+    "type": "TEXT",
+    "visible": true,
+    "x": 895,
+    "y": 39,
+    "w": 99,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Схема сборки",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  },
+  {
+    "depth": 4,
+    "id": "I281:2705;281:2594",
+    "path": "Сотрудничество и дизайн интерьера / Header / Frame 6088 / Frame 45 / Контакты",
+    "name": "Контакты",
+    "type": "TEXT",
+    "visible": true,
+    "x": 1018,
+    "y": 39,
+    "w": 70,
+    "h": 24,
+    "fill": "#424242",
+    "text": "Контакты",
+    "font": {
+      "family": "Myriad Pro",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 24,
+      "letterSpacing": 0,
+      "align": "LEFT",
+      "case": "UPPER"
+    }
+  }
+]

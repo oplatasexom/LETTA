@@ -1,0 +1,38 @@
+{
+  "colors": [
+    {
+      "value": "#ffffff",
+      "count": 7
+    },
+    {
+      "value": "#424242",
+      "count": 6
+    },
+    {
+      "value": "#e11e29",
+      "count": 4
+    },
+    {
+      "value": "#e11e29 8%",
+      "count": 1
+    },
+    {
+      "value": "#1b1b1b",
+      "count": 1
+    }
+  ],
+  "textStyles": [
+    {
+      "value": "Myriad Pro 600 14/24 ls:0",
+      "count": 6
+    },
+    {
+      "value": "Myriad Pro 600 18/22 ls:0",
+      "count": 1
+    },
+    {
+      "value": "Myriad Pro 400 18/22 ls:0",
+      "count": 1
+    }
+  ]
+}

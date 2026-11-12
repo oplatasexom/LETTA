@@ -1,0 +1,123 @@
+<script setup lang="ts">
+
+import type { LeadType } from '#shared/schemas/lead'
+import { PHONE_MASK_OPTIONS } from '#shared/utils/phone'
+
+const props = withDefaults(defineProps<{
+  type: LeadType
+  layout?: 'inline' | 'stacked'
+  productSlug?: string
+  rounded?: 'xs' | 'sm'
+
+  extraFields?: ('email' | 'comment')[]
+}>(), {
+  layout: 'stacked',
+  rounded: 'sm',
+  extraFields: () => [],
+})
+
+const { values, honeypot, fieldErrors, formError, status, submit, reset }
+  = useLeadSubmit(props.type, { productSlug: props.productSlug })
+
+const isInline = computed(() => props.layout === 'inline')
+</script>
+
+<template>
+  <div>
+    <div v-if="status === 'success'" class="flex flex-col gap-2" role="status" aria-live="polite">
+      <p class="text-[20px] leading-[28px] font-semibold text-ink">
+        Заявка отправлена
+      </p>
+      <p class="text-[16px] leading-[24px] text-ink-muted">
+        Мы свяжемся с вами в ближайшее рабочее время.
+      </p>
+      <button
+        type="button"
+        class="mt-2 self-start text-[16px] leading-[22px] text-brand underline underline-offset-4 hover:no-underline"
+        @click="reset"
+      >
+        Отправить ещё одну
+      </button>
+    </div>
+
+    <form v-else novalidate @submit.prevent="submit">
+      <div :class="isInline ? 'flex flex-col gap-4 lg:flex-row lg:items-start' : 'flex flex-col gap-4'">
+        <UiInput
+          v-model="values.name"
+          label="Ваше имя"
+          autocomplete="name"
+          :rounded="rounded"
+          :error="fieldErrors.name"
+          :disabled="status === 'submitting'"
+          :class="isInline ? 'lg:flex-1' : ''"
+        />
+
+        <UiInput
+          v-model="values.phone"
+          label="Номер телефона"
+          type="tel"
+          inputmode="tel"
+          autocomplete="tel"
+          :mask-options="PHONE_MASK_OPTIONS"
+          :rounded="rounded"
+          :error="fieldErrors.phone"
+          :disabled="status === 'submitting'"
+          :class="isInline ? 'lg:flex-1' : ''"
+        />
+
+        <UiInput
+          v-if="extraFields.includes('email')"
+          v-model="values.email"
+          label="E-mail"
+          type="email"
+          inputmode="email"
+          autocomplete="email"
+          :rounded="rounded"
+          :error="fieldErrors.email"
+          :disabled="status === 'submitting'"
+          :class="isInline ? 'lg:flex-1' : ''"
+        />
+
+        <UiInput
+          v-if="extraFields.includes('comment')"
+          v-model="values.comment"
+          label="Комментарий"
+          multiline
+          :rows="4"
+          :rounded="rounded"
+          :error="fieldErrors.comment"
+          :disabled="status === 'submitting'"
+        />
+
+        <div class="absolute left-[-9999px] h-px w-px overflow-hidden" aria-hidden="true">
+          <label>
+            Не заполняйте это поле
+            <input v-model="honeypot" type="text" tabindex="-1" autocomplete="off">
+          </label>
+        </div>
+
+        <UiButton
+          type="submit"
+          :rounded="rounded"
+          :loading="status === 'submitting'"
+          :block="!isInline"
+          :class="isInline ? 'lg:shrink-0' : ''"
+        >
+          <span>{{ status === 'submitting' ? 'Отправляем' : 'Отправить' }}</span>
+          <IconArrowRight v-if="status !== 'submitting'" class="size-[18px]" />
+        </UiButton>
+      </div>
+
+      <p v-if="formError" class="mt-3 text-[14px] leading-[20px] text-brand" role="alert">
+        {{ formError }}
+      </p>
+
+      <p class="mt-3 text-[12px] leading-[16px] text-placeholder">
+        Нажимая «Отправить», вы соглашаетесь с
+        <NuxtLink to="/privacy" class="underline underline-offset-2 hover:text-ink">
+          политикой обработки персональных данных
+        </NuxtLink>
+      </p>
+    </form>
+  </div>
+</template>
