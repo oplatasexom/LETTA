@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 
 const props = defineProps<{
@@ -8,7 +7,7 @@ const props = defineProps<{
 }>()
 
 const index = ref(0)
-const lightboxOpen = ref(false)
+const { open: lightboxOpen, mounted: lightboxMounted } = useLazyDialog()
 
 const total = computed(() => props.images.length)
 const current = computed(() => props.images[index.value])
@@ -89,7 +88,8 @@ const arrowClass = 'pointer-events-auto absolute top-1/2 grid -translate-y-1/2 p
       </li>
     </ul>
 
-    <UiLightbox
+    <LazyUiLightbox
+      v-if="lightboxMounted"
       v-model:index="index"
       :images="images"
       :open="lightboxOpen"

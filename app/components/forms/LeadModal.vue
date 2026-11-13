@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import type { LeadType } from '#shared/schemas/lead'
 import type { ModalName } from '~/composables/useModal'
 

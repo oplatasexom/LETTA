@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import { IconPartnership, IconPersonal, IconSales } from '#components'
 
 const modal = useModal()

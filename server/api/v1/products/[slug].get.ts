@@ -1,6 +1,6 @@
 import { buildProduct } from '../../../mocks/data/product-details'
 
-export default defineEventHandler((event) => {
+export default defineEventHandler(async (event) => {
   const slug = getRouterParam(event, 'slug')
   const product = slug ? buildProduct(slug) : null
 
@@ -12,5 +12,6 @@ export default defineEventHandler((event) => {
     })
   }
 
-  return product
+  const assemblyGuideUrl = await findAssemblyGuideUrl(event, product.sku)
+  return assemblyGuideUrl ? { ...product, assemblyGuideUrl } : product
 })

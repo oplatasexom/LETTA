@@ -8,11 +8,7 @@ export const siteSettings: components['schemas']['SiteSettings'] = {
   email: 'info@letta.ru',
   emailWholesale: 'opt@letta.ru',
   workingHours: 'Ежедневно с 10:00 до 22:00',
-  socials: [
-    { type: 'telegram', url: 'https://t.me/letta' },
-    { type: 'whatsapp', url: 'https://wa.me/79535770304' },
-    { type: 'vk', url: 'https://vk.com/letta' },
-  ],
+  socials: [],
   marketplaces: [
     { type: 'wildberries', name: 'Wildberries', url: 'https://www.wildberries.ru/' },
     { type: 'ozon', name: 'Ozon', url: 'https://www.ozon.ru/' },

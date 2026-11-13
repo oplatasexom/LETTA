@@ -6,6 +6,6 @@ const MONTHS_GENITIVE = [
 export function formatDateRu(iso: string): string {
   const date = new Date(iso)
   if (Number.isNaN(date.getTime())) return iso
-  
+
   return `${date.getUTCDate()} ${MONTHS_GENITIVE[date.getUTCMonth()]} ${date.getUTCFullYear()}`
 }

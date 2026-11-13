@@ -1,24 +1,15 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 
 defineProps<{
   product: components['schemas']['ProductSummary']
   eager?: boolean
 }>()
-
-const catalog = useCatalogLink()
-
-const NuxtLink = resolveComponent('NuxtLink')
 </script>
 
 <template>
   <article>
-    <component
-      :is="catalog.productEnabled.value ? NuxtLink : 'div'"
-      :to="catalog.toProduct(product.slug)"
-      class="group flex flex-col gap-4"
-    >
+    <NuxtLink :to="`/product/${product.slug}`" class="group flex flex-col gap-4">
       <div class="relative overflow-hidden rounded-sm bg-surface-muted">
         <NuxtImg
           :src="product.image.src"
@@ -52,6 +43,6 @@ const NuxtLink = resolveComponent('NuxtLink')
           >{{ formatMoney(product.price.old) }}</span>
         </p>
       </div>
-    </component>
+    </NuxtLink>
   </article>
 </template>

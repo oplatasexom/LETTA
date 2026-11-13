@@ -1,10 +1,7 @@
 <script setup lang="ts">
-
-import { useFocusTrap } from '@vueuse/integrations/useFocusTrap'
-import { useScrollLock } from '@vueuse/core'
 import type { components } from '#shared/types/api'
 
-const props = defineProps<{
+defineProps<{
   open: boolean
   items: components['schemas']['NavItem'][]
   phone?: components['schemas']['Phone']
@@ -13,29 +10,8 @@ const props = defineProps<{
 const emit = defineEmits<{ close: [], dealer: [] }>()
 
 const panel = ref<HTMLElement | null>(null)
-const { activate, deactivate } = useFocusTrap(panel, {
-  immediate: false,
-  escapeDeactivates: false,
-  allowOutsideClick: true,
-  returnFocusOnDeactivate: true,
-})
 
-const scrollLocked = import.meta.client ? useScrollLock(document.body) : ref(false)
-
-watch(() => props.open, async (isOpen) => {
-  scrollLocked.value = isOpen
-  if (isOpen) {
-    await nextTick()
-    activate()
-  } else {
-    deactivate()
-  }
-})
-
-onBeforeUnmount(() => {
-  deactivate()
-  scrollLocked.value = false
-})
+useDialogFocus(panel)
 
 const route = useRoute()
 watch(() => route.fullPath, () => emit('close'))
@@ -44,6 +20,7 @@ watch(() => route.fullPath, () => emit('close'))
 <template>
   <Teleport to="body">
     <Transition
+      appear
       enter-active-class="transition-opacity duration-200 motion-reduce:transition-none"
       enter-from-class="opacity-0"
       leave-active-class="transition-opacity duration-150 motion-reduce:transition-none"

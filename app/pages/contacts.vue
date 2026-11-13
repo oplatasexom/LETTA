@@ -1,15 +1,8 @@
 <script setup lang="ts">
-
 const { data: settings } = await useApiData('/site-settings')
 
 const phone = computed(() => settings.value?.phone)
 const marketplaces = computed(() => settings.value?.marketplaces ?? [])
-
-const MARKETPLACE_LOGOS: Record<string, string> = {
-  wildberries: '/images/marketplaces/wildberries.webp',
-  ozon: '/images/marketplaces/ozon.webp',
-  yandex_market: '/images/marketplaces/yandex-market.webp',
-}
 
 useSeoMeta({
   title: 'Контакты',
@@ -18,13 +11,7 @@ useSeoMeta({
     + 'обращений и ссылки на витрины маркетплейсов для розничных покупателей.',
 })
 
-useSchemaOrg([
-  defineOrganization({
-    name: 'LETTA',
-    telephone: settings.value?.phone.e164,
-    email: settings.value?.email,
-  }),
-])
+if (import.meta.server) useSchemaOrg([defineWebPage({ '@type': 'ContactPage' })])
 </script>
 
 <template>

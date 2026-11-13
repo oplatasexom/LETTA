@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 defineProps<{
   items: { year: string, text: string }[]
 }>()

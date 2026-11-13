@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 defineProps<{ hasFilters: boolean }>()
 
 const emit = defineEmits<{ reset: [] }>()

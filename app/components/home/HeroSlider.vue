@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import emblaCarouselVue from 'embla-carousel-vue'
 import Autoplay from 'embla-carousel-autoplay'
 import { usePreferredReducedMotion } from '@vueuse/core'

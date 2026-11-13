@@ -1,11 +1,10 @@
 <script setup lang="ts">
-
 const { data: settings } = await useApiData('/site-settings')
 
 const navItems = computed(() => settings.value?.nav.header ?? [])
 const phone = computed(() => settings.value?.phone)
 
-const menuOpen = ref(false)
+const { open: menuOpen, mounted: menuMounted } = useLazyDialog()
 const modal = useModal()
 
 function openDealerModal() {
@@ -84,7 +83,8 @@ function openDealerModal() {
       </div>
     </TheContainer>
 
-    <AppMobileMenu
+    <LazyAppMobileMenu
+      v-if="menuMounted"
       :open="menuOpen"
       :items="navItems"
       :phone="phone"

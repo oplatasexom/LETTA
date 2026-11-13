@@ -2,10 +2,6 @@ import type { components } from '#shared/types/api'
 
 const IMAGES = '/images/categories'
 
-/* ------------------------------------------------------------------ */
-/* Дерево каталога                                                     */
-/* ------------------------------------------------------------------ */
-
 export const catalogCategories: components['schemas']['Category'][] = [
   { id: 'cat-veshalki', slug: 'veshalki', name: 'Вешалки' },
   {
@@ -14,9 +10,9 @@ export const catalogCategories: components['schemas']['Category'][] = [
     name: 'Столы',
     childrenTitle: 'Вид столов',
     children: [
-      { id: 'cat-stoly-pismennye', slug: 'stoly-pismennye', name: 'Письменные' },
-      { id: 'cat-stoly-obedennye', slug: 'stoly-obedennye', name: 'Обеденные' },
-      { id: 'cat-stoly-zhurnalnye', slug: 'stoly-zhurnalnye', name: 'Журнальные' },
+      { id: 'cat-stoly-pismennye', slug: 'stoly-pismennye', name: 'Письменные', title: 'Письменные столы' },
+      { id: 'cat-stoly-obedennye', slug: 'stoly-obedennye', name: 'Обеденные', title: 'Обеденные столы' },
+      { id: 'cat-stoly-zhurnalnye', slug: 'stoly-zhurnalnye', name: 'Журнальные', title: 'Журнальные столы' },
     ],
   },
   { id: 'cat-komody', slug: 'komody', name: 'Комоды' },
@@ -30,17 +26,13 @@ export const catalogCategories: components['schemas']['Category'][] = [
   { id: 'cat-matrasy', slug: 'matrasy', name: 'Матрасы' },
 ]
 
-/* ------------------------------------------------------------------ */
-/* Витрина главной                                                     */
-/* ------------------------------------------------------------------ */
-
+/** Плитки «Популярные категории» на главной. */
 export const featuredCategories: components['schemas']['Category'][] = [
   {
     id: 'cat-1',
     slug: 'veshalki',
     name: 'Вешалки',
     featured: true,
-    productCount: 24,
     image: { src: `${IMAGES}/veshalki.jpg`, width: 760, height: 720, alt: 'Настенная вешалка LETTA с зеркалом в прихожей' },
   },
   {
@@ -48,7 +40,6 @@ export const featuredCategories: components['schemas']['Category'][] = [
     slug: 'stoly',
     name: 'Столы',
     featured: true,
-    productCount: 38,
     image: { src: `${IMAGES}/stoly.jpg`, width: 760, height: 720, alt: 'Письменный стол LETTA с тумбой и ящиками' },
   },
   {
@@ -57,7 +48,6 @@ export const featuredCategories: components['schemas']['Category'][] = [
     href: '/catalog?category=komody&category=tumby',
     name: 'Комоды и тумбы',
     featured: true,
-    productCount: 46,
     image: { src: `${IMAGES}/komody-i-tumby.jpg`, width: 760, height: 720, alt: 'Прикроватная тумба LETTA в отделке дуб крафт' },
   },
   {
@@ -65,7 +55,6 @@ export const featuredCategories: components['schemas']['Category'][] = [
     slug: 'stellazhi',
     name: 'Стеллажи',
     featured: true,
-    productCount: 31,
     image: { src: `${IMAGES}/stellazhi.jpg`, width: 1170, height: 720, alt: 'Стеллаж LETTA в гостиной с диваном' },
   },
   {
@@ -73,7 +62,6 @@ export const featuredCategories: components['schemas']['Category'][] = [
     slug: 'obuvnicy',
     name: 'Обувницы',
     featured: true,
-    productCount: 19,
     image: { src: `${IMAGES}/obuvnicy.jpg`, width: 1170, height: 720, alt: 'Обувница LETTA со скамьёй в прихожей' },
   },
   {
@@ -81,7 +69,6 @@ export const featuredCategories: components['schemas']['Category'][] = [
     slug: 'shkafy',
     name: 'Шкафы',
     featured: true,
-    productCount: 27,
     image: { src: `${IMAGES}/shkafy.jpg`, width: 760, height: 720, alt: 'Распашной шкаф LETTA дуб крафт в спальне' },
   },
   {
@@ -90,7 +77,6 @@ export const featuredCategories: components['schemas']['Category'][] = [
     href: '/catalog?collection=detskie',
     name: 'Детская мебель',
     featured: true,
-    productCount: 22,
     image: { src: `${IMAGES}/detskaya-mebel.jpg`, width: 760, height: 720, alt: 'Детский стеллаж LETTA с игрушками и корзинами' },
   },
   {
@@ -99,14 +85,9 @@ export const featuredCategories: components['schemas']['Category'][] = [
     href: '/catalog?collection=dlya-ofisa',
     name: 'Для бизнеса',
     featured: true,
-    productCount: 15,
     image: { src: `${IMAGES}/dlya-biznesa.jpg`, width: 760, height: 720, alt: 'Рабочее место с компьютерным столом LETTA' },
   },
 ]
-
-/* ------------------------------------------------------------------ */
-/* Справочники фильтров                                                */
-/* ------------------------------------------------------------------ */
 
 export const collections = [
   { slug: 'dlya-ofisa', name: 'Для офиса' },

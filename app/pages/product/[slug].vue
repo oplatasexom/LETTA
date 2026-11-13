@@ -1,41 +1,43 @@
 <script setup lang="ts">
+import type { GetResult } from '~/composables/useApi'
 
 const route = useRoute()
-const slug = computed(() => String(route.params.slug))
+const slug = String(route.params.slug)
 
-const { data: product } = await useApiData('/products/{slug}', {
-  params: { slug: slug.value },
-})
+const { data: product } = await useApiData('/products/{slug}', { params: { slug } })
 
 if (!product.value) {
   throw createError({ statusCode: 404, statusMessage: 'Товар не найден', fatal: true })
 }
 
+const item = product.value
+const categoryName = item.category.title ?? item.category.name
 const modal = useModal()
-const catalog = useCatalogLink()
-const { data: similarData } = await useApiData('/products', {
-  query: { category: [product.value.category.slug], perPage: 4 },
-  key: `similar:${slug.value}`,
+
+const pickItems = (list: GetResult<'/products'>) => list.items
+
+const { data: sameCategory } = await useApiData('/products', {
+  query: { category: [item.category.slug], perPage: 4 },
+  key: `similar:${slug}`,
+  transform: pickItems,
 })
 
-const { data: fallbackData } = await useApiData('/products', {
+const { data: anyProducts } = await useApiData('/products', {
   query: { perPage: 6 },
   key: 'similar:fallback',
+  transform: pickItems,
 })
 
 const similar = computed(() => {
-  const seen = new Set([
-    slug.value,
-    ...(product.value?.components ?? []).map(item => item.slug),
-  ])
-  const picked: NonNullable<typeof similarData.value>['items'] = []
+  const seen = new Set([slug, ...(item.components ?? []).map(part => part.slug)])
+  const picked: GetResult<'/products'>['items'] = []
 
-  for (const source of [similarData.value?.items ?? [], fallbackData.value?.items ?? []]) {
-    for (const item of source) {
+  for (const source of [sameCategory.value ?? [], anyProducts.value ?? []]) {
+    for (const candidate of source) {
       if (picked.length >= 3) break
-      if (seen.has(item.slug)) continue
-      seen.add(item.slug)
-      picked.push(item)
+      if (seen.has(candidate.slug)) continue
+      seen.add(candidate.slug)
+      picked.push(candidate)
     }
   }
 
@@ -44,77 +46,68 @@ const similar = computed(() => {
 
 const { data: categoriesData } = await useApiData('/categories')
 
-function categoryPath(slug: string): string | undefined {
+// вложенный вид живёт внутри родителя: /catalog/stoly/stoly-pismennye
+function categoryPath(target: string): string | undefined {
   for (const parent of categoriesData.value?.items ?? []) {
-    if (parent.slug === slug) return `/catalog/${slug}`
-    if (parent.children?.some(child => child.slug === slug)) {
-      return `/catalog/${parent.slug}/${slug}`
+    if (parent.slug === target) return `/catalog/${target}`
+    if (parent.children?.some(child => child.slug === target)) {
+      return `/catalog/${parent.slug}/${target}`
     }
   }
   return undefined
 }
 
 const crumbs = computed(() => {
-  const category = product.value!.category
-  const to = catalog.enabled.value ? categoryPath(category.slug) : undefined
+  const to = categoryPath(item.category.slug)
 
   return [
     { name: 'Главная', to: '/' },
     { name: 'Каталог', to: '/catalog' },
-    { name: category.name, ...(to ? { to } : {}) },
-    { name: product.value!.name },
+    { name: categoryName, ...(to ? { to } : {}) },
+    { name: item.name },
   ]
 })
 
 function requestPrice() {
-  modal.open('price-list', {
-    productSlug: product.value!.slug,
-    productName: product.value!.name,
-  })
+  modal.open('price-list', { productSlug: item.slug, productName: item.name })
 }
 
 useSeoMeta({
-  title: () => product.value?.name,
-  description: () => product.value?.description.slice(0, 300),
-  ogType: 'website',
-  ogImage: () => product.value?.image.src,
+  title: `${item.name} — цена и характеристики`,
+  description: excerpt(
+    `${item.name}: розничная цена ${formatMoney(item.price.current)}, арт. ${item.sku}. ${item.description}`,
+  ),
+  ogImage: item.image.src,
+  ogImageWidth: item.image.width,
+  ogImageHeight: item.image.height,
+  ogImageAlt: item.image.alt,
 })
 
-useHead(() => {
-  const item = product.value
-  if (!item) return {}
+if (import.meta.server) {
+  const AVAILABILITY = { in_stock: 'InStock', on_order: 'PreOrder', out_of_stock: 'OutOfStock' } as const
+  const millimetres = (value: number) => ({ '@type': 'QuantitativeValue', value, 'unitCode': 'MMT' })
+  const siteUrl = useSiteConfig().url.replace(/\/$/, '')
 
-  return {
-    script: [{
-      type: 'application/ld+json',
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'Product',
-        'name': item.name,
-        'sku': item.sku,
-        'description': item.description,
-        'image': item.images.map(image => image.src),
-        'brand': { '@type': 'Brand', 'name': 'LETTA' },
-        'category': item.category.name,
-        'material': item.materials?.join(', '),
-        'weight': { '@type': 'QuantitativeValue', 'value': item.weight, 'unitCode': 'KGM' },
-        'width': { '@type': 'QuantitativeValue', 'value': item.dimensions.width, 'unitCode': 'MMT' },
-        'depth': { '@type': 'QuantitativeValue', 'value': item.dimensions.depth, 'unitCode': 'MMT' },
-        'height': { '@type': 'QuantitativeValue', 'value': item.dimensions.height, 'unitCode': 'MMT' },
-        'offers': {
-          '@type': 'Offer',
-          'price': (item.price.current.amount / 100).toFixed(2),
-          'priceCurrency': item.price.current.currency,
-          'availability': item.availability === 'in_stock'
-            ? 'https://schema.org/InStock'
-            : item.availability === 'on_order'
-              ? 'https://schema.org/PreOrder'
-              : 'https://schema.org/OutOfStock',
-        },
-      }),
-    }],
-  }
-})
+  useSchemaOrg([
+    defineProduct({
+      name: item.name,
+      sku: item.sku,
+      description: item.description,
+      image: item.images.map(image => `${siteUrl}${image.src}`),
+      category: categoryName,
+      ...(item.materials?.length ? { material: item.materials.join(', ') } : {}),
+      ...(item.weight ? { weight: { '@type': 'QuantitativeValue', 'value': item.weight, 'unitCode': 'KGM' } } : {}),
+      width: millimetres(item.dimensions.width),
+      depth: millimetres(item.dimensions.depth),
+      height: millimetres(item.dimensions.height),
+      offers: {
+        price: item.price.current.amount / 100,
+        priceCurrency: item.price.current.currency,
+        availability: AVAILABILITY[item.availability],
+      },
+    }),
+  ])
+}
 </script>
 
 <template>
@@ -165,6 +158,8 @@ useHead(() => {
           <NuxtLink
             v-if="product.assemblyGuideUrl"
             :to="product.assemblyGuideUrl"
+            external
+            target="_blank"
             class="flex items-center gap-2 text-[16px] leading-[22px] text-brand transition-colors hover:text-brand-hover"
           >
             <IconFile class="size-5 shrink-0" />

@@ -1,8 +1,4 @@
 <script setup lang="ts">
-
-import { useFocusTrap } from '@vueuse/integrations/useFocusTrap'
-import { useScrollLock } from '@vueuse/core'
-import { useId } from 'vue'
 import type { components } from '#shared/types/api'
 
 const props = defineProps<{
@@ -15,32 +11,9 @@ const emit = defineEmits<{ close: [] }>()
 const index = defineModel<number>('index', { default: 0 })
 
 const panel = ref<HTMLElement | null>(null)
-const uid = useId()
-const titleId = `lightbox-title-${uid}`
+const titleId = `lightbox-title-${useId()}`
 
-const { activate, deactivate } = useFocusTrap(panel, {
-  immediate: false,
-  escapeDeactivates: false, // Esc обрабатываем сами, чтобы еще и закрыть окно
-  allowOutsideClick: true,
-  returnFocusOnDeactivate: true,
-})
-
-const scrollLocked = import.meta.client ? useScrollLock(document.body) : ref(false)
-
-watch(() => props.open, async (isOpen) => {
-  scrollLocked.value = isOpen
-  if (isOpen) {
-    await nextTick()
-    activate()
-  } else {
-    deactivate()
-  }
-})
-
-onBeforeUnmount(() => {
-  deactivate()
-  scrollLocked.value = false
-})
+useDialogFocus(panel)
 
 const total = computed(() => props.images.length)
 const current = computed(() => props.images[index.value])
@@ -77,6 +50,7 @@ function onPointerUp(event: PointerEvent) {
 <template>
   <Teleport to="body">
     <Transition
+      appear
       enter-active-class="transition duration-200 ease-out motion-reduce:transition-none"
       enter-from-class="opacity-0"
       leave-active-class="transition duration-150 ease-in motion-reduce:transition-none"

@@ -19,9 +19,5 @@ export function useModal() {
     payload.value = {}
   }
 
-  function isOpen(name: ModalName) {
-    return active.value === name
-  }
-
-  return { active, payload, open, close, isOpen }
+  return { active, payload, open, close }
 }

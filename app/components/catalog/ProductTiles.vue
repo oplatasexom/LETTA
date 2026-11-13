@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 
 defineProps<{
@@ -7,10 +6,6 @@ defineProps<{
   title: string
   titleId: string
 }>()
-
-const catalog = useCatalogLink()
-
-const NuxtLink = resolveComponent('NuxtLink')
 </script>
 
 <template>
@@ -21,9 +16,8 @@ const NuxtLink = resolveComponent('NuxtLink')
 
     <ul class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-[30px]">
       <li v-for="item in items" :key="item.id">
-        <component
-          :is="catalog.productEnabled.value ? NuxtLink : 'div'"
-          :to="catalog.toProduct(item.slug)"
+        <NuxtLink
+          :to="`/product/${item.slug}`"
           class="group relative block h-[240px] overflow-hidden rounded-sm bg-surface-muted lg:h-[360px]"
         >
           <NuxtImg
@@ -43,7 +37,7 @@ const NuxtLink = resolveComponent('NuxtLink')
           <span class="absolute right-5 bottom-5 left-5 text-[20px] leading-[26px] font-semibold text-white lg:right-[30px] lg:bottom-[30px] lg:left-[30px]">
             {{ item.name }}
           </span>
-        </component>
+        </NuxtLink>
       </li>
     </ul>
   </section>

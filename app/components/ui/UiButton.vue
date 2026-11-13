@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 withDefaults(defineProps<{
   variant?: 'primary' | 'outline' | 'secondary'
   rounded?: 'xs' | 'sm'

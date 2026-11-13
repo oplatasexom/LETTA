@@ -1,4 +1,5 @@
 import { collections, colorOptions, flatCategories } from '../../mocks/data/categories'
+import { summaryOf } from '../../mocks/data/product-details'
 import { materialOptions, products } from '../../mocks/data/products'
 import { buildFacets, filterProducts, parseCatalogQuery, sortProducts } from '../../utils/catalog'
 
@@ -12,20 +13,8 @@ export default defineEventHandler((event) => {
   const page = Math.min(query.page, totalPages)
   const start = (page - 1) * query.perPage
 
-  const items = matched.slice(start, start + query.perPage).map(product => ({
-    id: product.id,
-    slug: product.slug,
-    name: product.name,
-    sku: product.sku,
-    price: product.price,
-    availability: product.availability,
-    image: product.image,
-    ...(product.colors ? { colors: product.colors } : {}),
-    ...(product.badge ? { badge: product.badge } : {}),
-  }))
-
   return {
-    items,
+    items: matched.slice(start, start + query.perPage).map(summaryOf),
     meta: { page, perPage: query.perPage, total, totalPages },
     facets: buildFacets(products, query, {
       categories: flatCategories.map(category => ({ slug: category.slug, name: category.name })),

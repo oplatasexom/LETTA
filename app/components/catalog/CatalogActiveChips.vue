@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 import { formatKopecks } from '#shared/utils/money'
 import type { FilterGroup } from '~/composables/useCatalogFilters'

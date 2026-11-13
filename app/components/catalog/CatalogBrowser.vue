@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 import { PRODUCT_FORMS, withPlural } from '#shared/utils/plural'
 import { buildCatalogQuery } from '~/composables/useCatalogFilters'
@@ -81,43 +80,25 @@ function hrefFor(page: number) {
   return qs ? `${route.path}?${qs}` : route.path
 }
 
-/* ------------------------------------------------------------------ */
-
-const filtersOpen = ref(false)
+const { open: filtersOpen, mounted: filtersMounted } = useLazyDialog()
 const total = computed(() => meta.value?.total ?? 0)
 const loading = computed(() => status.value === 'pending')
 
+if (import.meta.server) {
+  const offset = ((meta.value?.page ?? 1) - 1) * (meta.value?.perPage ?? 0)
 
-useHead(() => ({
-  script: [{
-    type: 'application/ld+json',
-    innerHTML: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'ItemList',
-      'numberOfItems': total.value,
-      'itemListElement': items.value.map((product, index) => ({
+  useSchemaOrg([
+    defineItemList({
+      numberOfItems: total.value,
+      itemListElement: items.value.map((product, index) => ({
         '@type': 'ListItem',
-        'position': index + 1,
-        'item': {
-          '@type': 'Product',
-          'name': product.name,
-          'sku': product.sku,
-          'image': product.image.src,
-          'offers': {
-            '@type': 'Offer',
-            'price': (product.price.current.amount / 100).toFixed(2),
-            'priceCurrency': product.price.current.currency,
-            'availability': product.availability === 'in_stock'
-              ? 'https://schema.org/InStock'
-              : product.availability === 'on_order'
-                ? 'https://schema.org/PreOrder'
-                : 'https://schema.org/OutOfStock',
-          },
-        },
+        'position': offset + index + 1,
+        'name': product.name,
+        'url': `/product/${product.slug}`,
       })),
     }),
-  }],
-}))
+  ])
+}
 </script>
 
 <template>
@@ -169,7 +150,7 @@ useHead(() => ({
     </div>
 
     <!-- Мобильные фильтры -->
-    <UiDrawer :open="filtersOpen" title="Фильтры" @close="filtersOpen = false">
+    <LazyUiDrawer v-if="filtersMounted" :open="filtersOpen" title="Фильтры" @close="filtersOpen = false">
       <CatalogFilters :facets="facets" :categories="categories" :current="current" />
 
       <template #footer>
@@ -187,6 +168,6 @@ useHead(() => ({
           </UiButton>
         </div>
       </template>
-    </UiDrawer>
+    </LazyUiDrawer>
   </TheContainer>
 </template>

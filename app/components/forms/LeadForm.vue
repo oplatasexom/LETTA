@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import type { LeadType } from '#shared/schemas/lead'
 import { PHONE_MASK_OPTIONS } from '#shared/utils/phone'
 

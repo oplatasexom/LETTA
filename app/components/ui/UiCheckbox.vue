@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 const model = defineModel<boolean>({ default: false })
 
 withDefaults(defineProps<{

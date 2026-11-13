@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 const gallery = [
   { src: '/images/about/hero.jpg', alt: 'Форматно-раскроечный станок на производстве мебели LETTA' },
   { src: '/images/about/gallery-1.jpg', alt: 'Склад готовых деталей корпусной мебели' },

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import { CATALOG_SORTS, PER_PAGE_OPTIONS } from '~/composables/useCatalogFilters'
 
 defineProps<{

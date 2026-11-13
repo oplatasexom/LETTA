@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 
 defineProps<{
@@ -8,7 +7,6 @@ defineProps<{
 </script>
 
 <template>
-
   <section class="relative overflow-hidden pt-4 lg:pt-0" aria-label="О партнёрстве с LETTA">
     <img
       src="/images/decor/hero-circle.webp"
@@ -16,7 +14,7 @@ defineProps<{
       aria-hidden="true"
       width="836"
       height="836"
-      fetchpriority="low"
+      loading="lazy"
       decoding="async"
       class="pointer-events-none absolute top-[82px] left-[calc(50%-50px)] hidden size-[836px] max-w-none select-none lg:block"
     >

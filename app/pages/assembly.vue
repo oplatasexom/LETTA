@@ -1,12 +1,14 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 
 type Guide = components['schemas']['AssemblyGuide']
 
+const SEARCH_FAILED = 'Не удалось выполнить поиск. Проверьте соединение и попробуйте ещё раз.'
+
 const sku = ref('')
 const status = ref<'idle' | 'loading' | 'found' | 'empty' | 'error'>('idle')
 const guides = ref<Guide[]>([])
+const errorText = ref(SEARCH_FAILED)
 
 async function search() {
   const query = sku.value.trim()
@@ -20,8 +22,11 @@ async function search() {
     const result = await apiGet('/assembly-guides', { query: { sku: query } })
     guides.value = result.items
     status.value = result.items.length ? 'found' : 'empty'
-  } catch {
+  } catch (error) {
     guides.value = []
+    // На 429 и 503 сервер присылает текст для посетителя
+    const { status: code, message } = normalizeApiError(error)
+    errorText.value = code === 429 || code === 503 ? message : SEARCH_FAILED
     status.value = 'error'
   }
 }
@@ -92,7 +97,7 @@ useSeoMeta({
               Артикул не найден, убедитесь что ввели его корректно
             </span>
             <span v-else-if="status === 'error'" class="text-brand">
-              Не удалось выполнить поиск. Проверьте соединение и попробуйте ещё раз.
+              {{ errorText }}
             </span>
             <span v-else-if="status === 'found'" class="text-ink-muted">
               Найдено схем: {{ guides.length }}
@@ -105,7 +110,7 @@ useSeoMeta({
 
             <a
               :href="guide.url"
-              download
+              :download="`LETTA-${guide.sku}.pdf`"
               class="flex w-[261px] flex-col items-center gap-6 rounded-[3px] border border-brand/25 px-8 py-10 text-center transition-colors hover:border-brand"
             >
               <IconFile class="size-16 text-brand" />

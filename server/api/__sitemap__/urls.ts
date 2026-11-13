@@ -1,18 +1,14 @@
 import { catalogCategories } from '../../mocks/data/categories'
 import { products } from '../../mocks/data/products'
 
+// адреса с фильтрами сюда не попадают: они закрыты noindex
 export default defineSitemapEventHandler(() => [
   ...products.map(product => ({
     loc: `/product/${product.slug}`,
-    priority: 0.6 as const,
-    changefreq: 'weekly' as const,
+    images: [{ loc: product.image.src, title: product.name }],
   })),
   ...catalogCategories.flatMap(category => [
-    { loc: `/catalog/${category.slug}`, priority: 0.8 as const, changefreq: 'weekly' as const },
-    ...(category.children ?? []).map(child => ({
-      loc: `/catalog/${category.slug}/${child.slug}`,
-      priority: 0.7 as const,
-      changefreq: 'weekly' as const,
-    })),
+    { loc: `/catalog/${category.slug}` },
+    ...(category.children ?? []).map(child => ({ loc: `/catalog/${category.slug}/${child.slug}` })),
   ]),
 ])

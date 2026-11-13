@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import { formatKopecks, kopecksToRubles } from '#shared/utils/money'
 
 const props = defineProps<{

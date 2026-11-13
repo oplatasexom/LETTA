@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 const route = useRoute()
 
 const { data: categoriesData } = await useApiData('/categories')
@@ -20,7 +19,6 @@ const child = computed(() =>
     : undefined,
 )
 
-/** Раздел, к которому привязана страница: вид, если он открыт, иначе категория. */
 const current = computed(() => child.value ?? parent.value)
 
 if (segments.value.length > 2 || !parent.value || (segments.value[1] && !child.value)) {
@@ -31,7 +29,7 @@ if (segments.value.length > 2 || !parent.value || (segments.value[1] && !child.v
   })
 }
 
-const filters = useCatalogFilters()
+const heading = computed(() => current.value?.title ?? current.value?.name ?? 'Каталог')
 
 const crumbs = computed(() => [
   { name: 'Главная', to: '/' },
@@ -42,28 +40,25 @@ const crumbs = computed(() => [
   { name: current.value?.name ?? '' },
 ])
 
-useSeoMeta({
-  title: () => `${current.value?.name ?? 'Каталог'} — купить в интернет-магазине`,
-  description: () =>
-    `${current.value?.name} LETTA собственного производства: фильтры по цене, `
-    + 'материалу и цвету. Доставка по России, оптовый прайс-лист для дилеров.',
-  ogType: 'website',
-  robots: () => (filters.hasActive.value ? 'noindex, follow' : 'index, follow'),
-})
+useCatalogSeo(
+  () => `${heading.value} — каталог и цены от производителя`,
+  () => `${heading.value} LETTA собственного производства: розничные цены, фильтры по цене, `
+    + 'материалу и цвету. Оптовый прайс-лист для дилеров и партнёров.',
+)
 </script>
 
 <template>
-  <div v-if="current" class="pb-16 lg:pb-[102px]">
+  <div v-if="current && parent" class="pb-16 lg:pb-[102px]">
     <CatalogBreadcrumbs :items="crumbs" />
 
     <TheContainer>
       <h1 class="mb-6 text-[28px] leading-[34px] font-semibold text-ink lg:mb-8 lg:text-[32px] lg:leading-[38px]">
-        {{ current.name }}
+        {{ heading }}
       </h1>
     </TheContainer>
 
-    <TheContainer v-if="parent?.children?.length" class="mb-8 lg:mb-13">
-      <CatalogSubcategories :items="parent.children" :current="child?.slug" />
+    <TheContainer v-if="parent.children?.length" class="mb-8 lg:mb-13">
+      <CatalogSubcategories :parent="parent.slug" :items="parent.children" :current="child?.slug" />
     </TheContainer>
 
     <CatalogBrowser :categories="categories" :current="current" />

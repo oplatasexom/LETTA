@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 
 const { data } = await useApiData('/reviews')
@@ -48,7 +47,7 @@ watch(index, () => {
   galleryIndex.value = 0
 })
 
-const lightboxOpen = ref(false)
+const { open: lightboxOpen, mounted: lightboxMounted } = useLazyDialog()
 </script>
 
 <template>
@@ -81,7 +80,7 @@ const lightboxOpen = ref(false)
                   loading="lazy"
                 >
                 <span v-else class="text-[16px] leading-5 font-semibold text-ink">{{ rating.label }}</span>
-                <span class="text-[18px] leading-5 font-bold text-black">
+                <span class="text-[18px] leading-5 font-semibold text-black">
                   {{ rating.score.toFixed(1) }}
                 </span>
               </li>
@@ -198,7 +197,8 @@ const lightboxOpen = ref(false)
       </div>
     </TheContainer>
 
-    <UiLightbox
+    <LazyUiLightbox
+      v-if="lightboxMounted"
       v-model:index="galleryIndex"
       :images="gallery"
       :open="lightboxOpen"

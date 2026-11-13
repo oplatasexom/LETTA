@@ -10,7 +10,6 @@ const OUT_DIR = join(root, 'public', 'fonts')
 const FACES = [
   { file: 'MyriadPro-Regular.otf', weight: 400 },
   { file: 'MyriadPro-Semibold.otf', weight: 600 },
-  { file: 'MyriadPro-Bold.otf', weight: 700 },
 ]
 
 function range(from, to) {

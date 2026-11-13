@@ -1,10 +1,7 @@
 <script setup lang="ts">
-
 const { data } = await useApiData('/categories', { query: { featured: true } })
-const catalog = useCatalogLink()
 
 const items = computed(() => data.value?.items ?? [])
-
 
 const SPAN_PATTERN = [2, 2, 2, 3, 3, 2, 2, 2] as const
 
@@ -13,8 +10,6 @@ function spanClass(index: number) {
     ? 'lg:col-span-3'
     : 'lg:col-span-2'
 }
-
-const NuxtLink = resolveComponent('NuxtLink')
 </script>
 
 <template>
@@ -28,12 +23,7 @@ const NuxtLink = resolveComponent('NuxtLink')
           Популярные категории
         </h2>
 
-        <UiButton
-          v-if="catalog.enabled.value"
-          variant="secondary"
-          :to="catalog.to('/catalog')"
-          class="hidden shrink-0 lg:inline-flex"
-        >
+        <UiButton variant="secondary" to="/catalog" class="hidden shrink-0 lg:inline-flex">
           Все категории
           <IconArrowRight class="size-[18px]" />
         </UiButton>
@@ -45,9 +35,8 @@ const NuxtLink = resolveComponent('NuxtLink')
           :key="category.id"
           :class="spanClass(index)"
         >
-          <component
-            :is="catalog.enabled.value ? NuxtLink : 'div'"
-            :to="catalog.to(category.href ?? `/catalog/${category.slug}`)"
+          <NuxtLink
+            :to="category.href ?? `/catalog/${category.slug}`"
             class="group relative block h-[240px] overflow-hidden rounded-sm bg-surface-muted lg:h-[360px]"
           >
             <NuxtImg
@@ -68,17 +57,11 @@ const NuxtLink = resolveComponent('NuxtLink')
             <span class="absolute bottom-5 left-5 text-[20px] leading-[26px] font-semibold text-white lg:bottom-[30px] lg:left-[30px]">
               {{ category.name }}
             </span>
-          </component>
+          </NuxtLink>
         </li>
       </ul>
 
-      <UiButton
-        v-if="catalog.enabled.value"
-        variant="secondary"
-        :to="catalog.to('/catalog')"
-        block
-        class="lg:hidden"
-      >
+      <UiButton variant="secondary" to="/catalog" block class="lg:hidden">
         Все категории
         <IconArrowRight class="size-[18px]" />
       </UiButton>

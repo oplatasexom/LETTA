@@ -1,12 +1,9 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 
 const props = defineProps<{
   items: components['schemas']['ShowcaseItem'][]
 }>()
-
-const catalog = useCatalogLink()
 
 function isWide(index: number) {
   return index % 5 === 2
@@ -38,8 +35,8 @@ const NuxtLink = resolveComponent('NuxtLink')
         :aria-hidden="clone ? 'true' : undefined"
       >
         <component
-          :is="catalog.productEnabled.value && !clone ? NuxtLink : 'div'"
-          :to="clone ? undefined : catalog.toProduct(item.slug)"
+          :is="clone ? 'div' : NuxtLink"
+          :to="clone ? undefined : `/product/${item.slug}`"
           class="block"
         >
           <NuxtImg

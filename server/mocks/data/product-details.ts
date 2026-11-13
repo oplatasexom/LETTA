@@ -17,10 +17,6 @@ function pick<T>(list: readonly T[], seed: number, offset = 0): T {
   return list[(seed + offset) % list.length]!
 }
 
-/* ------------------------------------------------------------------ */
-/* Габариты                                                            */
-/* ------------------------------------------------------------------ */
-
 const SIZES: Record<string, { width: number[], depth: number[], height: number[] }> = {
   'shkafy': { width: [800, 900, 1200, 1600], depth: [520, 580, 600], height: [2000, 2200] },
   'komody': { width: [800, 900, 1000, 1200], depth: [400, 450, 500], height: [800, 900, 1000] },
@@ -46,10 +42,6 @@ function weightOf(dimensions: Product['dimensions']): number {
   const panelArea = 2 * (w * h + w * d + d * h) / 1e6
   return Math.round(panelArea * 11 * 0.55 * 10) / 10
 }
-
-/* ------------------------------------------------------------------ */
-/* Описание и характеристики                                           */
-/* ------------------------------------------------------------------ */
 
 const CONSTRUCTIONS = ['открытая', 'закрытая', 'комбинированная'] as const
 
@@ -90,10 +82,6 @@ function attributesOf(
   ]
 }
 
-/* ------------------------------------------------------------------ */
-/* Галерея                                                             */
-/* ------------------------------------------------------------------ */
-
 const GALLERY_DEMO_SLUG = 'pismennyy-stol'
 
 const demoGallery: components['schemas']['Image'][] = [1, 2, 3, 4, 5, 6, 7, 8].map(n => ({
@@ -102,10 +90,6 @@ const demoGallery: components['schemas']['Image'][] = [1, 2, 3, 4, 5, 6, 7, 8].m
   height: 1200,
   alt: `Письменный стол LETTA — фотография ${n}`,
 }))
-
-/* ------------------------------------------------------------------ */
-/* Вопросы                                                             */
-/* ------------------------------------------------------------------ */
 
 function faqOf(product: MockProduct): components['schemas']['FaqItem'][] {
   return [
@@ -143,10 +127,6 @@ function faqOf(product: MockProduct): components['schemas']['FaqItem'][] {
   ]
 }
 
-/* ------------------------------------------------------------------ */
-/* Комплекты                                                           */
-/* ------------------------------------------------------------------ */
-
 const SET_SLUG = 'shkaf-komod-letta-frame'
 
 const SET_PARTS = [
@@ -155,7 +135,7 @@ const SET_PARTS = [
   'komod-letta-boston-4-yaschika',
 ]
 
-function summaryOf(product: MockProduct): components['schemas']['ProductSummary'] {
+export function summaryOf(product: MockProduct): components['schemas']['ProductSummary'] {
   return {
     id: product.id,
     slug: product.slug,
@@ -169,8 +149,6 @@ function summaryOf(product: MockProduct): components['schemas']['ProductSummary'
   }
 }
 
-/* ------------------------------------------------------------------ */
-
 export function buildProduct(slug: string): Product | null {
   const product = products.find(item => item.slug === slug)
   if (!product) return null
@@ -180,15 +158,7 @@ export function buildProduct(slug: string): Product | null {
   const weight = weightOf(dimensions)
 
   return {
-    id: product.id,
-    slug: product.slug,
-    name: product.name,
-    sku: product.sku,
-    price: product.price,
-    availability: product.availability,
-    image: product.image,
-    ...(product.colors ? { colors: product.colors } : {}),
-    ...(product.badge ? { badge: product.badge } : {}),
+    ...summaryOf(product),
     images: product.slug === GALLERY_DEMO_SLUG ? demoGallery : [product.image],
     category: category ?? { id: 'cat-unknown', slug: product.category, name: product.category },
     description: descriptionOf(product, dimensions),
@@ -207,14 +177,4 @@ export function buildProduct(slug: string): Product | null {
       : {}),
     faq: faqOf(product),
   }
-}
-
-export function similarTo(slug: string, limit = 3): MockProduct[] {
-  const product = products.find(item => item.slug === slug)
-  if (!product) return []
-
-  const sameCategory = products.filter(item => item.category === product.category && item.slug !== slug)
-  const pool = sameCategory.length >= limit ? sameCategory : products.filter(item => item.slug !== slug)
-
-  return pool.slice(0, limit)
 }

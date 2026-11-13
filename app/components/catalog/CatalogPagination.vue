@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 const props = defineProps<{
   page: number
   totalPages: number

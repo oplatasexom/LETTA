@@ -6,8 +6,9 @@ info:
   description: |
     Контракт публичного API сайта letta.
 
-    Бэкенда пока нет: все эндпоинты реализованы Nitro-моками в `server/api/v1/**`
-    и отдают фикстуры из `server/mocks/data/`. Спека — источник правды:
+    Почти все эндпоинты пока реализованы Nitro-моками в `server/api/v1/**`
+    и отдают фикстуры из `server/mocks/data/`. Исключение — `/assembly-guides`:
+    его Nitro передаёт в сервис схем сборки (`backend/`). Спека — источник правды:
     из неё генерируются TypeScript-типы (`pnpm api:types` → `shared/types/api.d.ts`),
     поэтому расхождение фронта с контрактом ловится на `pnpm typecheck`.
 
@@ -189,6 +190,13 @@ paths:
         Отсутствие результата — это пустой список и код 200, а НЕ 404: запрос
         отработал штатно, просто ничего не нашёл. Возвращать здесь ошибку
         значило бы заставлять клиент отличать «не найдено» от «сервис упал».
+        Пустой, слишком длинный или заведомо невозможный артикул — тоже 200
+        и пустой список.
+
+        Артикул LETTA состоит из цифр, и сравниваются только они: пробелы,
+        дефисы, точки и слова без цифр («Арт.», «Код товара») не учитываются,
+        а буквы О, I и З внутри номера читаются как 0, 1 и 3.
+        Один PDF может быть привязан к нескольким артикулам.
       parameters:
         - name: sku
           in: query
@@ -208,6 +216,10 @@ paths:
                     type: array
                     items:
                       $ref: '#/components/schemas/AssemblyGuide'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+        '503':
+          $ref: '#/components/responses/ServiceUnavailable'
 
   /categories:
     get:
@@ -339,26 +351,6 @@ paths:
         '404':
           $ref: '#/components/responses/NotFound'
 
-  /pages/{slug}:
-    get:
-      tags: [content]
-      operationId: getPage
-      summary: Контентная страница (о нас, партнёрам, схема сборки и т.д.)
-      parameters:
-        - name: slug
-          in: path
-          required: true
-          schema: { type: string }
-      responses:
-        '200':
-          description: OK
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ContentPage'
-        '404':
-          $ref: '#/components/responses/NotFound'
-
 components:
   responses:
     ValidationFailed:
@@ -368,7 +360,7 @@ components:
           schema:
             $ref: '#/components/schemas/ValidationError'
     TooManyRequests:
-      description: Слишком много заявок с одного адреса
+      description: Слишком много запросов с одного адреса
       headers:
         Retry-After:
           description: Через сколько секунд можно повторить
@@ -379,6 +371,14 @@ components:
             $ref: '#/components/schemas/ApiError'
     NotFound:
       description: Ресурс не найден
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ApiError'
+    ServiceUnavailable:
+      description: |
+        Внутренний сервис не ответил или ответил ошибкой. Запрос можно
+        повторить позже; `message` пригоден для показа пользователю.
       content:
         application/json:
           schema:
@@ -429,9 +429,6 @@ components:
         alt:
           type: string
           description: Осмысленное описание — используется и для доступности, и для SEO
-        lqip:
-          type: string
-          description: Крошечная base64-превьюшка для плавной загрузки
 
     # --- Заявки ---
 
@@ -707,24 +704,6 @@ components:
           items:
             $ref: '#/components/schemas/Image'
 
-    ContentPage:
-      type: object
-      required: [slug, title, blocks]
-      properties:
-        slug: { type: string }
-        title: { type: string }
-        seo:
-          $ref: '#/components/schemas/Seo'
-        blocks:
-          type: array
-          description: Блоки контента; тип блока определяет компонент рендера
-          items:
-            type: object
-            required: [type]
-            properties:
-              type: { type: string }
-            additionalProperties: true
-
     Seo:
       type: object
       properties:
@@ -770,7 +749,11 @@ components:
         title: { type: string }
         url:
           type: string
-          description: Ссылка на PDF с инструкцией
+          description: |
+            Ссылка на PDF с инструкцией: путь от корня сайта вида
+            `/files/assembly/<sha256>.pdf`. Имя — хэш содержимого, поэтому
+            файл по адресу не меняется и кэшируется навсегда; новая версия
+            PDF получает новый адрес.
         sizeKb:
           type: integer
           description: Размер файла — показывается рядом со ссылкой
@@ -782,6 +765,12 @@ components:
         id: { type: string }
         slug: { type: string }
         name: { type: string }
+        title:
+          type: string
+          description: |
+            Полное название для заголовка страницы и title — «Письменные столы».
+            Нужно вложенным видам: их `name` («Письменные») понятен только
+            рядом с родителем. Не задано — используется `name`.
         productCount: { type: integer }
         featured:
           type: boolean

@@ -111,19 +111,28 @@ export function apiPost<P extends PostPath>(
   })
 }
 
-export function useApiData<P extends GetPath>(
+interface ApiDataOptions<Result, Data> {
+  key?: string
+  lazy?: boolean
+  server?: boolean
+  /** Оставляет в payload только нужное. С `transform` обязателен свой `key`. */
+  transform?: (result: Result) => Data
+}
+
+export function useApiData<P extends GetPath, Data = GetResult<P>>(
   path: P,
-  options?: RequestOptions<GetOp<P>> & { key?: string, lazy?: boolean, server?: boolean },
+  options?: RequestOptions<GetOp<P>> & ApiDataOptions<GetResult<P>, Data>,
 ) {
   const key = options?.key
     ?? `api:${path}:${JSON.stringify(options?.params ?? {})}:${JSON.stringify(options?.query ?? {})}`
 
-  return useAsyncData(
+  return useAsyncData<GetResult<P>, unknown, Data>(
     key,
     () => apiGet(path, options as RequestOptions<GetOp<P>>),
     {
       lazy: options?.lazy,
       server: options?.server,
+      transform: options?.transform,
     },
   )
 }

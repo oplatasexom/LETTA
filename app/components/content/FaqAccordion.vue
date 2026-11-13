@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import type { components } from '#shared/types/api'
 
 const props = defineProps<{ items: components['schemas']['FaqItem'][] }>()
@@ -8,11 +7,12 @@ const answered = computed(() => props.items.flatMap(item =>
   item.answer ? [{ question: item.question, answer: item.answer }] : [],
 ))
 
-useSchemaOrg(answered.value.map(item => defineQuestion({
-  name: item.question,
-  acceptedAnswer: item.answer,
-})))
-
+if (import.meta.server && answered.value.length) {
+  useSchemaOrg([
+    defineWebPage({ '@type': 'FAQPage' }),
+    ...answered.value.map(item => defineQuestion({ name: item.question, acceptedAnswer: item.answer })),
+  ])
+}
 
 const open = ref<string | null>(null)
 </script>

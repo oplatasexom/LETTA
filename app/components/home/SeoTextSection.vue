@@ -1,9 +1,3 @@
-<script setup lang="ts">
-
-const catalog = useCatalogLink()
-const NuxtLink = resolveComponent('NuxtLink')
-</script>
-
 <template>
   <TheContainer as="section" aria-label="О ассортименте LETTA">
     <div class="flex flex-col gap-8 text-[16px] leading-[24px] text-ink-muted lg:text-[18px] lg:leading-[24px]">
@@ -23,11 +17,7 @@ const NuxtLink = resolveComponent('NuxtLink')
 
       <p>
         Если вам нужна корпусная мебель —
-        <component
-          :is="catalog.enabled.value ? NuxtLink : 'span'"
-          :to="catalog.to('/catalog/stoly')"
-          class="underline underline-offset-2 hover:text-brand"
-        >новый стол или стулья по доступной цене</component>, то мы предлагаем широкий
+        <NuxtLink to="/catalog/stoly" class="underline underline-offset-2 hover:text-brand">новый стол или стулья по доступной цене</NuxtLink>, то мы предлагаем широкий
         выбор моделей для любого интерьера. Наш ассортимент включает столы и стулья
         различных стилей и размеров, идеально подходящие для вашего дома. Также у нас
         вы можете купить комод и шкаф недорого. Мы предлагаем мебель, которая сочетает
@@ -37,11 +27,7 @@ const NuxtLink = resolveComponent('NuxtLink')
 
       <p>
         Не забывайте о
-        <component
-          :is="catalog.enabled.value ? NuxtLink : 'span'"
-          :to="catalog.to('/catalog/matrasy')"
-          class="underline underline-offset-2 hover:text-brand"
-        >качественных матрасах</component> от ведущих производителей, которые обеспечат
+        <NuxtLink to="/catalog/matrasy" class="underline underline-offset-2 hover:text-brand">качественных матрасах</NuxtLink> от ведущих производителей, которые обеспечат
         вам здоровый и комфортный сон.
       </p>
 
@@ -51,11 +37,7 @@ const NuxtLink = resolveComponent('NuxtLink')
 
       <p>
         Если вы ищете
-        <component
-          :is="catalog.enabled.value ? NuxtLink : 'span'"
-          :to="catalog.to('/catalog?collection=spalni')"
-          class="underline underline-offset-2 hover:text-brand"
-        >готовые спальни</component> или модульные варианты, у нас есть множество
+        <NuxtLink to="/catalog?collection=spalni" class="underline underline-offset-2 hover:text-brand">готовые спальни</NuxtLink> или модульные варианты, у нас есть множество
         стильных решений, которые превратят вашу спальню в оазис умиротворения.
         Наши модульные спальни позволяют создать индивидуальный дизайн, который
         идеально впишется в ваше пространство. А готовые спальни станут прекрасным

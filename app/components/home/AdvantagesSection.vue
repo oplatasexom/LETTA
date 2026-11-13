@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 import { IconFactory, IconFeedback, IconSales } from '#components'
 
 const stats = [

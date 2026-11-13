@@ -1,7 +1,4 @@
 <script setup lang="ts">
-
-import type { components } from '#shared/types/api'
-
 const { data: settings } = await useApiData('/site-settings')
 
 const navItems = computed(() => settings.value?.nav.header ?? [])
@@ -10,13 +7,6 @@ const marketplaces = computed(() => settings.value?.marketplaces ?? [])
 
 const modal = useModal()
 const year = new Date().getFullYear()
-
-/** Тип площадки из API → файл логотипа, выгруженный из макета. */
-const MARKETPLACE_LOGOS: Record<components['schemas']['Marketplace']['type'], string> = {
-  wildberries: '/images/marketplaces/wildberries.webp',
-  ozon: '/images/marketplaces/ozon.webp',
-  yandex_market: '/images/marketplaces/yandex-market.webp',
-}
 </script>
 
 <template>

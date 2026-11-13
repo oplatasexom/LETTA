@@ -1,47 +1,57 @@
-import { z } from 'zod'
+import * as z from 'zod/mini'
 import type { components } from '#shared/types/api'
 import { PHONE_E164_PATTERN, isValidPhone, normalizePhone } from '#shared/utils/phone'
 
 export const leadTypeSchema = z.enum(['dealer', 'price_list', 'callback'])
 
+const optionalText = z.optional(z.string())
+
 export const leadSourceSchema = z.object({
-  page: z.string().optional(),
-  referrer: z.string().optional(),
-  utmSource: z.string().optional(),
-  utmMedium: z.string().optional(),
-  utmCampaign: z.string().optional(),
-  utmContent: z.string().optional(),
-  utmTerm: z.string().optional(),
+  page: optionalText,
+  referrer: optionalText,
+  utmSource: optionalText,
+  utmMedium: optionalText,
+  utmCampaign: optionalText,
+  utmContent: optionalText,
+  utmTerm: optionalText,
 })
 
-const nameSchema = z
-  .string()
-  .trim()
-  .min(2, { error: 'Введите имя — минимум 2 символа' })
-  .max(80, { error: 'Слишком длинное имя' })
+const nameSchema = z.string().check(
+  z.trim(),
+  z.minLength(2, { error: 'Введите имя — минимум 2 символа' }),
+  z.maxLength(80, { error: 'Слишком длинное имя' }),
+)
+
+const emailSchema = z.email({ error: 'Некорректный e-mail' })
+const commentSchema = z.string().check(z.maxLength(1000, { error: 'Комментарий слишком длинный' }))
+const consentSchema = z.literal(true, { error: 'Нужно согласие на обработку персональных данных' })
 
 export const leadRequestSchema = z.object({
   type: leadTypeSchema,
   name: nameSchema,
-  phone: z.string().regex(PHONE_E164_PATTERN, { error: 'Некорректный номер телефона' }),
-  email: z.email({ error: 'Некорректный e-mail' }).optional(),
-  city: z.string().max(120).optional(),
-  productSlug: z.string().optional(),
-  comment: z.string().max(1000, { error: 'Комментарий слишком длинный' }).optional(),
-  consent: z.literal(true, { error: 'Нужно согласие на обработку персональных данных' }),
-  source: leadSourceSchema.optional(),
-  hp: z.string().optional(),
+  phone: z.string().check(z.regex(PHONE_E164_PATTERN, { error: 'Некорректный номер телефона' })),
+  email: z.optional(emailSchema),
+  city: z.optional(z.string().check(z.maxLength(120))),
+  productSlug: optionalText,
+  comment: z.optional(commentSchema),
+  consent: consentSchema,
+  source: z.optional(leadSourceSchema),
+  // honeypot: без ограничений, иначе 422 выдаст боту, что ловушка сработала
+  hp: optionalText,
 })
 
-const optional = <T extends z.ZodTypeAny>(schema: T) =>
-  z.preprocess(value => (typeof value === 'string' && value.trim() === '' ? undefined : value), schema)
+const blankToUndefined = z.transform((value: unknown) =>
+  typeof value === 'string' && value.trim() === '' ? undefined : value,
+)
+
+const optionalField = <T extends z.ZodMiniType>(schema: T) => z.pipe(blankToUndefined, z.optional(schema))
 
 export const leadFormSchema = z.object({
   name: nameSchema,
-  phone: z.string().refine(isValidPhone, { error: 'Введите номер телефона полностью' }),
-  email: optional(z.email({ error: 'Некорректный e-mail' }).optional()),
-  comment: optional(z.string().max(1000, { error: 'Комментарий слишком длинный' }).optional()),
-  consent: z.literal(true, { error: 'Нужно согласие на обработку персональных данных' }),
+  phone: z.string().check(z.refine(isValidPhone, { error: 'Введите номер телефона полностью' })),
+  email: optionalField(emailSchema),
+  comment: optionalField(commentSchema),
+  consent: consentSchema,
 })
 
 export type LeadType = z.infer<typeof leadTypeSchema>

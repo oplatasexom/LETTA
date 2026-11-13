@@ -1,19 +1,13 @@
 <script setup lang="ts">
-
 const { data: categoriesData } = await useApiData('/categories')
 const categories = computed(() => categoriesData.value?.items ?? [])
 
-const filters = useCatalogFilters()
-
-useSeoMeta({
-  title: 'Каталог мебели',
-  description:
-    'Каталог корпусной мебели LETTA: комоды, тумбы, столы, шкафы и стеллажи '
+useCatalogSeo(
+  () => 'Каталог мебели',
+  () => 'Каталог корпусной мебели LETTA: комоды, тумбы, столы, шкафы и стеллажи '
     + 'собственного производства. Фильтры по цене, категории и цвету, '
     + 'оптовый прайс-лист для дилеров.',
-  ogType: 'website',
-  robots: () => (filters.hasActive.value ? 'noindex, follow' : 'index, follow'),
-})
+)
 </script>
 
 <template>

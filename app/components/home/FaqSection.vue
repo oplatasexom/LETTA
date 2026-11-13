@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 const { data } = await useApiData('/faq')
 
 const items = computed(() => data.value?.items ?? [])
