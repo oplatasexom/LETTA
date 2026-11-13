@@ -22,6 +22,10 @@ export interface paths {
          *
          *     Отвечает `202`, а не `201`: заявка принята в обработку, но менеджер
          *     свяжется асинхронно — ресурс, доступный для чтения, не создаётся.
+         *
+         *     После `202` заявка лежит в журнале на сервере, а на почту и в Telegram
+         *     уходит в фоне, с повторами при сбое канала. `503` — заявку не удалось
+         *     ни сохранить, ни поставить в отправку.
          */
         post: operations["createLead"];
         delete?: never;
@@ -515,6 +519,26 @@ export interface components {
             /** @enum {string} */
             unit: "mm";
         };
+        /**
+         * @description Карточка этого товара на маркетплейсе. Розница LETTA идёт только
+         *     через площадки, поэтому для покупателя это основной путь к покупке.
+         *     Цены площадки здесь нет: она меняется вместе с акциями маркетплейса,
+         *     а сайт показывает и размечает только свою розничную цену.
+         */
+        MarketplaceOffer: {
+            /**
+             * @description Определяет логотип и подпись кнопки. Яндекс Маркета здесь нет
+             *     по решению заказчика: на карточке товара только Ozon и Wildberries,
+             *     Маркет остаётся в подвале и на «Контактах».
+             * @enum {string}
+             */
+            marketplace: "wildberries" | "ozon";
+            /**
+             * Format: uri
+             * @description Абсолютный адрес карточки товара на площадке, https
+             */
+            url: string;
+        };
         ProductSummary: {
             id: string;
             slug: string;
@@ -561,6 +585,12 @@ export interface components {
              *     приходит вместе с товаром, а не берётся из общего /faq.
              */
             faq?: components["schemas"]["FaqItem"][];
+            /**
+             * @description Где купить товар в розницу — кнопки площадок на карточке.
+             *     Не больше одной ссылки на площадку, порядок кнопок задаёт
+             *     фронтенд. Нет ссылок — нет и блока с кнопками.
+             */
+            marketplaceOffers?: components["schemas"]["MarketplaceOffer"][];
             /** @description PDF со схемой сборки */
             assemblyGuideUrl?: string;
             seo?: components["schemas"]["Seo"];
@@ -674,6 +704,7 @@ export interface operations {
             };
             422: components["responses"]["ValidationFailed"];
             429: components["responses"]["TooManyRequests"];
+            503: components["responses"]["ServiceUnavailable"];
         };
     };
     getSiteSettings: {

@@ -19,6 +19,16 @@ const { values, honeypot, fieldErrors, formError, status, submit, reset }
   = useLeadSubmit(props.type, { productSlug: props.productSlug })
 
 const isInline = computed(() => props.layout === 'inline')
+
+const form = ref<HTMLFormElement | null>(null)
+
+async function onSubmit() {
+  await submit()
+  if (status.value !== 'error') return
+
+  await nextTick()
+  form.value?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus()
+}
 </script>
 
 <template>
@@ -39,8 +49,8 @@ const isInline = computed(() => props.layout === 'inline')
       </button>
     </div>
 
-    <form v-else novalidate @submit.prevent="submit">
-      <div :class="isInline ? 'flex flex-col gap-4 lg:flex-row lg:items-start' : 'flex flex-col gap-4'">
+    <form v-else ref="form" novalidate @submit.prevent="onSubmit">
+      <div :class="isInline ? 'flex flex-col gap-4 lg:flex-row lg:flex-wrap lg:items-start' : 'flex flex-col gap-4'">
         <UiInput
           v-model="values.name"
           label="Ваше имя"
@@ -95,6 +105,20 @@ const isInline = computed(() => props.layout === 'inline')
           </label>
         </div>
 
+        <!-- в строчной форме чекбокс визуально под полями, но в порядке фокуса — перед кнопкой -->
+        <UiCheckbox
+          v-model="values.consent"
+          required
+          :error="fieldErrors.consent"
+          :disabled="status === 'submitting'"
+          :class="isInline ? 'lg:order-last lg:basis-full' : ''"
+        >
+          <span class="text-[14px] text-ink-muted">
+            Даю согласие на
+            <NuxtLink to="/privacy" target="_blank" class="underline underline-offset-2 hover:text-ink">обработку персональных данных</NuxtLink>
+          </span>
+        </UiCheckbox>
+
         <UiButton
           type="submit"
           :rounded="rounded"
@@ -109,13 +133,6 @@ const isInline = computed(() => props.layout === 'inline')
 
       <p v-if="formError" class="mt-3 text-[14px] leading-[20px] text-brand" role="alert">
         {{ formError }}
-      </p>
-
-      <p class="mt-3 text-[12px] leading-[16px] text-placeholder">
-        Нажимая «Отправить», вы соглашаетесь с
-        <NuxtLink to="/privacy" class="underline underline-offset-2 hover:text-ink">
-          политикой обработки персональных данных
-        </NuxtLink>
       </p>
     </form>
   </div>

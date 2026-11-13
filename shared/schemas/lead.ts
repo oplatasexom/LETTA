@@ -24,7 +24,7 @@ const nameSchema = z.string().check(
 
 const emailSchema = z.email({ error: 'Некорректный e-mail' })
 const commentSchema = z.string().check(z.maxLength(1000, { error: 'Комментарий слишком длинный' }))
-const consentSchema = z.literal(true, { error: 'Нужно согласие на обработку персональных данных' })
+const consentSchema = z.literal(true, { error: 'Отметьте согласие на обработку персональных данных' })
 
 export const leadRequestSchema = z.object({
   type: leadTypeSchema,
@@ -67,7 +67,7 @@ export function buildLeadRequest(
     type: extra.type,
     name: values.name.trim(),
     phone: normalizePhone(values.phone)!,
-    consent: true,
+    consent: values.consent,
     ...(values.email ? { email: values.email } : {}),
     ...(values.comment ? { comment: values.comment } : {}),
     ...(extra.productSlug ? { productSlug: extra.productSlug } : {}),

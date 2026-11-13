@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  site:
+    name: Сайт
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      # Версия pnpm — из поля packageManager в package.json
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build
+
+  assembly:
+    name: Сервис схем сборки
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+      # Та же версия uv, что в backend/Dockerfile; Python — из backend/.python-version
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.13.8"
+          working-directory: backend
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest
+
+  images:
+    name: Docker-образы и стенд
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-buildx-action@v4
+      - name: Образ сайта
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          push: false
+          cache-from: type=gha,scope=site
+          cache-to: type=gha,scope=site,mode=max
+      - name: Образ сервиса схем сборки
+        uses: docker/build-push-action@v7
+        with:
+          context: backend
+          push: false
+          cache-from: type=gha,scope=assembly
+          cache-to: type=gha,scope=assembly,mode=max
+      - name: compose.yaml и Caddyfile
+        working-directory: deploy
+        run: |
+          cp .env.example .env
+          sed -i "s/^ASSEMBLY_SECRET_KEY=.*/ASSEMBLY_SECRET_KEY=$(openssl rand -hex 32)/" .env
+          docker compose config --quiet
+          docker run --rm -v "$PWD/caddy:/etc/caddy:ro" -e SITE_DOMAIN=localhost \
+            caddy:2.11 caddy validate --config /etc/caddy/Caddyfile
+      - name: Скрипты резервных копий
+        run: shellcheck deploy/*.sh

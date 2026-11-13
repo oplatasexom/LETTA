@@ -11,7 +11,10 @@ useSeoMeta({
     + 'обращений и ссылки на витрины маркетплейсов для розничных покупателей.',
 })
 
-if (import.meta.server) useSchemaOrg([defineWebPage({ '@type': 'ContactPage' })])
+// Только в скобках: на клиенте модуль вырезает вызов, и if без скобок съедает шаблон страницы
+if (import.meta.server) {
+  useSchemaOrg([defineWebPage({ '@type': 'ContactPage' })])
+}
 </script>
 
 <template>

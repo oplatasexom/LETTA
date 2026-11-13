@@ -14,12 +14,16 @@ const UTM_KEYS = {
 export function useLeadSubmit(type: LeadType, options: { productSlug?: string } = {}) {
   const route = useRoute()
 
-  const values = reactive({ name: '', phone: '', email: '', comment: '' })
+  const values = reactive({ name: '', phone: '', email: '', comment: '', consent: false })
   const honeypot = ref('')
 
   const fieldErrors = ref<Record<string, string>>({})
   const formError = ref('')
   const status = ref<LeadStatus>('idle')
+
+  watch(() => values.consent, (checked) => {
+    if (checked) delete fieldErrors.value.consent
+  })
 
   function collectSource(): LeadSource {
     const source: LeadSource = { page: route.fullPath }
@@ -39,6 +43,7 @@ export function useLeadSubmit(type: LeadType, options: { productSlug?: string } 
     values.phone = ''
     values.email = ''
     values.comment = ''
+    values.consent = false
     honeypot.value = ''
     fieldErrors.value = {}
     formError.value = ''
@@ -56,7 +61,7 @@ export function useLeadSubmit(type: LeadType, options: { productSlug?: string } 
       phone: values.phone,
       email: values.email,
       comment: values.comment,
-      consent: true,
+      consent: values.consent,
     })
 
     if (!parsed.success) {

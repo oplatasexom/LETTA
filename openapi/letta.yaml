@@ -49,6 +49,10 @@ paths:
 
         Отвечает `202`, а не `201`: заявка принята в обработку, но менеджер
         свяжется асинхронно — ресурс, доступный для чтения, не создаётся.
+
+        После `202` заявка лежит в журнале на сервере, а на почту и в Telegram
+        уходит в фоне, с повторами при сбое канала. `503` — заявку не удалось
+        ни сохранить, ни поставить в отправку.
       requestBody:
         required: true
         content:
@@ -66,6 +70,8 @@ paths:
           $ref: '#/components/responses/ValidationFailed'
         '429':
           $ref: '#/components/responses/TooManyRequests'
+        '503':
+          $ref: '#/components/responses/ServiceUnavailable'
 
   /site-settings:
     get:
@@ -823,6 +829,27 @@ components:
           type: string
           enum: [mm]
 
+    MarketplaceOffer:
+      type: object
+      description: |
+        Карточка этого товара на маркетплейсе. Розница LETTA идёт только
+        через площадки, поэтому для покупателя это основной путь к покупке.
+        Цены площадки здесь нет: она меняется вместе с акциями маркетплейса,
+        а сайт показывает и размечает только свою розничную цену.
+      required: [marketplace, url]
+      properties:
+        marketplace:
+          type: string
+          description: |
+            Определяет логотип и подпись кнопки. Яндекс Маркета здесь нет
+            по решению заказчика: на карточке товара только Ozon и Wildberries,
+            Маркет остаётся в подвале и на «Контактах».
+          enum: [wildberries, ozon]
+        url:
+          type: string
+          format: uri
+          description: Абсолютный адрес карточки товара на площадке, https
+
     ProductSummary:
       type: object
       required: [id, slug, name, sku, price, availability, image]
@@ -900,6 +927,14 @@ components:
                 приходит вместе с товаром, а не берётся из общего /faq.
               items:
                 $ref: '#/components/schemas/FaqItem'
+            marketplaceOffers:
+              type: array
+              description: |
+                Где купить товар в розницу — кнопки площадок на карточке.
+                Не больше одной ссылки на площадку, порядок кнопок задаёт
+                фронтенд. Нет ссылок — нет и блока с кнопками.
+              items:
+                $ref: '#/components/schemas/MarketplaceOffer'
             assemblyGuideUrl:
               type: string
               description: PDF со схемой сборки

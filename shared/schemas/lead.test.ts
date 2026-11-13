@@ -29,9 +29,11 @@ describe('leadFormSchema', () => {
     })
   })
 
-  it('не пропускает форму без согласия', () => {
-    const result = leadFormSchema.safeParse({ ...validForm, consent: false })
-    expect(messages(result)).toEqual({ consent: 'Нужно согласие на обработку персональных данных' })
+  it('без отметки согласия форма не проходит, а ошибка объясняет, что сделать', () => {
+    for (const consent of [false, undefined]) {
+      const result = leadFormSchema.safeParse({ ...validForm, consent })
+      expect(messages(result)).toEqual({ consent: 'Отметьте согласие на обработку персональных данных' })
+    }
   })
 })
 
@@ -49,6 +51,14 @@ describe('leadRequestSchema', () => {
       source: { page: '/' },
     })
     expect(leadRequestSchema.safeParse(request).success).toBe(true)
+  })
+
+  it('сервер без согласия заявку не принимает', () => {
+    const request = { type: 'callback', name: 'Анна', phone: '+79535770304' }
+
+    for (const body of [request, { ...request, consent: false }, { ...request, consent: 'true' }]) {
+      expect(messages(leadRequestSchema.safeParse(body))).toEqual({ consent: 'Отметьте согласие на обработку персональных данных' })
+    }
   })
 
   it('отклоняет телефон не в формате E.164 и неизвестный тип заявки', () => {

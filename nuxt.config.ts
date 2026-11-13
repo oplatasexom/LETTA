@@ -48,6 +48,13 @@ export default defineNuxtConfig({
   runtimeConfig: {
     // Сервис схем сборки (backend/). В сборке пусто: адрес задаётся через NUXT_ASSEMBLY_API_URL
     assemblyApiUrl: process.env.NODE_ENV === 'production' ? '' : 'http://127.0.0.1:8000',
+    // Заявки с форм: NUXT_LEADS_*, описание — в .env.example
+    leads: {
+      dir: '',
+      retentionDays: 30,
+      smtp: { host: '', port: 465, tls: '', user: '', password: '', from: '', to: '' },
+      telegram: { botToken: '', chatId: '', apiBase: 'https://api.telegram.org', polling: true, remindAfterMinutes: 30, remindHours: '9-21' },
+    },
     public: {
       apiBase: '/api/v1',
     },

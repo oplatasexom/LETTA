@@ -23,7 +23,8 @@
     "catalog:assets": "node scripts/catalog-assets.mjs",
     "fonts:prepare": "node scripts/prepare-fonts.mjs",
     "media:prepare": "node scripts/prepare-media.mjs",
-    "page:media": "node scripts/page-media.mjs"
+    "page:media": "node scripts/page-media.mjs",
+    "leads:telegram-chat": "node scripts/telegram-chat.mjs"
   },
   "dependencies": {
     "@nuxt/fonts": "^0.14.0",
@@ -36,6 +37,7 @@
     "embla-carousel-vue": "^8.6.0",
     "focus-trap": "^8.2.2",
     "maska": "^3.2.0",
+    "nodemailer": "10.3.1",
     "nuxt": "^4.5.2",
     "vue": "^3.5.41",
     "zod": "^4.4.3"

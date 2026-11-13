@@ -135,6 +135,29 @@ const SET_PARTS = [
   'komod-letta-boston-4-yaschika',
 ]
 
+type OfferMarketplace = components['schemas']['MarketplaceOffer']['marketplace']
+
+// Заглушки: настоящих карточек на площадках ещё нет, поэтому ссылки ведут на поиск по артикулу
+const MARKETPLACE_SEARCH: Record<OfferMarketplace, string> = {
+  wildberries: 'https://www.wildberries.ru/catalog/0/search.aspx?search=',
+  ozon: 'https://www.ozon.ru/search/?text=',
+}
+
+const MARKETPLACE_OFFERS: Record<string, OfferMarketplace[]> = {
+  'pismennyy-stol': ['wildberries', 'ozon'],
+  'shkaf-komod-letta-frame': ['wildberries', 'ozon'],
+  'komod-letta-city-3-yaschika': ['ozon', 'wildberries'],
+  'komod-letta-boston-4-yaschika': ['ozon'],
+  'tumba-prikrovatnaya-letta-tokyo': ['wildberries'],
+}
+
+export function marketplaceOffersOf(product: MockProduct): Product['marketplaceOffers'] {
+  return MARKETPLACE_OFFERS[product.slug]?.map(marketplace => ({
+    marketplace,
+    url: MARKETPLACE_SEARCH[marketplace] + encodeURIComponent(product.sku),
+  }))
+}
+
 export function summaryOf(product: MockProduct): components['schemas']['ProductSummary'] {
   return {
     id: product.id,
@@ -156,6 +179,7 @@ export function buildProduct(slug: string): Product | null {
   const category = flatCategories.find(item => item.slug === product.category)
   const dimensions = dimensionsOf(product.slug, product.category)
   const weight = weightOf(dimensions)
+  const offers = marketplaceOffersOf(product)
 
   return {
     ...summaryOf(product),
@@ -175,6 +199,7 @@ export function buildProduct(slug: string): Product | null {
           }),
         }
       : {}),
+    ...(offers ? { marketplaceOffers: offers } : {}),
     faq: faqOf(product),
   }
 }

@@ -5,3 +5,13 @@ export const MARKETPLACE_LOGOS: Record<components['schemas']['Marketplace']['typ
   ozon: '/images/marketplaces/ozon.webp',
   yandex_market: '/images/marketplaces/yandex-market.webp',
 }
+
+export interface MarketplaceClickDetail {
+  marketplace: components['schemas']['MarketplaceOffer']['marketplace']
+  productSlug: string
+  sku: string
+}
+
+export function emitMarketplaceClick(detail: MarketplaceClickDetail) {
+  document.dispatchEvent(new CustomEvent('letta:marketplace-click', { detail }))
+}

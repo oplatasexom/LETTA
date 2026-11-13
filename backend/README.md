@@ -79,6 +79,8 @@ docker exec -it letta-assembly letta-assembly create-admin manager
 
 ## На боевом стенде
 
+Готовая конфигурация — `deploy/` (Docker Compose и Caddy), см. [корневой README](../README.md).
+
 - Наружу через прокси открываются только `/admin/` (на сервис) и `/files/assembly/` — прямо
   с тома, только чтение: `location /files/assembly/ { alias /data/files/; }`.
   `/api/v1/assembly-guides` и `/internal/assembly-guides` вызывает только Nitro.

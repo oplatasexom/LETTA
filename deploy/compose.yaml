@@ -1,0 +1,69 @@
+# Стенд: сайт (Nuxt), сервис схем сборки (FastAPI) и Caddy перед ними
+# Запускать из папки deploy/:
+name: letta
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: 10m
+    max-file: "5"
+
+services:
+  site:
+    build:
+      context: ..
+    env_file: .env
+    environment:
+      NUXT_PUBLIC_SITE_URL: https://${SITE_DOMAIN:?задайте SITE_DOMAIN в deploy/.env}
+      NUXT_ASSEMBLY_API_URL: http://assembly:8000
+      NUXT_LEADS_DIR: /data/leads
+    volumes:
+      - site-data:/data
+    networks: [internal]
+    restart: unless-stopped
+    logging: *logging
+
+  assembly:
+    build:
+      context: ../backend
+    environment:
+      ASSEMBLY_SECRET_KEY: ${ASSEMBLY_SECRET_KEY:?задайте ASSEMBLY_SECRET_KEY в deploy/.env}
+      ASSEMBLY_MAX_UPLOAD_MB: ${ASSEMBLY_MAX_UPLOAD_MB:-50}
+      # X-Forwarded-*
+      FORWARDED_ALLOW_IPS: ${INTERNAL_SUBNET:-172.29.38.0/24}
+    volumes:
+      - assembly-data:/data
+    networks: [internal]
+    restart: unless-stopped
+    logging: *logging
+
+  caddy:
+    image: caddy:2.11
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN}
+      ASSEMBLY_MAX_UPLOAD_MB: ${ASSEMBLY_MAX_UPLOAD_MB:-50}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./caddy:/etc/caddy:ro
+      - assembly-data:/srv/assembly:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on: [site, assembly]
+    networks: [internal]
+    restart: unless-stopped
+    logging: *logging
+
+networks:
+  internal:
+    ipam:
+      config:
+        - subnet: ${INTERNAL_SUBNET:-172.29.38.0/24}
+
+volumes:
+  site-data:
+  assembly-data:
+  caddy-data:
+  caddy-config:

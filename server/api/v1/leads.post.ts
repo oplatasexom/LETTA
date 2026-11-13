@@ -1,5 +1,3 @@
-import { appendFile, mkdir } from 'node:fs/promises'
-import { dirname, join } from 'node:path'
 import { randomUUID } from 'node:crypto'
 import type { components } from '#shared/types/api'
 import { leadRequestSchema } from '#shared/schemas/lead'
@@ -7,21 +5,6 @@ import { leadRequestSchema } from '#shared/schemas/lead'
 const ACCEPTED_LIMIT = 5
 const REQUEST_LIMIT = 30
 const RATE_WINDOW_MS = 60_000
-
-const LOG_PATH = join(process.cwd(), 'server', 'mocks', 'leads.log.json')
-
-function networkDelay() {
-  return new Promise(resolve => setTimeout(resolve, 400 + Math.random() * 400))
-}
-
-async function logLead(entry: unknown) {
-  try {
-    await mkdir(dirname(LOG_PATH), { recursive: true })
-    await appendFile(LOG_PATH, `${JSON.stringify(entry)}\n`, 'utf8')
-  } catch {
-    // Лог не критичен, поэтому ошибки игнорируем
-  }
-}
 
 export default defineEventHandler(async (event): Promise<components['schemas']['LeadAccepted'] | components['schemas']['ValidationError'] | components['schemas']['ApiError']> => {
   const ip = getRequestIP(event, { xForwardedFor: true }) ?? 'unknown'
@@ -63,14 +46,14 @@ export default defineEventHandler(async (event): Promise<components['schemas']['
     createdAt: new Date().toISOString(),
   }
 
-  if (lead.hp) {
-    await networkDelay()
-    setResponseStatus(event, 202)
-    return accepted
+  // Бот с заполненным honeypot получает обычный 202, заявка никуда не идёт
+  if (!lead.hp && !(await acceptLead(event, lead, accepted))) {
+    setResponseStatus(event, 503)
+    return {
+      message: 'Не удалось принять заявку. Попробуйте позже или позвоните нам.',
+      code: 'leads_unavailable',
+    }
   }
-
-  await logLead({ ...accepted, ip, lead })
-  await networkDelay()
 
   setResponseStatus(event, 202)
   return accepted

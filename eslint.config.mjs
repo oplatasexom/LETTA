@@ -6,6 +6,8 @@ export default withNuxt(
     ignores: [
       'backend/**',
       'design/**',
+      // nuxt-link-checker разбирает *.md, а правила ниже рассчитаны на код и в Markdown роняют ESLint
+      '**/*.md',
       'shared/types/api.d.ts',
       'server/mocks/leads.log.json',
     ],

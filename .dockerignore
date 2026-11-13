@@ -1,0 +1,32 @@
+# Контекст образа сайта: в него попадает только то, что нужно для pnpm build
+.git
+.github
+.claude
+.vscode
+.idea
+
+node_modules
+.pnpm-store
+.nuxt
+.output
+.nitro
+.cache
+.data
+dist
+coverage
+.vitest
+*.log*
+server/mocks/leads.log.json
+
+# Секреты и локальные настройки
+.env
+.env.*
+
+# Отдельный образ и файлы стенда
+backend
+deploy
+Dockerfile
+.dockerignore
+
+# Дизайн-конвейер: исходники макетов и шрифтов сборке не нужны
+design

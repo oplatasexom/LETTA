@@ -144,10 +144,18 @@ if (import.meta.server) {
             </p>
           </div>
 
-          <UiButton class="self-start" @click="requestPrice">
-            Получить оптовую цену
-            <IconArrowRight class="size-[18px]" />
-          </UiButton>
+          <div class="flex flex-col gap-6">
+            <UiButton class="self-start" @click="requestPrice">
+              Получить оптовую цену
+              <IconArrowRight class="size-[18px]" />
+            </UiButton>
+
+            <ProductMarketplaces
+              :offers="product.marketplaceOffers"
+              :product-slug="product.slug"
+              :sku="product.sku"
+            />
+          </div>
 
           <ProductAttributes
             v-if="product.attributes"

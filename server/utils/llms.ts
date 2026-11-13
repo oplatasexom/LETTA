@@ -1,6 +1,8 @@
 import type { H3Event } from 'h3'
+import { MARKETPLACE_NAMES, marketplaceOffers } from '#shared/utils/marketplaces'
 import { catalogCategories } from '../mocks/data/categories'
 import { faqItems } from '../mocks/data/faq'
+import { marketplaceOffersOf } from '../mocks/data/product-details'
 import { products } from '../mocks/data/products'
 import { siteSettings } from '../mocks/data/site-settings'
 
@@ -52,6 +54,10 @@ export function buildLlmsTxt(event: H3Event, { full = false } = {}): string {
     '',
     '- Цены указаны в рублях и относятся к рознице; оптовые цены на сайте не публикуются.',
     '- Адреса каталога с параметрами фильтров закрыты от индексации — ссылайтесь на адреса разделов и товаров.',
+    ...(full
+      ? ['- «Купить в розницу» ведёт на карточку товара на маркетплейсе; итоговая цена там может отличаться '
+        + 'от розничной цены на сайте из-за акций площадки.']
+      : []),
   ]
 
   if (!full) {
@@ -72,10 +78,15 @@ export function buildLlmsTxt(event: H3Event, { full = false } = {}): string {
 
     lines.push('', `### ${category.name}`, '')
     for (const product of items) {
+      const buy = marketplaceOffers(marketplaceOffersOf(product))
+        .map(offer => `[${MARKETPLACE_NAMES[offer.marketplace]}](${offer.url})`)
+        .join(', ')
+
       lines.push(link(
         product.name,
         `/product/${product.slug}`,
-        `арт. ${product.sku}, розничная цена ${formatMoney(product.price.current)}`,
+        `арт. ${product.sku}, розничная цена ${formatMoney(product.price.current)}`
+        + (buy ? `; купить в розницу: ${buy}` : ''),
       ))
     }
   }

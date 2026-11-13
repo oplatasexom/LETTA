@@ -4,7 +4,7 @@ import { defineConfig } from 'vitest/config'
 export default defineConfig({
   test: {
     environment: 'node',
-    include: ['{shared,server,app}/**/*.test.ts'],
+    include: ['{shared,server,app,scripts}/**/*.test.ts'],
   },
   resolve: {
     alias: {

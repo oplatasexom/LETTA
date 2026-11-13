@@ -1,4 +1,4 @@
-/** `mounted` становится true при первом открытии: до него код окна не загружается. */
+/** `mounted` становится true при первом открытии */
 export function useLazyDialog() {
   const open = ref(false)
   const mounted = ref(false)

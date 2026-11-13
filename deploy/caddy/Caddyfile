@@ -1,0 +1,57 @@
+# Caddy перед сайтом и сервисом схем сборки. {$...} — переменные из deploy/.env (через compose.yaml)
+# Входящий X-Forwarded-For Caddy не доверяет и заменяет адресом посетителя: от этого зависят
+{
+	# Для localhost сертификат выпускает внутренний центр Caddy, ставить его корень в контейнере некуда
+	skip_install_trust
+}
+
+(csp) {
+	header ?Content-Security-Policy "frame-ancestors 'none'; base-uri 'self'; object-src 'none'; form-action 'self'"
+}
+
+{$SITE_DOMAIN} {
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		?Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()"
+		-Server
+		-X-Powered-By
+	}
+
+	# Админка схем сборки. Тело запроса — PDF до ASSEMBLY_MAX_UPLOAD_MB и ещё 0,5 МиБ на поля формы
+	@admin path /admin /admin/*
+	handle @admin {
+		request_body {
+			max_size {$ASSEMBLY_MAX_UPLOAD_MB:50}.5MiB
+		}
+		import csp
+		reverse_proxy assembly:8000
+	}
+
+	# PDF схем прямо с тома сервиса. Имя — SHA-256 содержимого, поэтому кэш без срока.
+	# Без CSP: object-src 'none' в ответе с PDF ломает встроенный просмотрщик Chrome
+	handle_path /files/assembly/* {
+		@other not path_regexp ^/[0-9a-f]{64}\.pdf$
+		respond @other 404
+		root * /srv/assembly/files
+		header {
+			Cache-Control "public, max-age=31536000, immutable"
+			match status 2xx 304
+		}
+		file_server
+	}
+
+	# Остальное — сайт. API сервиса (/api/v1/assembly-guides, /internal/*) наружу не открыт:
+	# поиск идёт через одноимённый обработчик сайта. Самый большой запрос к сайту — заявка с формы
+	handle {
+		request_body {
+			max_size 64KB
+		}
+		import csp
+		reverse_proxy site:3000
+	}
+}

@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import { formatDateRu } from '#shared/utils/date'
+import { PRIVACY_POLICY_VERSION } from '#shared/utils/privacy'
+
 useSeoMeta({
   title: 'Политика обработки персональных данных',
   description: 'Условия обработки персональных данных пользователей сайта LETTA.',
@@ -10,6 +13,10 @@ useSeoMeta({
     <h1 class="text-[28px] leading-[34px] font-semibold text-ink lg:text-[40px] lg:leading-[48px]">
       Политика обработки персональных данных
     </h1>
+
+    <p class="mt-3 text-[14px] leading-5 text-placeholder">
+      Редакция от {{ formatDateRu(PRIVACY_POLICY_VERSION) }}
+    </p>
 
     <div class="mt-8 max-w-[754px] text-[16px] leading-[26px] text-ink-muted lg:text-[18px] lg:leading-[28px]">
       <p class="rounded-sm border border-line bg-surface-muted p-4 text-ink">

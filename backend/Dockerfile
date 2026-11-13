@@ -24,7 +24,7 @@ RUN groupadd --system --gid 10001 app \
         --home-dir /nonexistent --shell /usr/sbin/nologin app \
     && install -d -o app -g app /data
 
-# Код принадлежит root: процесс сервиса может писать только в /data
+# Код принадлежит root, процесс сервиса может писать только в /data
 COPY --from=build /app/.venv /app/.venv
 ENV PATH="/app/.venv/bin:$PATH" \
     PYTHONUNBUFFERED=1 \
