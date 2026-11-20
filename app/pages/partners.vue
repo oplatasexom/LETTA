@@ -67,7 +67,7 @@ useSeoMeta({
     />
 
     <TheContainer>
-      <section id="designers" class="relative overflow-hidden rounded-sm scroll-mt-24">
+      <section id="designers" class="relative overflow-hidden rounded-sm">
         <NuxtImg
           src="/images/partners-long/partners-long-1.jpg"
           alt="Мебель LETTA в интерьере"
@@ -96,7 +96,7 @@ useSeoMeta({
           Наше предложение
         </h2>
 
-        <ul class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <ul class="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
           <li
             v-for="(offer, index) in OFFERS"
             :key="offer"
@@ -188,7 +188,7 @@ useSeoMeta({
               <dt class="text-[18px] leading-6 font-semibold text-ink lg:text-[24px] lg:leading-8">
                 {{ item.label }}
               </dt>
-              <dd class="text-[22px] leading-7 font-semibold text-brand lg:text-[28px] lg:leading-[34px]">
+              <dd class="text-[22px] leading-7 font-semibold text-brand-ink lg:text-[28px] lg:leading-[34px]">
                 {{ item.value }}
               </dd>
             </div>
@@ -251,7 +251,7 @@ useSeoMeta({
           class="h-[280px] w-full rounded-sm object-cover lg:h-[690px]"
         />
 
-        <div class="-mt-8 mx-4 flex flex-col gap-6 rounded-sm bg-white p-6 shadow-card lg:-ml-[103px] lg:mt-0 lg:mr-0 lg:gap-10 lg:p-13">
+        <div class="relative -mt-8 mx-4 flex flex-col gap-6 rounded-sm bg-white p-6 shadow-card lg:-ml-[103px] lg:mt-0 lg:mr-0 lg:gap-10 lg:p-13">
           <h2 id="partners-form-title" class="text-[26px] leading-8 font-semibold text-ink lg:text-[34px] lg:leading-10">
             Получите на почту индивидуальные условия сотрудничества
           </h2>

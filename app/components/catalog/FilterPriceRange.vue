@@ -109,9 +109,9 @@ const thumbClass = 'pointer-events-none absolute inset-x-0 top-0 h-7 w-full appe
       <label
         v-for="side in (['from', 'to'] as const)"
         :key="side"
-        class="flex h-[38px] items-center gap-1.5 rounded-sm border border-divider px-2 text-[14px] leading-5 focus-within:border-ink-muted"
+        class="flex h-[38px] items-center gap-1.5 rounded-sm border border-control px-2 text-[14px] leading-5 focus-within:border-brand focus-within:ring-1 focus-within:ring-brand"
       >
-        <span class="shrink-0 text-divider">{{ side === 'from' ? 'от' : 'до' }}</span>
+        <span class="shrink-0 text-placeholder">{{ side === 'from' ? 'от' : 'до' }}</span>
         <input
           :value="side === 'from' ? from : to"
           type="text"
@@ -122,7 +122,7 @@ const thumbClass = 'pointer-events-none absolute inset-x-0 top-0 h-7 w-full appe
           @change="commit"
           @keydown.enter.prevent="commit"
         >
-        <span class="shrink-0 text-divider">₽</span>
+        <span class="shrink-0 text-placeholder">₽</span>
       </label>
     </div>
   </div>

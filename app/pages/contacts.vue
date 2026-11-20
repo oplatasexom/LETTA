@@ -77,7 +77,7 @@ if (import.meta.server) {
               Для оптовиков
             </h2>
 
-            <div class="flex flex-col gap-5 sm:flex-row sm:gap-[22px]">
+            <div class="flex flex-col gap-5 sm:flex-row sm:gap-[22px] lg:flex-col xl:flex-row">
               <a
                 v-if="phone"
                 :href="`tel:${phone.e164}`"
@@ -90,7 +90,7 @@ if (import.meta.server) {
                   <span class="text-[12px] leading-4 text-placeholder">
                     {{ settings?.workingHours ?? 'Отдел продаж' }}
                   </span>
-                  <span class="text-[18px] leading-[22px] font-semibold text-ink transition-colors group-hover:text-brand">
+                  <span class="text-[18px] leading-[22px] font-semibold whitespace-nowrap text-ink transition-colors group-hover:text-brand">
                     {{ phone.formatted }}
                   </span>
                 </span>
@@ -126,8 +126,8 @@ if (import.meta.server) {
             class="aspect-square w-full rounded-sm object-cover"
           />
 
-          <div
-            class="-mt-8 mx-4 flex flex-col gap-6 rounded-sm bg-white p-6 shadow-card lg:-ml-[103px] lg:mt-0 lg:mr-0 lg:gap-10 lg:p-13"
+          <section
+            class="relative -mt-8 mx-4 flex flex-col gap-6 rounded-sm bg-white p-6 shadow-card lg:-ml-[103px] lg:mt-0 lg:mr-0 lg:gap-10 lg:p-13"
             aria-labelledby="contact-form-title"
           >
             <div class="flex flex-col gap-2">
@@ -140,7 +140,7 @@ if (import.meta.server) {
             </div>
 
             <LeadForm type="callback" layout="stacked" :extra-fields="['email', 'comment']" />
-          </div>
+          </section>
         </div>
       </div>
     </TheContainer>

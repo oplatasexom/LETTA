@@ -44,7 +44,7 @@ function onKeydown(event: KeyboardEvent) {
           <div class="flex h-11 items-center justify-end px-4">
             <button
               type="button"
-              class="-mr-1 grid size-8 place-items-center rounded-sm text-line transition-colors hover:text-ink"
+              class="-mr-2.5 grid size-11 place-items-center rounded-sm text-control transition-colors hover:text-ink"
               aria-label="Закрыть"
               @click="emit('close')"
             >

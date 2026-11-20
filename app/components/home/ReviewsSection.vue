@@ -112,12 +112,12 @@ const { open: lightboxOpen, mounted: lightboxMounted } = useLazyDialog()
           </div>
 
           <article class="rounded-lg bg-white p-6 lg:p-[52px]">
-            <div class="flex flex-col gap-8 lg:flex-row lg:gap-13">
+            <div class="flex flex-col gap-8 md:flex-row lg:gap-13">
               <!-- Клик по большому кадру открывает его во весь экран -->
               <button
                 v-if="activeImage"
                 type="button"
-                class="w-full shrink-0 cursor-zoom-in overflow-hidden rounded-lg lg:size-[522px]"
+                class="w-full shrink-0 cursor-zoom-in self-start overflow-hidden rounded-lg md:size-[300px] lg:size-[400px] xl:size-[522px]"
                 :aria-label="`Открыть фотографию ${galleryIndex + 1} из ${gallery.length} во весь экран`"
                 @click="lightboxOpen = true"
               >
@@ -150,7 +150,7 @@ const { open: lightboxOpen, mounted: lightboxMounted } = useLazyDialog()
                       <span class="text-[18px] leading-[22px] font-semibold text-ink-strong">
                         {{ current.author }}
                       </span>
-                      <span class="flex items-center" :aria-label="`Оценка ${current.rating} из 5`">
+                      <span class="flex items-center" role="img" :aria-label="`Оценка ${current.rating} из 5`">
                         <IconStar
                           v-for="n in 5"
                           :key="n"

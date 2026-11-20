@@ -11,6 +11,23 @@ type TabId = typeof TABS[number]['id']
 
 const active = ref<TabId>('description')
 
+// стрелки, Home и End по шаблону WAI-ARIA для вкладок: в порядке Tab только активная
+function onKeydown(event: KeyboardEvent, index: number) {
+  const last = TABS.length - 1
+  const moves: Record<string, number> = {
+    ArrowRight: index === last ? 0 : index + 1,
+    ArrowLeft: index === 0 ? last : index - 1,
+    Home: 0,
+    End: last,
+  }
+  const next = moves[event.key]
+  if (next === undefined) return
+  event.preventDefault()
+  const tab = TABS[next]!
+  active.value = tab.id
+  document.getElementById(`tab-${tab.id}`)?.focus()
+}
+
 const CONTENT: Record<Exclude<TabId, 'description'>, string> = {
   ordering: 'Розничный заказ оформляется на наших витринах маркетплейсов — '
     + 'там же видны наличие, сроки и итоговая цена. Оптовым покупателям '
@@ -26,17 +43,20 @@ const CONTENT: Record<Exclude<TabId, 'description'>, string> = {
 
 <template>
   <div class="flex flex-col gap-8">
-    <div role="tablist" class="flex flex-wrap gap-6 lg:gap-8">
+    <div role="tablist" aria-label="О товаре" class="flex flex-wrap gap-6 lg:gap-8">
       <button
-        v-for="tab in TABS"
+        v-for="(tab, index) in TABS"
+        :id="`tab-${tab.id}`"
         :key="tab.id"
         type="button"
         role="tab"
         :aria-selected="active === tab.id"
         :aria-controls="`tabpanel-${tab.id}`"
-        class="flex flex-col gap-[3px] pb-px text-[14px] leading-[22px] font-semibold tracking-[0.28px] uppercase transition-colors"
+        :tabindex="active === tab.id ? 0 : -1"
+        class="-my-2 flex flex-col gap-[3px] py-2 text-[14px] leading-[22px] font-semibold tracking-[0.28px] uppercase transition-colors"
         :class="active === tab.id ? 'text-brand' : 'text-ink hover:text-brand'"
         @click="active = tab.id"
+        @keydown="onKeydown($event, index)"
       >
         {{ tab.label }}
         <span
@@ -52,6 +72,8 @@ const CONTENT: Record<Exclude<TabId, 'description'>, string> = {
       :id="`tabpanel-${tab.id}`"
       :key="tab.id"
       role="tabpanel"
+      :aria-labelledby="`tab-${tab.id}`"
+      tabindex="0"
       :hidden="active !== tab.id"
     >
       <p class="text-[16px] leading-6 text-ink-strong">

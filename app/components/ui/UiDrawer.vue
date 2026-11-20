@@ -51,7 +51,7 @@ function onKeydown(event: KeyboardEvent) {
               </h2>
               <button
                 type="button"
-                class="-mr-2 grid size-10 shrink-0 place-items-center rounded-sm text-ink-muted transition-colors hover:text-ink"
+                class="-mr-2.5 grid size-11 shrink-0 place-items-center rounded-sm text-ink-muted transition-colors hover:text-ink"
                 aria-label="Закрыть"
                 @click="emit('close')"
               >

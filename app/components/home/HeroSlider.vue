@@ -87,7 +87,7 @@ const total = computed(() => props.slides.length)
       <div class="relative w-[min(1200px,calc(100%-2rem))] md:w-[min(1200px,calc(100%-4rem))]">
         <button
           type="button"
-          class="pointer-events-auto absolute top-1/2 left-2 grid size-8 -translate-y-1/2 place-items-center rounded-full bg-white/40 text-ink backdrop-blur-[17px] transition-colors hover:bg-white/70 lg:left-4"
+          class="pointer-events-auto absolute top-1/2 left-2 grid size-8 -translate-y-1/2 place-items-center rounded-full bg-white/40 text-ink backdrop-blur-[17px] transition-colors hover:bg-white/70 lg:left-4 after:absolute after:-inset-1.5"
           aria-label="Предыдущий слайд"
           @click="scrollPrev"
         >
@@ -96,7 +96,7 @@ const total = computed(() => props.slides.length)
 
         <button
           type="button"
-          class="pointer-events-auto absolute top-1/2 right-2 grid size-8 -translate-y-1/2 place-items-center rounded-full bg-white/40 text-ink backdrop-blur-[17px] transition-colors hover:bg-white/70 lg:right-4"
+          class="pointer-events-auto absolute top-1/2 right-2 grid size-8 -translate-y-1/2 place-items-center rounded-full bg-white/40 text-ink backdrop-blur-[17px] transition-colors hover:bg-white/70 lg:right-4 after:absolute after:-inset-1.5"
           aria-label="Следующий слайд"
           @click="scrollNext"
         >

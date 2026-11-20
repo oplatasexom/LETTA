@@ -31,6 +31,8 @@ server/mocks/leads.log.json
 # llms.txt отдаёт сервер (server/routes/llms.txt.ts), статической копии быть не должно
 public/llms.txt
 
+promo/
+
 # Редакторы / ОС
 .DS_Store
 Thumbs.db

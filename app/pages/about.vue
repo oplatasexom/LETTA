@@ -36,7 +36,8 @@ useSeoMeta({
     />
 
     <TheContainer>
-      <section class="relative overflow-hidden rounded-sm" aria-labelledby="mission-title">
+      <!-- без отдельного заголовка: иначе h2 оказывается раньше h1 страницы -->
+      <section class="relative overflow-hidden rounded-sm" aria-label="Миссия компании">
         <NuxtImg
           src="/images/about/about-1.jpg"
           alt="Производство мебели LETTA"
@@ -49,9 +50,6 @@ useSeoMeta({
         />
 
         <div class="inset-x-8 bottom-8 rounded-sm bg-black/75 p-6 text-white lg:absolute lg:w-[676px] lg:p-13">
-          <h2 id="mission-title" class="sr-only">
-            Миссия компании
-          </h2>
           <p class="text-[16px] leading-6">
             В мире, где всё больше людей стремятся к индивидуальности, компания
             «ЛЕТТА» видит свою миссию в том, чтобы помочь каждому выразить себя
@@ -120,7 +118,7 @@ useSeoMeta({
           class="h-[280px] w-full rounded-sm object-cover lg:h-[690px]"
         />
 
-        <div class="-mt-8 mx-4 flex flex-col gap-6 rounded-sm bg-white p-6 shadow-card lg:-ml-[103px] lg:mt-0 lg:mr-0 lg:gap-10 lg:p-13">
+        <div class="relative -mt-8 mx-4 flex flex-col gap-6 rounded-sm bg-white p-6 shadow-card lg:-ml-[103px] lg:mt-0 lg:mr-0 lg:gap-10 lg:p-13">
           <h2 id="about-form-title" class="text-[26px] leading-8 font-semibold tracking-[-0.68px] text-ink lg:text-[34px] lg:leading-10">
             Свяжитесь с нами
           </h2>

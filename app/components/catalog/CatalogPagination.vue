@@ -35,7 +35,7 @@ function go(event: MouseEvent, page: number) {
     <button
       v-if="hasMore"
       type="button"
-      class="flex h-[52px] items-center justify-center gap-2.5 rounded-sm bg-surface-muted text-[16px] leading-5 text-brand transition-colors hover:bg-divider disabled:opacity-60"
+      class="flex h-[52px] items-center justify-center gap-2.5 rounded-sm bg-surface-muted text-[16px] leading-5 text-brand-ink transition-colors hover:bg-divider disabled:opacity-60"
       :disabled="loading"
       @click="emit('more')"
     >
@@ -44,9 +44,10 @@ function go(event: MouseEvent, page: number) {
     </button>
 
     <nav v-if="totalPages > 1" aria-label="Страницы каталога">
-      <ol class="flex flex-wrap items-center justify-center gap-x-10 gap-y-3">
+      <!-- у номеров кликабельна вся ячейка 41×42, как у текущей страницы; шаг между цифрами как в макете -->
+      <ol class="flex flex-wrap items-center justify-center gap-x-2 gap-y-3">
         <li v-for="(item, index) in pages" :key="`${item}-${index}`">
-          <span v-if="item === 'gap'" class="text-[16px] leading-5 text-ink" aria-hidden="true">…</span>
+          <span v-if="item === 'gap'" class="block min-w-[41px] text-center text-[16px] leading-5 text-ink" aria-hidden="true">…</span>
 
           <span
             v-else-if="item === page"
@@ -57,7 +58,8 @@ function go(event: MouseEvent, page: number) {
           <a
             v-else
             :href="hrefFor(item)"
-            class="text-[16px] leading-5 text-ink transition-colors hover:text-brand"
+            class="grid h-[42px] min-w-[41px] place-items-center rounded-lg px-4 text-[16px] leading-5 text-ink transition-colors hover:text-brand"
+            :aria-label="`Страница ${item}`"
             @click="go($event, item)"
           >{{ item }}</a>
         </li>
@@ -65,7 +67,7 @@ function go(event: MouseEvent, page: number) {
         <li v-if="page < totalPages">
           <a
             :href="hrefFor(page + 1)"
-            class="grid size-[18px] place-items-center text-divider transition-colors hover:text-brand"
+            class="grid h-[42px] w-[41px] place-items-center rounded-lg text-control transition-colors hover:text-brand"
             aria-label="Следующая страница"
             @click="go($event, page + 1)"
           >

@@ -47,7 +47,7 @@ const cards = [
             <p class="text-[16px] leading-[24px] text-white lg:text-[18px] lg:leading-[26px]">
               Специально для своих партнеров были созданы максимально выгодные условия.
             </p>
-            <UiButton rounded="xs" class="self-start" @click="modal.open('price-list')">
+            <UiButton rounded="xs" class="whitespace-nowrap max-xs:px-3 sm:self-start" @click="modal.open('price-list')">
               Получить оптовый прайс-лист
               <IconArrowRight class="size-[18px]" />
             </UiButton>

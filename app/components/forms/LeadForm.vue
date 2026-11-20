@@ -21,19 +21,33 @@ const { values, honeypot, fieldErrors, formError, status, submit, reset }
 const isInline = computed(() => props.layout === 'inline')
 
 const form = ref<HTMLFormElement | null>(null)
+const success = ref<HTMLElement | null>(null)
 
+// форма исчезает вместе с кнопкой, поэтому фокус переводим на сообщение: его же прочитает скринридер
 async function onSubmit() {
   await submit()
-  if (status.value !== 'error') return
-
   await nextTick()
-  form.value?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus()
+  if (status.value === 'success') success.value?.focus()
+  else if (status.value === 'error') form.value?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus()
+}
+
+async function onReset() {
+  reset()
+  await nextTick()
+  form.value?.querySelector<HTMLElement>('input')?.focus()
 }
 </script>
 
 <template>
   <div>
-    <div v-if="status === 'success'" class="flex flex-col gap-2" role="status" aria-live="polite">
+    <div
+      v-if="status === 'success'"
+      ref="success"
+      class="flex flex-col gap-2 outline-none"
+      role="status"
+      aria-live="polite"
+      tabindex="-1"
+    >
       <p class="text-[20px] leading-[28px] font-semibold text-ink">
         Заявка отправлена
       </p>
@@ -43,7 +57,7 @@ async function onSubmit() {
       <button
         type="button"
         class="mt-2 self-start text-[16px] leading-[22px] text-brand underline underline-offset-4 hover:no-underline"
-        @click="reset"
+        @click="onReset"
       >
         Отправить ещё одну
       </button>

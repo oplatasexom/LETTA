@@ -22,8 +22,9 @@ const stats = [
 
 <template>
   <TheContainer as="section" aria-labelledby="advantages-title">
-    <div class="flex flex-col gap-13 lg:flex-row lg:gap-8">
-      <div class="lg:w-[818px] lg:shrink-0">
+    <!-- рядом с текстом цифрам хватает места только с xl, на lg они идут строкой под ним -->
+    <div class="flex flex-col gap-13 lg:gap-10 xl:flex-row xl:gap-8">
+      <div class="xl:w-[818px] xl:shrink-0">
         <h2
           id="advantages-title"
           class="text-[28px] leading-[34px] font-semibold text-ink lg:text-[32px] lg:leading-[38px]"
@@ -46,7 +47,7 @@ const stats = [
         </div>
       </div>
 
-      <ul class="flex flex-col gap-6 lg:min-w-0 lg:flex-1 lg:gap-8">
+      <ul class="flex flex-col gap-6 lg:grid lg:grid-cols-3 lg:gap-8 xl:flex xl:min-w-0 xl:flex-1">
         <li
           v-for="(stat, index) in stats"
           :key="stat.value"

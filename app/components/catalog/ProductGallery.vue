@@ -20,7 +20,7 @@ function step(delta: number) {
 
 const arrowClass = 'pointer-events-auto absolute top-1/2 grid -translate-y-1/2 place-items-center '
   + 'rounded-full bg-white/40 text-ink backdrop-blur-[17px] transition-colors hover:bg-white/70 '
-  + 'size-8 lg:size-13'
+  + 'size-8 lg:size-13 after:absolute after:-inset-1.5'
 </script>
 
 <template>
@@ -65,7 +65,7 @@ const arrowClass = 'pointer-events-auto absolute top-1/2 grid -translate-y-1/2 p
       </div>
     </div>
 
-    <ul v-if="hasMany" class="flex gap-2.5 overflow-x-auto lg:gap-3">
+    <ul v-if="hasMany" class="-m-1 flex gap-2.5 overflow-x-auto p-1 lg:gap-3">
       <li v-for="(photo, photoIndex) in images" :key="photo.src + photoIndex" class="shrink-0">
         <button
           type="button"

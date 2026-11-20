@@ -9,7 +9,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <TheContainer class="py-12 lg:py-20">
+  <TheContainer class="pt-12 pb-16 lg:pt-20 lg:pb-[102px]">
     <h1 class="text-[28px] leading-[34px] font-semibold text-ink lg:text-[40px] lg:leading-[48px]">
       Политика обработки персональных данных
     </h1>

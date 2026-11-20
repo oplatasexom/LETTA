@@ -14,7 +14,7 @@ defineProps<{
       {{ title }}
     </h2>
 
-    <ul class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-[30px]">
+    <ul class="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:gap-[30px]">
       <li v-for="item in items" :key="item.id">
         <NuxtLink
           :to="`/product/${item.slug}`"
@@ -30,7 +30,7 @@ defineProps<{
             class="size-full object-cover"
           />
 
-          <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[48%] bg-linear-to-t from-black/70 to-transparent" />
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] bg-linear-to-t from-black/75 via-black/40 to-transparent" />
 
           <div class="pointer-events-none absolute inset-0 bg-black/0 transition-colors duration-300 ease-out-soft group-hover:bg-black/25 group-focus-visible:bg-black/25" />
 

@@ -28,7 +28,7 @@ useSchemaOrg([
           <NuxtLink
             v-if="item.to"
             :to="item.to"
-            class="transition-colors hover:text-brand"
+            class="-my-2 inline-block py-2 transition-colors hover:text-brand"
           >
             {{ item.name }}
           </NuxtLink>

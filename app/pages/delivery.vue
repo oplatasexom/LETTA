@@ -72,7 +72,7 @@ useSeoMeta({
           class="h-[280px] w-full rounded-sm object-cover lg:h-[690px]"
         />
 
-        <div class="-mt-8 mx-4 flex flex-col gap-6 rounded-sm bg-white p-6 shadow-card lg:-ml-[103px] lg:mt-0 lg:mr-0 lg:gap-10 lg:p-13">
+        <div class="relative -mt-8 mx-4 flex flex-col gap-6 rounded-sm bg-white p-6 shadow-card lg:-ml-[103px] lg:mt-0 lg:mr-0 lg:gap-10 lg:p-13">
           <h2 id="delivery-form-title" class="text-[26px] leading-8 font-semibold text-ink lg:text-[34px] lg:leading-10">
             Получите на почту индивидуальные условия сотрудничества
           </h2>

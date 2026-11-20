@@ -6,6 +6,7 @@
   --color-brand-hover: #c8121c;
   --color-brand-active: #ab0d16;
   --color-brand-soft: #e11e2914;
+  --color-brand-ink: #c8121c; /* красный текст на #f2f3f5: у фирменного там 4,28:1, нужно 4,5 */
 
   /* --- Текст --- */
   --color-ink: #1b1b1b; /* заголовки, основной текст */
@@ -13,10 +14,11 @@
   --color-nav: #424242; /* пункты навигации */
   --color-ink-muted: #676767; /* вторичные описания */
   --color-ink-faint: #3e3e3e; /* копирайт и мелкие подписи в футере */
-  --color-placeholder: #7d7d7d; /* плейсхолдеры полей */
+  --color-placeholder: #6e6e6e; /* плейсхолдеры и подписи. Макетный #7d7d7d не дотягивает до 4,5:1 */
 
   /* --- Границы и поверхности --- */
-  --color-line: #bfbfbf; /* обводка полей ввода */
+  --color-line: #bfbfbf; /* декоративные линии и обводки */
+  --color-control: #929292; /* рамки полей, чекбоксов и значки управления: 3:1 к белому (WCAG 1.4.11) */
   --color-divider: #d9d9d9; /* разделители в мобильной вёрстке */
   --color-surface: #ffffff;
   --color-surface-muted: #f2f3f5;
@@ -70,6 +72,12 @@
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    /* липкая шапка: якоря и элементы в фокусе не должны уходить под неё */
+    scroll-padding-top: 92px;
+
+    @variant lg {
+      scroll-padding-top: 118px;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {

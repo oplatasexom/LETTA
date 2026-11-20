@@ -115,6 +115,10 @@ if (import.meta.server) {
 
           <CatalogActiveChips :facets="facets" />
 
+          <h2 class="sr-only">
+            Товары
+          </h2>
+
           <p class="sr-only" aria-live="polite">
             Найдено {{ withPlural(total, PRODUCT_FORMS) }}
           </p>
@@ -154,7 +158,7 @@ if (import.meta.server) {
       <CatalogFilters :facets="facets" :categories="categories" :current="current" />
 
       <template #footer>
-        <div class="flex gap-3">
+        <div class="flex gap-3 max-xs:flex-col">
           <UiButton
             v-if="filters.hasActive.value"
             variant="secondary"

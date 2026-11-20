@@ -70,9 +70,9 @@ useSeoMeta({
 
         <form class="flex max-w-[708px] flex-col gap-2" novalidate @submit.prevent="search">
           <div class="flex gap-2">
-            <div
-              class="flex h-[50px] min-w-0 flex-1 items-center gap-2.5 rounded-sm border bg-white px-4 transition-colors"
-              :class="status === 'empty' ? 'border-brand' : 'border-line focus-within:border-ink-muted'"
+            <label
+              class="flex h-[50px] min-w-0 flex-1 cursor-text items-center gap-2.5 rounded-sm border bg-white px-4 transition-colors focus-within:ring-1 focus-within:ring-brand"
+              :class="status === 'empty' ? 'border-brand' : 'border-control focus-within:border-brand'"
             >
               <IconSearch class="size-5 shrink-0 text-line" />
               <input
@@ -85,7 +85,7 @@ useSeoMeta({
                 aria-describedby="assembly-hint"
                 class="w-full min-w-0 bg-transparent text-[16px] leading-[22px] text-ink-faint outline-none placeholder:text-placeholder"
               >
-            </div>
+            </label>
 
             <UiButton type="submit" :loading="status === 'loading'" class="shrink-0 px-6">
               Найти

@@ -23,13 +23,13 @@ function spanClass(index: number) {
           Популярные категории
         </h2>
 
-        <UiButton variant="secondary" to="/catalog" class="hidden shrink-0 lg:inline-flex">
+        <UiButton variant="secondary" to="/catalog" class="shrink-0 max-lg:hidden">
           Все категории
           <IconArrowRight class="size-[18px]" />
         </UiButton>
       </div>
 
-      <ul class="grid grid-cols-1 gap-4 lg:grid-cols-6 lg:gap-[30px]">
+      <ul class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-6 lg:gap-[30px]">
         <li
           v-for="(category, index) in items"
           :key="category.id"
@@ -50,7 +50,8 @@ function spanClass(index: number) {
               class="size-full object-cover"
             />
 
-            <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[48%] bg-linear-to-t from-black/60 to-transparent" />
+            <!-- под подписью не светлее 4,5:1 даже на светлых фото -->
+            <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] bg-linear-to-t from-black/75 via-black/40 to-transparent" />
 
             <div class="pointer-events-none absolute inset-0 bg-black/0 transition-colors duration-300 ease-out-soft group-hover:bg-black/35 group-focus-visible:bg-black/35" />
 

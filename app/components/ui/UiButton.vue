@@ -34,7 +34,7 @@ const NuxtLink = resolveComponent('NuxtLink')
         ? 'bg-brand font-semibold text-white hover:bg-brand-hover active:bg-brand-active'
         : variant === 'secondary'
           ? 'border border-brand bg-transparent font-semibold text-ink hover:bg-brand-soft'
-          : 'border border-brand bg-transparent text-brand hover:bg-brand-soft',
+          : 'border border-brand bg-transparent text-brand-ink hover:bg-brand-soft',
       rounded === 'xs' ? 'rounded-xs' : 'rounded-sm',
       block ? 'w-full' : '',
       variant === 'outline' ? 'px-[18px]' : 'px-[23px]',

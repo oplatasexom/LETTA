@@ -126,7 +126,7 @@ function onPointerUp(event: PointerEvent) {
             </template>
           </div>
 
-          <ul v-if="total > 1" class="flex shrink-0 justify-center gap-2 overflow-x-auto">
+          <ul v-if="total > 1" class="-m-1 flex shrink-0 justify-center gap-2 overflow-x-auto p-1">
             <li v-for="(photo, photoIndex) in images" :key="photo.src + photoIndex">
               <button
                 type="button"

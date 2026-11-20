@@ -15,7 +15,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div>
+  <div class="pb-[52px] lg:pb-[102px]">
     <HeroSection :slides="slides" />
 
     <!-- всё ниже первого экрана гидратируется, когда до него доскроллят -->

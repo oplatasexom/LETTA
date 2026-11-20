@@ -59,7 +59,7 @@ const chips = computed(() => {
 
     <button
       type="button"
-      class="ml-1 text-[14px] leading-5 text-brand underline underline-offset-4 transition-colors hover:no-underline"
+      class="ml-1 py-2 text-[14px] leading-5 text-brand underline underline-offset-4 transition-colors hover:no-underline"
       @click="filters.reset()"
     >
       Сбросить всё

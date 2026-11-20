@@ -43,7 +43,7 @@ watch(() => route.fullPath, () => emit('close'))
             <IconLogo class="h-10 w-[124px]" />
             <button
               type="button"
-              class="grid size-10 place-items-center rounded-sm text-ink"
+              class="-mr-0.5 grid size-11 place-items-center rounded-sm text-ink"
               aria-label="Закрыть меню"
               @click="emit('close')"
             >

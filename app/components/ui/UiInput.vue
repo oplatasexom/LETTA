@@ -32,9 +32,9 @@ const inputId = `field-${uid}`
 const errorId = `field-error-${uid}`
 
 const fieldClass = computed(() => [
-  'w-full border bg-white px-4 text-[16px] leading-[22px] text-ink outline-none transition-colors placeholder:text-placeholder focus:border-brand disabled:bg-surface-muted disabled:text-placeholder',
+  'w-full border bg-white px-4 text-[16px] leading-[22px] text-ink outline-none transition-colors placeholder:text-placeholder focus:border-brand focus:ring-1 focus:ring-brand disabled:bg-surface-muted disabled:text-placeholder',
   props.multiline ? 'py-3 resize-y' : 'h-[46px] py-3 md:h-[50px] md:py-3.5',
-  props.error ? 'border-brand' : 'border-line',
+  props.error ? 'border-brand' : 'border-control',
   props.rounded === 'xs' ? 'rounded-xs' : 'rounded-sm',
 ])
 </script>

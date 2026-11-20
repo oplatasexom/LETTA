@@ -34,7 +34,7 @@ const errorId = `checkbox-error-${useId()}`
 
       <span
         class="grid size-5 shrink-0 place-items-center rounded-[3px] border bg-white transition-colors peer-checked:border-check peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand"
-        :class="[error ? 'border-brand' : 'border-divider', disabled ? '' : 'group-hover:border-check']"
+        :class="[error ? 'border-brand' : 'border-control', disabled ? '' : 'group-hover:border-check']"
       >
         <IconCheck v-show="model" class="size-3 text-check" />
       </span>

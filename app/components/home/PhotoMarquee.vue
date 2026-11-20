@@ -23,15 +23,17 @@ const NuxtLink = resolveComponent('NuxtLink')
 </script>
 
 <template>
-  <section aria-label="Интерьеры с мебелью LETTA" class="group overflow-hidden">
+  <!-- py-1 у ленты — место под рамку фокуса: overflow обрезает и секцию, и ленту без анимации -->
+  <section aria-label="Интерьеры с мебелью LETTA" class="group -my-1 overflow-hidden">
     <ul
-      class="flex w-max animate-marquee group-hover:[animation-play-state:paused] group-focus-within:[animation-play-state:paused] motion-reduce:w-full motion-reduce:animate-none motion-reduce:snap-x motion-reduce:overflow-x-auto"
+      class="flex w-max animate-marquee py-1 group-hover:[animation-play-state:paused] group-focus-within:[animation-play-state:paused] motion-reduce:w-full motion-reduce:animate-none motion-reduce:snap-x motion-reduce:scroll-px-4 motion-reduce:overflow-x-auto motion-reduce:px-4"
       :style="{ '--marquee-duration': duration }"
     >
       <li
         v-for="{ item, wide, clone } in track"
         :key="`${item.id}-${clone ? 'clone' : 'origin'}`"
         class="mr-[14px] shrink-0 snap-start lg:mr-[30px]"
+        :class="clone ? 'motion-reduce:hidden' : ''"
         :aria-hidden="clone ? 'true' : undefined"
       >
         <component
