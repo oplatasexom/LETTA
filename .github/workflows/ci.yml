@@ -19,12 +19,13 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-      # Версия pnpm — из поля packageManager в package.json
-      - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-          cache: pnpm
+      # Как в Dockerfile: Corepack устанавливает pnpm из packageManager.
+      - run: |
+          corepack enable
+          corepack install
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
       - run: pnpm typecheck
