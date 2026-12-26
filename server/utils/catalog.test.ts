@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest'
-import { collections, colorOptions, flatCategories } from '../mocks/data/categories'
-import { materialOptions, products } from '../mocks/data/products'
+import { collections, colorOptions, flatCategories, materialOptions } from '../catalog/dictionaries'
+import { makeProducts } from '../catalog/products'
+import { demoRows } from '../mocks/data/products'
 import { buildFacets, filterProducts, parseCatalogQuery, sortProducts } from './catalog'
+
+const products = makeProducts(demoRows)
 
 const DICTIONARIES = {
   categories: flatCategories.map(category => ({ slug: category.slug, name: category.name })),

@@ -1,4 +1,4 @@
-import { catalogCategories, featuredCategories } from '../../mocks/data/categories'
+import { catalogCategories, featuredCategories } from '../../catalog'
 
 export default defineEventHandler((event) => {
   const { featured } = getQuery(event)

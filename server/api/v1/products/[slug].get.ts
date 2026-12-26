@@ -1,4 +1,4 @@
-import { buildProduct } from '../../../mocks/data/product-details'
+import { buildProduct } from '../../../catalog'
 
 export default defineEventHandler(async (event) => {
   const slug = getRouterParam(event, 'slug')
@@ -7,7 +7,7 @@ export default defineEventHandler(async (event) => {
   if (!product) {
     throw createError({
       statusCode: 404,
-      statusMessage: 'Товар не найден',
+      message: 'Товар не найден',
       data: { message: 'Такого товара нет в каталоге', code: 'product_not_found' },
     })
   }

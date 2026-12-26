@@ -1,7 +1,8 @@
 <script setup lang="ts">
 const route = useRoute()
 
-const { data: categoriesData } = await useApiData('/categories')
+const { data: categoriesData, error } = await useApiData('/categories')
+if (error.value) throw createError({ statusCode: 503, message: 'Не удалось загрузить разделы', fatal: true })
 const categories = computed(() => categoriesData.value?.items ?? [])
 
 const segments = computed(() => {

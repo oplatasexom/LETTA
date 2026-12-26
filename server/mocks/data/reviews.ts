@@ -61,5 +61,3 @@ export const reviews: components['schemas']['Review'][] = [
     photos: photos.slice(0, 2),
   },
 ]
-
-export const reviewsTotal = 98

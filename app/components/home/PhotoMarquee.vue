@@ -37,8 +37,8 @@ const NuxtLink = resolveComponent('NuxtLink')
         :aria-hidden="clone ? 'true' : undefined"
       >
         <component
-          :is="clone ? 'div' : NuxtLink"
-          :to="clone ? undefined : `/product/${item.slug}`"
+          :is="clone || !item.slug ? 'div' : NuxtLink"
+          :to="clone || !item.slug ? undefined : `/product/${item.slug}`"
           class="block"
         >
           <NuxtImg

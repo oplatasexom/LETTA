@@ -92,9 +92,10 @@ function resolveUrl(path: string, params?: Record<string, unknown>): string {
 
 export function apiGet<P extends GetPath>(
   path: P,
-  options?: RequestOptions<GetOp<P>>,
+  options?: RequestOptions<GetOp<P>> & { retry?: number },
 ): Promise<GetResult<P>> {
   return $fetch<GetResult<P>>(resolveUrl(path, options?.params as Record<string, unknown>), {
+    retry: options?.retry,
     query: options?.query as Record<string, unknown> | undefined,
   })
 }
@@ -112,6 +113,7 @@ export function apiPost<P extends PostPath>(
 }
 
 interface ApiDataOptions<Result, Data> {
+  retry?: number
   key?: string
   lazy?: boolean
   server?: boolean
@@ -128,7 +130,7 @@ export function useApiData<P extends GetPath, Data = GetResult<P>>(
 
   return useAsyncData<GetResult<P>, unknown, Data>(
     key,
-    () => apiGet(path, options as RequestOptions<GetOp<P>>),
+    () => apiGet(path, options),
     {
       lazy: options?.lazy,
       server: options?.server,

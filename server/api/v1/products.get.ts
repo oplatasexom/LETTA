@@ -1,6 +1,4 @@
-import { collections, colorOptions, flatCategories } from '../../mocks/data/categories'
-import { summaryOf } from '../../mocks/data/product-details'
-import { materialOptions, products } from '../../mocks/data/products'
+import { collections, colorOptions, flatCategories, materialOptions, products, summaryOf } from '../../catalog'
 import { buildFacets, filterProducts, parseCatalogQuery, sortProducts } from '../../utils/catalog'
 
 export default defineEventHandler((event) => {

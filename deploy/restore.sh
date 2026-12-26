@@ -10,6 +10,10 @@ if [ ! -f "$source_dir/assembly.sqlite3" ] || [ ! -d "$source_dir/files" ]; then
 	exit 1
 fi
 
+# Проверяем до остановки сервиса. Том с копией доступен только для чтения
+docker compose run --rm --no-deps -T -v "$source_dir:/backup:ro" \
+	--entrypoint python assembly -m letta_assembly.backup verify /backup </dev/null
+
 read -r -p "База и PDF схем сборки будут заменены копией $source_dir. Продолжить? [y/N] " answer
 case "$answer" in
 	y | Y) ;;

@@ -4,10 +4,15 @@ import type { GetResult } from '~/composables/useApi'
 const route = useRoute()
 const slug = String(route.params.slug)
 
-const { data: product } = await useApiData('/products/{slug}', { params: { slug } })
+const { data: product, error: productError } = await useApiData('/products/{slug}', { params: { slug } })
 
 if (!product.value) {
-  throw createError({ statusCode: 404, statusMessage: 'Товар не найден', fatal: true })
+  const missing = productError.value?.statusCode === 404
+  throw createError({
+    statusCode: missing ? 404 : 503,
+    message: missing ? 'Товар не найден' : 'Не удалось загрузить товар',
+    fatal: true,
+  })
 }
 
 const item = product.value
@@ -97,9 +102,13 @@ if (import.meta.server) {
       category: categoryName,
       ...(item.materials?.length ? { material: item.materials.join(', ') } : {}),
       ...(item.weight ? { weight: { '@type': 'QuantitativeValue', 'value': item.weight, 'unitCode': 'KGM' } } : {}),
-      width: millimetres(item.dimensions.width),
-      depth: millimetres(item.dimensions.depth),
-      height: millimetres(item.dimensions.height),
+      ...(item.dimensions
+        ? {
+            width: millimetres(item.dimensions.width),
+            depth: millimetres(item.dimensions.depth),
+            height: millimetres(item.dimensions.height),
+          }
+        : {}),
       offers: {
         price: item.price.current.amount / 100,
         priceCurrency: item.price.current.currency,

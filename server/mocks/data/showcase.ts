@@ -6,7 +6,6 @@ export const showcaseItems: components['schemas']['ShowcaseItem'][] = [
   {
     id: 'showcase-1',
     title: 'Прихожая LETTA белая',
-    slug: 'prihozhaya-letta-belaya',
     image: {
       src: `${IMAGES}/hallway-white-set.jpg`,
       width: 2000,
@@ -17,7 +16,6 @@ export const showcaseItems: components['schemas']['ShowcaseItem'][] = [
   {
     id: 'showcase-2',
     title: 'Стеллаж LETTA дуб',
-    slug: 'stellazh-letta-dub',
     image: {
       src: `${IMAGES}/bookcase-window.jpg`,
       width: 2000,
@@ -28,7 +26,6 @@ export const showcaseItems: components['schemas']['ShowcaseItem'][] = [
   {
     id: 'showcase-3',
     title: 'Стеллаж-перегородка LETTA',
-    slug: 'stellazh-peregorodka-letta',
     image: {
       src: `${IMAGES}/living-room-divider.jpg`,
       width: 1600,
@@ -39,7 +36,6 @@ export const showcaseItems: components['schemas']['ShowcaseItem'][] = [
   {
     id: 'showcase-4',
     title: 'Детская LETTA белая',
-    slug: 'detskaya-letta-belaya',
     image: {
       src: `${IMAGES}/kids-room-white.jpg`,
       width: 2000,
@@ -50,7 +46,6 @@ export const showcaseItems: components['schemas']['ShowcaseItem'][] = [
   {
     id: 'showcase-5',
     title: 'Комод LETTA 5 ящиков',
-    slug: 'komod-letta-5-yashchikov',
     image: {
       src: `${IMAGES}/bedroom-dresser.jpg`,
       width: 2000,
@@ -61,7 +56,6 @@ export const showcaseItems: components['schemas']['ShowcaseItem'][] = [
   {
     id: 'showcase-6',
     title: 'Стол письменный LETTA',
-    slug: 'stol-pismennyy-letta',
     image: {
       src: `${IMAGES}/home-office-desk.jpg`,
       width: 2000,
@@ -72,7 +66,6 @@ export const showcaseItems: components['schemas']['ShowcaseItem'][] = [
   {
     id: 'showcase-7',
     title: 'Прихожая LETTA с зеркалом',
-    slug: 'prihozhaya-letta-s-zerkalom',
     image: {
       src: `${IMAGES}/hallway-beige-set.jpg`,
       width: 2000,
@@ -83,7 +76,6 @@ export const showcaseItems: components['schemas']['ShowcaseItem'][] = [
   {
     id: 'showcase-8',
     title: 'Шкаф LETTA дуб крафт',
-    slug: 'shkaf-letta-dub-kraft',
     image: {
       src: `${IMAGES}/wardrobe-oak.jpg`,
       width: 2000,

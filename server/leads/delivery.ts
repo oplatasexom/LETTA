@@ -21,6 +21,7 @@ export interface LeadDelivery extends LeadStore {
   /** Подхватывает из журнала недоставленные заявки, возвращает их число */
   resume: () => Promise<number>
   purge: (retentionDays: number, now?: Date) => Promise<number>
+  overdue: (now?: number) => number
   stop: () => void
 }
 
@@ -211,6 +212,14 @@ export function createLeadDelivery({
         if (updates.get(id) === tail) updates.delete(id)
       })
       return run
+    },
+
+    overdue(now = Date.now()) {
+      let count = 0
+      for (const record of active.values()) {
+        if (now - Date.parse(record.createdAt) >= 5 * 60_000 && pendingChannels(record).length) count++
+      }
+      return count
     },
 
     stop() {

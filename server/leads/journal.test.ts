@@ -3,6 +3,8 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { createLeadJournal } from './journal'
+import { createLeadDelivery } from './delivery'
+import { silent } from './testing'
 import { createLeadRecord } from './record'
 
 let dir: string
@@ -26,6 +28,37 @@ function lead(id: string, createdAt: string) {
 }
 
 describe('журнал заявок', () => {
+  it('после перезапуска повторяет только недоставленную заявку из файлового журнала', async () => {
+    const journal = createLeadJournal(dir)
+    const send = vi.fn().mockRejectedValueOnce(new Error('SMTP недоступен')).mockResolvedValue(undefined)
+    const channels = [{ name: 'email' as const, send }]
+    const first = createLeadDelivery({ journal, channels, log: silent })
+    try {
+      await first.submit(lead('retry', new Date().toISOString()))
+      await vi.waitFor(async () => {
+        expect((await journal.read('retry'))?.delivery.email.lastError).toBe('SMTP недоступен')
+      })
+    } finally {
+      first.stop()
+    }
+
+    const demo = lead('demo', new Date().toISOString())
+    demo.delivery.email.status = 'skipped'
+    await journal.write(demo)
+    const restarted = createLeadDelivery({ journal: createLeadJournal(dir), channels, log: silent })
+    try {
+      expect(await restarted.resume()).toBe(1)
+      await vi.waitFor(async () => {
+        expect((await journal.read('retry'))?.delivery.email).toMatchObject({ status: 'sent', attempts: 2 })
+      })
+      expect(await restarted.resume()).toBe(0)
+      expect(send).toHaveBeenCalledTimes(2)
+      expect((await journal.read('demo'))?.delivery.email.status).toBe('skipped')
+    } finally {
+      restarted.stop()
+    }
+  })
+
   it('создаёт каталог, пишет по файлу на заявку и перезаписывает его при смене статуса', async () => {
     const journal = createLeadJournal(dir)
     const record = lead('a1', '2026-11-13T10:45:12.345Z')

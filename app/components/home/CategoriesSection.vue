@@ -3,17 +3,18 @@ const { data } = await useApiData('/categories', { query: { featured: true } })
 
 const items = computed(() => data.value?.items ?? [])
 
-const SPAN_PATTERN = [2, 2, 2, 3, 3, 2, 2, 2] as const
-
 function spanClass(index: number) {
-  return SPAN_PATTERN[index % SPAN_PATTERN.length] === 3
-    ? 'lg:col-span-3'
-    : 'lg:col-span-2'
+  const count = items.value.length
+  if (count === 1) return 'lg:col-span-6'
+  // Для восьми карточек сохраняем исходные ряды 3 + 2 + 3.
+  const pairs = count % 3 === 1 ? 4 : count % 3 === 2 ? 2 : 0
+  const start = count === 8 ? 3 : count - pairs
+  return index >= start && index < start + pairs ? 'lg:col-span-3' : 'lg:col-span-2'
 }
 </script>
 
 <template>
-  <TheContainer as="section" aria-labelledby="categories-title">
+  <TheContainer v-if="items.length" as="section" aria-labelledby="categories-title">
     <div class="flex flex-col gap-6 lg:gap-8">
       <div class="flex items-center justify-between gap-8">
         <h2

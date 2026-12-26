@@ -59,7 +59,7 @@ useSeoMeta({
 
       <!-- Фотография с наехавшей карточкой формы: 790 + 513 − 103 = 1200 -->
       <section
-        class="relative mt-12 lg:mt-[72px] lg:grid lg:grid-cols-[790fr_513fr] lg:items-center"
+        class="relative mt-12 lg:mt-[72px] lg:photo-form-grid"
         aria-labelledby="delivery-form-title"
       >
         <NuxtImg

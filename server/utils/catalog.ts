@@ -1,6 +1,6 @@
 import type { components } from '#shared/types/api'
-import type { MockProduct } from '../mocks/data/products'
-import { catalogCategories } from '../mocks/data/categories'
+import type { CatalogProduct } from '../catalog/products'
+import { catalogCategories } from '../catalog/dictionaries'
 
 export type Availability = components['schemas']['Availability']
 export type FacetValue = components['schemas']['FacetValue']
@@ -41,10 +41,10 @@ function expandCategories(slugs: string[]): Set<string> {
 /* ------------------------------------------------------------------ */
 
 export function filterProducts(
-  products: MockProduct[],
+  products: CatalogProduct[],
   query: CatalogQuery,
   except?: FacetGroup,
-): MockProduct[] {
+): CatalogProduct[] {
   const categories = expandCategories(query.category)
   const search = query.q?.trim().toLowerCase()
 
@@ -78,7 +78,7 @@ export function filterProducts(
 /* Сортировка                                                          */
 /* ------------------------------------------------------------------ */
 
-export function sortProducts(products: MockProduct[], sort: CatalogQuery['sort']): MockProduct[] {
+export function sortProducts(products: CatalogProduct[], sort: CatalogQuery['sort']): CatalogProduct[] {
   const sorted = [...products]
 
   if (sort === 'price_asc') sorted.sort((a, b) => a.price.current.amount - b.price.current.amount)
@@ -93,8 +93,8 @@ export function sortProducts(products: MockProduct[], sort: CatalogQuery['sort']
 /* ------------------------------------------------------------------ */
 
 function countBy(
-  products: MockProduct[],
-  valuesOf: (product: MockProduct) => string[],
+  products: CatalogProduct[],
+  valuesOf: (product: CatalogProduct) => string[],
 ): Map<string, number> {
   const counts = new Map<string, number>()
   for (const product of products) {
@@ -111,7 +111,7 @@ for (const category of catalogCategories) {
 }
 
 export function buildFacets(
-  products: MockProduct[],
+  products: CatalogProduct[],
   query: CatalogQuery,
   dictionaries: {
     categories: { slug: string, name: string }[]

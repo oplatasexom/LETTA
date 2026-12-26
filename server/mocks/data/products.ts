@@ -1,32 +1,11 @@
-import type { components } from '#shared/types/api'
-import { colorOptions } from './categories'
+import type { CatalogRow } from '../../catalog/schema'
 
-export type MockProduct = components['schemas']['ProductSummary'] & {
-  category: string
-  collections: string[]
-  materials: string[]
-}
-
-interface Row {
-  slug: string
-  name: string
-  sku: string
-  price: number
-  oldPrice?: number
-  category: string
-  collections: string[]
-  colors: string[]
-  materials: string[]
-  availability: components['schemas']['Availability']
-  badge?: string
-  image: { width: number, height: number }
-}
-
-const ROWS: Row[] = [
+export const demoRows: CatalogRow[] = [
   {
     slug: 'shkaf-komod-letta-frame',
     name: 'Шкаф комод LETTA Frame',
     sku: 'LT-1001',
+    parts: ['komod-letta-city-3-yaschika', 'tumba-prikrovatnaya-letta-tokyo', 'komod-letta-boston-4-yaschika'],
     price: 1250000,
     category: 'shkafy',
     collections: ['spalni', 'prihozhie'],
@@ -214,6 +193,11 @@ const ROWS: Row[] = [
     slug: 'pismennyy-stol',
     name: 'Письменный стол',
     sku: 'LT-1016',
+    gallery: [1200, 1000, 1000, 1000, 1000, 1000, 1200, 450].map((size, index) => ({
+      src: `/images/products/gallery/ultra-${index + 1}.jpg`,
+      width: size,
+      height: size,
+    })),
     price: 657000,
     category: 'stoly-pismennye',
     collections: ['dlya-ofisa', 'detskie'],
@@ -287,7 +271,7 @@ const ROWS: Row[] = [
   },
   {
     slug: 'komod-letta-frame-3-yaschika-s',
-    name: 'Комод LETTA Frame 3 ящика с',
+    name: 'Комод LETTA Frame 3 ящика',
     sku: 'LT-1022',
     price: 735600,
     oldPrice: 870000,
@@ -324,7 +308,7 @@ const ROWS: Row[] = [
   },
   {
     slug: 'komod-letta-frame-3-yaschika-s-2',
-    name: 'Комод LETTA Frame 3 ящика с',
+    name: 'Комод LETTA Frame 3 ящика',
     sku: 'LT-1025',
     price: 735600,
     category: 'komody',
@@ -362,7 +346,7 @@ const ROWS: Row[] = [
   },
   {
     slug: 'komod-letta-frame-3-yaschika-s-3',
-    name: 'Комод LETTA Frame 3 ящика с',
+    name: 'Комод LETTA Frame 3 ящика',
     sku: 'LT-1028',
     price: 735600,
     category: 'komody',
@@ -400,7 +384,7 @@ const ROWS: Row[] = [
   },
   {
     slug: 'komod-letta-frame-3-yaschika-s-4',
-    name: 'Комод LETTA Frame 3 ящика с',
+    name: 'Комод LETTA Frame 3 ящика',
     sku: 'LT-1031',
     price: 735600,
     category: 'komody',
@@ -434,42 +418,4 @@ const ROWS: Row[] = [
     availability: 'in_stock',
     image: { width: 900, height: 1200 },
   },
-]
-
-const colorByCode = new Map(colorOptions.map(color => [color.code, color]))
-
-export const products: MockProduct[] = ROWS.map((row, index) => ({
-  id: `product-${index + 1}`,
-  slug: row.slug,
-  name: row.name,
-  sku: row.sku,
-  price: {
-    current: { amount: row.price, currency: 'RUB' },
-    ...(row.oldPrice ? { old: { amount: row.oldPrice, currency: 'RUB' } } : {}),
-  },
-  availability: row.availability,
-  image: {
-    src: `/images/products/${row.slug}.jpg`,
-    width: row.image.width,
-    height: row.image.height,
-    alt: `${row.name} — фото товара`,
-  },
-  colors: row.colors.flatMap((code) => {
-    const color = colorByCode.get(code)
-    return color ? [color] : []
-  }),
-  ...(row.badge ? { badge: row.badge } : {}),
-  category: row.category,
-  collections: row.collections,
-  materials: row.materials,
-}))
-
-/** Материалы. Значения сняты с сайдбара фрейма «Каталог_Столы»: фильтр по ним
- *  показывается на странице категории вместо фильтра по категориям. */
-export const materialOptions = [
-  { code: 'metal', name: 'Металл' },
-  { code: 'mdf', name: 'МДФ' },
-  { code: 'plastic', name: 'Пластик' },
-  { code: 'wood', name: 'Дерево' },
-  { code: 'glass', name: 'Стекло' },
 ]

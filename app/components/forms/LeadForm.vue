@@ -19,6 +19,8 @@ const { values, honeypot, fieldErrors, formError, status, submit, reset }
   = useLeadSubmit(props.type, { productSlug: props.productSlug })
 
 const isInline = computed(() => props.layout === 'inline')
+const { data: settings } = useApiData('/site-settings')
+const demo = computed(() => settings.value?.demoLeads)
 
 const form = ref<HTMLFormElement | null>(null)
 const success = ref<HTMLElement | null>(null)
@@ -49,10 +51,10 @@ async function onReset() {
       tabindex="-1"
     >
       <p class="text-[20px] leading-[28px] font-semibold text-ink">
-        Заявка отправлена
+        {{ demo ? 'Тестовая заявка сохранена' : 'Заявка отправлена' }}
       </p>
       <p class="text-[16px] leading-[24px] text-ink-muted">
-        Мы свяжемся с вами в ближайшее рабочее время.
+        {{ demo ? 'Запись осталась в локальном журнале. Менеджер не получит уведомление.' : 'Мы свяжемся с вами в ближайшее рабочее время.' }}
       </p>
       <button
         type="button"
@@ -64,6 +66,9 @@ async function onReset() {
     </div>
 
     <form v-else ref="form" novalidate @submit.prevent="onSubmit">
+      <p v-if="demo" class="mb-3 text-[14px] leading-5 text-ink-muted">
+        Демо. Используйте только вымышленные данные. Заявка сохранится локально.
+      </p>
       <div :class="isInline ? 'flex flex-col gap-4 lg:flex-row lg:flex-wrap lg:items-start' : 'flex flex-col gap-4'">
         <UiInput
           v-model="values.name"

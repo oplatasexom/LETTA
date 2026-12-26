@@ -57,6 +57,22 @@ afterEach(() => {
 })
 
 describe('отправка заявки', () => {
+  it('показывает задержку после пяти минут и сбрасывает ее после доставки', async () => {
+    const { journal } = memoryJournal()
+    const { api, channel } = fakeTelegram()
+    api.up = false
+    const delivery = createLeadDelivery({ journal, channels: [channel], log: silent })
+    await delivery.submit(lead({ channels: ['telegram'] }))
+    await settle()
+    expect(delivery.overdue()).toBe(0)
+    await vi.advanceTimersByTimeAsync(300_000)
+    expect(delivery.overdue()).toBe(1)
+    api.up = true
+    await vi.advanceTimersByTimeAsync(300_000)
+    expect(delivery.overdue()).toBe(0)
+    delivery.stop()
+  })
+
   it('сначала пишет заявку в журнал, потом отправляет и записывает статус', async () => {
     const { journal, write } = memoryJournal()
     const telegram = fakeTelegram()

@@ -7,6 +7,18 @@ const CWD = resolve('/srv/letta')
 const telegramWarnings = (settings: LeadSettings) => settings.warnings.filter(warning => warning.includes('TELEGRAM'))
 
 describe('настройки заявок', () => {
+  it('режим журнала отключает даже настроенные каналы', () => {
+    const settings = readLeadSettings({
+      journalOnly: 'true',
+      smtp: { host: 'smtp.test', from: 'a@test.site', to: 'b@test.site' },
+      telegram: { botToken: 'test', chatId: '42' },
+    })
+    expect(settings.journalOnly).toBe(true)
+    expect(settings.email).toBeUndefined()
+    expect(settings.telegram).toBeUndefined()
+    expect(readLeadSettings({}).journalOnly).toBe(false)
+  })
+
   it('без настроек: журнал в .data/leads, 30 дней, оба канала пропущены с предупреждением', () => {
     const settings = readLeadSettings({}, CWD)
 

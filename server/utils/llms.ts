@@ -1,10 +1,6 @@
 import type { H3Event } from 'h3'
 import { MARKETPLACE_NAMES, marketplaceOffers } from '#shared/utils/marketplaces'
-import { catalogCategories } from '../mocks/data/categories'
-import { faqItems } from '../mocks/data/faq'
-import { marketplaceOffersOf } from '../mocks/data/product-details'
-import { products } from '../mocks/data/products'
-import { siteSettings } from '../mocks/data/site-settings'
+import { populatedCategories as catalogCategories, products, siteSettings, faqItems } from '../catalog'
 
 const PAGES = [
   { path: '/about', title: 'О компании', note: 'история, производство, сертификаты' },
@@ -14,7 +10,7 @@ const PAGES = [
   { path: '/contacts', title: 'Контакты', note: 'телефон, почта, форма обратной связи' },
 ]
 
-export function buildLlmsTxt(event: H3Event, { full = false } = {}): string {
+export function buildLlmsTxt(event: H3Event, { full = false } = {}, entries = products): string {
   const site = getSiteConfig(event)
   const origin = (site.url || getRequestURL(event).origin).replace(/\/$/, '')
   const link = (title: string, path: string, note?: string) =>
@@ -73,12 +69,12 @@ export function buildLlmsTxt(event: H3Event, { full = false } = {}): string {
   lines.push('', '## Товары')
   for (const category of catalogCategories) {
     const slugs = new Set([category.slug, ...(category.children ?? []).map(child => child.slug)])
-    const items = products.filter(product => slugs.has(product.category))
+    const items = entries.filter(product => slugs.has(product.category))
     if (!items.length) continue
 
     lines.push('', `### ${category.name}`, '')
     for (const product of items) {
-      const buy = marketplaceOffers(marketplaceOffersOf(product))
+      const buy = marketplaceOffers(product.row.offers)
         .map(offer => `[${MARKETPLACE_NAMES[offer.marketplace]}](${offer.url})`)
         .join(', ')
 

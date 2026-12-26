@@ -23,9 +23,9 @@ export interface paths {
          *     Отвечает `202`, а не `201`: заявка принята в обработку, но менеджер
          *     свяжется асинхронно — ресурс, доступный для чтения, не создаётся.
          *
-         *     После `202` заявка лежит в журнале на сервере, а на почту и в Telegram
-         *     уходит в фоне, с повторами при сбое канала. `503` — заявку не удалось
-         *     ни сохранить, ни поставить в отправку.
+         *     При `202` заявка сохранена или поставлена в очередь доставки с повторами.
+         *     В режиме локального демо JOURNAL_ONLY запись остается только в журнале.
+         *     При отсутствии каналов вне демо или невозможности приема сервис возвращает `503`.
          */
         post: operations["createLead"];
         delete?: never;
@@ -81,9 +81,8 @@ export interface paths {
         };
         /**
          * Айтемы бегущей ленты фотографий
-         * @description Лента интерьеров под слайдером. У каждого айтема есть `slug` товара —
-         *     пока каталога нет, фронт рендерит их как неактивные блоки
-         *     (фича-флаг `NUXT_PUBLIC_FEATURES_CATALOG`), чтобы не плодить 404.
+         * @description Фото интерьера ведёт на /product/{slug} при наличии связанного товара.
+         *     Без slug фото отображается без ссылки.
          */
         get: operations["getShowcase"];
         put?: never;
@@ -354,6 +353,8 @@ export interface components {
             url: string;
         };
         SiteSettings: {
+            /** @description В деморежиме заявки сохраняются только в локальный журнал без уведомлений. */
+            demoLeads?: boolean;
             phone: components["schemas"]["Phone"];
             /** Format: email */
             email?: string;
@@ -391,8 +392,8 @@ export interface components {
         ShowcaseItem: {
             id: string;
             title: string;
-            /** @description Slug товара для ссылки /catalog/{slug} */
-            slug: string;
+            /** @description Slug опубликованного товара для ссылки /product/{slug} */
+            slug?: string;
             image: components["schemas"]["Image"];
         };
         FaqItem: {
@@ -556,7 +557,7 @@ export interface components {
             category: components["schemas"]["Category"];
             collection?: string;
             description: string;
-            dimensions: components["schemas"]["Dimensions"];
+            dimensions?: components["schemas"]["Dimensions"];
             /** @description Вес в килограммах */
             weight?: number;
             materials?: string[];
@@ -811,7 +812,7 @@ export interface operations {
                     "application/json": {
                         ratings: components["schemas"]["RatingSummary"][];
                         items: components["schemas"]["Review"][];
-                        /** @description Всего отзывов — показывается в счётчике «1 / 98» */
+                        /** @description Число отзывов в доступной подборке */
                         total: number;
                     };
                 };

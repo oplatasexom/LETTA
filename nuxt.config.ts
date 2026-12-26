@@ -52,6 +52,7 @@ export default defineNuxtConfig({
     leads: {
       dir: '',
       retentionDays: 30,
+      journalOnly: false,
       smtp: { host: '', port: 465, tls: '', user: '', password: '', from: '', to: '' },
       telegram: { botToken: '', chatId: '', apiBase: 'https://api.telegram.org', polling: true, remindAfterMinutes: 30, remindHours: '9-21' },
     },

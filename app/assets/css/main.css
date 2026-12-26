@@ -114,6 +114,13 @@
   }
 }
 
+/* При ширине 1200 px форма занимает 410 px и перекрывает фото еще на 103 px */
+@utility photo-form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 790fr) minmax(0, 410fr);
+  align-items: center;
+}
+
 @utility container-site {
   width: 100%;
   max-width: calc(var(--container-site) + 2 * var(--container-gutter));

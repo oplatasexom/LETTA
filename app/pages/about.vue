@@ -105,7 +105,7 @@ useSeoMeta({
       </section>
 
       <section
-        class="relative mt-12 lg:mt-[102px] lg:grid lg:grid-cols-[790fr_513fr] lg:items-center"
+        class="relative mt-12 lg:mt-[102px] lg:photo-form-grid"
         aria-labelledby="about-form-title"
       >
         <NuxtImg

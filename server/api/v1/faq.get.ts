@@ -1,3 +1,3 @@
-import { faqItems } from '../../mocks/data/faq'
+import { faqItems } from '../../catalog'
 
 export default defineEventHandler(() => ({ items: faqItems }))

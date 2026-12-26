@@ -2,6 +2,8 @@
 import { formatDateRu } from '#shared/utils/date'
 import { PRIVACY_POLICY_VERSION } from '#shared/utils/privacy'
 
+const { data: settings } = await useApiData('/site-settings')
+
 useSeoMeta({
   title: 'Политика обработки персональных данных',
   description: 'Условия обработки персональных данных пользователей сайта LETTA.',
@@ -20,17 +22,23 @@ useSeoMeta({
 
     <div class="mt-8 max-w-[754px] text-[16px] leading-[26px] text-ink-muted lg:text-[18px] lg:leading-[28px]">
       <p class="rounded-sm border border-line bg-surface-muted p-4 text-ink">
-        Текст политики готовится. Разместите здесь документ, согласованный
-        с юристом: он должен соответствовать 152-ФЗ «О персональных данных»
-        и перечислять цели обработки, состав данных, сроки хранения
-        и порядок отзыва согласия.
+        Демонстрационная версия. Используйте только тестовые данные.
+        Окончательная редакция политики пока не опубликована.
       </p>
 
       <p class="mt-6">
-        Через формы на сайте мы собираем имя и номер телефона — они нужны
-        только для того, чтобы связаться с вами по оставленной заявке.
+        Форма запрашивает имя и телефон для ответа на обращение. В некоторых формах
+        также можно указать электронную почту и комментарий. При запросе прайса
+        из карточки к заявке добавляются сведения о товаре.
+      </p>
+      <p class="mt-6">
+        Сервер записывает заявку, время согласия, версию документа и доступные
+        сведения об источнике перехода, включая адрес страницы, метки кампании и IP.
+        В зависимости от настроек уведомления могут поступать менеджерам по почте и в Telegram.
+      </p>
+      <p v-if="settings?.email" class="mt-6">
         По вопросам обработки данных пишите на
-        <a href="mailto:info@letta.ru" class="text-brand underline underline-offset-2">info@letta.ru</a>.
+        <a :href="`mailto:${settings.email}`" class="text-brand underline underline-offset-2">{{ settings.email }}</a>.
       </p>
     </div>
   </TheContainer>

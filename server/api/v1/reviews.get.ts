@@ -1,7 +1,7 @@
-import { ratings, reviews, reviewsTotal } from '../../mocks/data/reviews'
+import { ratings, reviews } from '../../catalog'
 
 export default defineEventHandler(() => ({
   ratings,
   items: reviews,
-  total: reviewsTotal,
+  total: reviews.length,
 }))

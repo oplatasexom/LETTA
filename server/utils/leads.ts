@@ -1,3 +1,6 @@
+import { randomUUID } from 'node:crypto'
+import { rm, writeFile } from 'node:fs/promises'
+import { join } from 'node:path'
 import type { H3Event } from 'h3'
 import type { LeadRequest } from '#shared/schemas/lead'
 import { createLeadBot } from '../leads/bot'
@@ -10,11 +13,13 @@ import { readLeadSettings } from '../leads/settings'
 import { createBotApi, createManagersChat } from '../leads/telegram'
 import { errorMessage } from '../leads/types'
 import type { ChannelName, LeadChannel, LeadRecord } from '../leads/types'
-import { products } from '../mocks/data/products'
+import { productBySlug } from '../catalog'
 
 const PURGE_INTERVAL_MS = 6 * 60 * 60 * 1000
 
 export interface LeadService {
+  journalOnly: boolean
+  ready: () => boolean
   channels: ChannelName[]
   submit: (record: LeadRecord) => Promise<boolean>
   start: () => Promise<void>
@@ -49,6 +54,27 @@ function createLeadService(): LeadService {
 
   let purgeTimer: ReturnType<typeof setInterval> | undefined
 
+  let ready = false
+  let probeTimer: ReturnType<typeof setInterval> | undefined
+  let probing = false
+  async function probe() {
+    if (probing || !channels.length) return
+    probing = true
+    try {
+      const file = join(journal.dir, '.probe-' + randomUUID())
+      await writeFile(file, '', { flag: 'wx', mode: 0o600 })
+      await rm(file)
+      const delayed = delivery.overdue()
+      if (delayed) console.error('[leads] Заявок с задержкой доставки от 5 минут:', delayed)
+      ready = delayed === 0
+    } catch (error) {
+      ready = false
+      console.error('[leads] Журнал недоступен:', errorMessage(error))
+    } finally {
+      probing = false
+    }
+  }
+
   async function purge() {
     try {
       await delivery.purge(settings.retentionDays)
@@ -58,12 +84,18 @@ function createLeadService(): LeadService {
   }
 
   return {
+    journalOnly: settings.journalOnly,
     channels: channels.map(channel => channel.name),
-    submit: delivery.submit,
+    ready: () => ready,
+    submit: record => channels.length || settings.journalOnly ? delivery.submit(record) : Promise.resolve(false),
 
     async start() {
       for (const warning of settings.warnings) console.warn(`[leads] ${warning}`)
-      if (!channels.length) console.error('[leads] ни почта, ни Telegram не настроены: заявки остаются только в журнале')
+      if (settings.journalOnly) console.info('[leads] Демо: уведомления отключены, используется только журнал')
+      else if (!channels.length) console.error('[leads] Нет каналов доставки, прием заявок отключен')
+
+      probeTimer = setInterval(probe, 60_000)
+      probeTimer.unref()
 
       try {
         await journal.ensureDir()
@@ -73,6 +105,7 @@ function createLeadService(): LeadService {
         return
       }
 
+      await probe()
       await purge()
       purgeTimer = setInterval(purge, PURGE_INTERVAL_MS)
       purgeTimer.unref()
@@ -88,6 +121,7 @@ function createLeadService(): LeadService {
     },
 
     stop() {
+      clearInterval(probeTimer)
       clearInterval(purgeTimer)
       delivery.stop()
       bot?.stop()
@@ -106,12 +140,13 @@ export function acceptLead(event: H3Event, request: LeadRequest, accepted: { id:
   const siteUrl = getSiteConfig(event).url
     || getRequestURL(event, { xForwardedHost: true, xForwardedProto: true }).origin
 
+  const product = request.productSlug ? productBySlug.get(request.productSlug) : undefined
   return leads.submit(createLeadRecord({
     ...accepted,
     request,
     ip: getRequestIP(event, { xForwardedFor: true }),
     siteUrl,
-    productName: request.productSlug ? products.find(product => product.slug === request.productSlug)?.name : undefined,
+    productName: product ? `${product.name} (арт. ${product.sku})` : undefined,
     channels: leads.channels,
   }))
 }

@@ -1,3 +1,3 @@
-import { heroSlides } from '../../mocks/data/slides'
+import { heroSlides } from '../../catalog'
 
 export default defineEventHandler(() => ({ items: heroSlides }))

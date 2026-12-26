@@ -9,11 +9,7 @@ export const siteSettings: components['schemas']['SiteSettings'] = {
   emailWholesale: 'opt@letta.ru',
   workingHours: 'Ежедневно с 10:00 до 22:00',
   socials: [],
-  marketplaces: [
-    { type: 'wildberries', name: 'Wildberries', url: 'https://www.wildberries.ru/' },
-    { type: 'ozon', name: 'Ozon', url: 'https://www.ozon.ru/' },
-    { type: 'yandex_market', name: 'Яндекс Маркет', url: 'https://market.yandex.ru/' },
-  ],
+  marketplaces: [],
   nav: {
     header: [
       { label: 'Каталог', href: '/catalog' },
@@ -55,8 +51,6 @@ export const siteSettings: components['schemas']['SiteSettings'] = {
   },
   legal: {
     companyName: 'ООО «ЛЕТТА»',
-    inn: '0000000000',
-    ogrn: '0000000000000',
     address: 'Россия, Нижний Новгород',
   },
 }

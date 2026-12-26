@@ -22,7 +22,7 @@ const apiQuery = computed(() => ({
   ...(effectiveCategory.value.length ? { category: effectiveCategory.value } : {}),
 }))
 
-const { data, status } = await useAsyncData(
+const { data, status, error, refresh } = await useAsyncData(
   `catalog:${props.current?.slug ?? 'root'}`,
   () => apiGet('/products', { query: apiQuery.value }),
   { watch: [apiQuery] },
@@ -33,26 +33,36 @@ const facets = computed(() => data.value?.facets)
 const appended = ref<components['schemas']['ProductSummary'][]>([])
 const loadedPage = ref(filters.page.value)
 const loadingMore = ref(false)
+const moreError = ref(false)
+let revision = 0
 
 watch(apiQuery, () => {
+  revision++
+  moreError.value = false
+  loadingMore.value = false
   appended.value = []
   loadedPage.value = filters.page.value
-})
+}, { flush: 'sync' })
 
 const items = computed(() => [...(data.value?.items ?? []), ...appended.value])
 const hasMore = computed(() => loadedPage.value < (meta.value?.totalPages ?? 1))
 
 async function loadMore() {
-  if (loadingMore.value || !hasMore.value) return
+  if (loadingMore.value || !hasMore.value || status.value !== 'success') return
+  const started = revision
   loadingMore.value = true
+  moreError.value = false
   try {
     const next = await apiGet('/products', {
       query: { ...apiQuery.value, page: loadedPage.value + 1 },
     })
+    if (started !== revision) return
     appended.value.push(...next.items)
-    loadedPage.value += 1
+    loadedPage.value = next.meta.page
+  } catch {
+    if (started === revision) moreError.value = true
   } finally {
-    loadingMore.value = false
+    if (started === revision) loadingMore.value = false
   }
 }
 
@@ -123,8 +133,17 @@ if (import.meta.server) {
             Найдено {{ withPlural(total, PRODUCT_FORMS) }}
           </p>
 
+          <div v-if="error && !loading" class="flex flex-col items-center gap-4 rounded-sm bg-surface-muted p-8 text-center">
+            <p role="alert">
+              Не удалось загрузить товары. Проверьте соединение и попробуйте снова.
+            </p>
+            <UiButton @click="refresh()">
+              Повторить загрузку
+            </UiButton>
+          </div>
+
           <CatalogEmpty
-            v-if="!loading && !items.length"
+            v-else-if="!loading && !items.length"
             :has-filters="filters.hasActive.value"
             @reset="filters.reset()"
           />
@@ -139,10 +158,14 @@ if (import.meta.server) {
               </li>
             </ul>
 
+            <p v-if="moreError" role="alert" class="text-center text-brand">
+              Не удалось загрузить следующую страницу. Нажмите «Показать еще», чтобы повторить.
+            </p>
+
             <CatalogPagination
               :page="meta?.page ?? 1"
               :total-pages="meta?.totalPages ?? 1"
-              :has-more="hasMore"
+              :has-more="hasMore && !loading"
               :loading="loadingMore"
               :href-for="hrefFor"
               @more="loadMore"

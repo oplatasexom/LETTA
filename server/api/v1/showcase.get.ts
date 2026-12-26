@@ -1,3 +1,3 @@
-import { showcaseItems } from '../../mocks/data/showcase'
+import { showcaseItems } from '../../catalog'
 
 export default defineEventHandler(() => ({ items: showcaseItems }))

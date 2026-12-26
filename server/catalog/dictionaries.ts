@@ -110,3 +110,11 @@ export const flatCategories = catalogCategories.flatMap(category => [
   category,
   ...(category.children ?? []),
 ])
+
+export const materialOptions = [
+  { code: 'metal', name: 'Металл' },
+  { code: 'mdf', name: 'МДФ' },
+  { code: 'plastic', name: 'Пластик' },
+  { code: 'wood', name: 'Дерево' },
+  { code: 'glass', name: 'Стекло' },
+]

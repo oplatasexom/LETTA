@@ -1,3 +1,6 @@
-import { siteSettings } from '../../mocks/data/site-settings'
+import { siteSettings } from '../../catalog'
 
-export default defineEventHandler(() => siteSettings)
+export default defineEventHandler(() => ({
+  ...siteSettings,
+  demoLeads: useLeadService().journalOnly,
+}))

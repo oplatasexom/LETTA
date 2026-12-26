@@ -42,8 +42,13 @@ if (import.meta.server) {
                 Для розничных покупателей
               </h2>
               <p class="text-[16px] leading-6 text-[#303030]">
-                Нажмите на значок любимого маркетплейса и откроется выбранная
-                категория наших товаров Letta
+                <template v-if="marketplaces.length">
+                  Выберите маркетплейс, чтобы перейти на витрину LETTA.
+                </template>
+                <template v-else>
+                  Выберите мебель в <NuxtLink class="text-brand underline" to="/catalog">каталоге</NuxtLink>.
+                  По вопросам покупки свяжитесь с отделом продаж.
+                </template>
               </p>
             </div>
 
@@ -115,7 +120,7 @@ if (import.meta.server) {
           </section>
         </div>
 
-        <div class="relative lg:grid lg:grid-cols-[790fr_513fr] lg:items-center">
+        <div class="relative lg:photo-form-grid">
           <NuxtImg
             src="/images/contacts/contacts-4.jpg"
             alt="Производство мебели LETTA"

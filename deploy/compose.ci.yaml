@@ -1,0 +1,11 @@
+# Только для одноразового окружения CI. HTTPS доступен самому runner
+services:
+  site:
+    environment:
+      NUXT_LEADS_JOURNAL_ONLY: "true"
+  caddy:
+    ports: !override
+      - "127.0.0.1:443:443"
+volumes:
+  assembly-data:
+    name: letta-ci-${ASSEMBLY_VOLUME:-original}

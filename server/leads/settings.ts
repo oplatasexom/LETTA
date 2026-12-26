@@ -12,6 +12,7 @@ export const DEFAULT_REMIND_HOURS = '9-21'
 
 /** runtimeConfig.leads; значения из env могут прийти числами (destr) */
 export interface LeadsRuntimeConfig {
+  journalOnly?: unknown
   dir?: unknown
   retentionDays?: unknown
   smtp?: Record<string, unknown>
@@ -19,6 +20,7 @@ export interface LeadsRuntimeConfig {
 }
 
 export interface LeadSettings {
+  journalOnly: boolean
   dir: string
   retentionDays: number
   email?: EmailSettings
@@ -140,11 +142,13 @@ export function readLeadSettings(config: LeadsRuntimeConfig = {}, cwd = process.
     retentionDays = DEFAULT_RETENTION_DAYS
   }
 
+  const journalOnly = readFlag(config.journalOnly, 'NUXT_LEADS_JOURNAL_ONLY', false, warnings)
   return {
+    journalOnly,
     dir: resolve(cwd, text(config.dir) || DEFAULT_LEADS_DIR),
     retentionDays,
-    email: readEmail(config.smtp ?? {}, warnings),
-    telegram: readTelegram(config.telegram ?? {}, warnings),
+    email: journalOnly ? undefined : readEmail(config.smtp ?? {}, warnings),
+    telegram: journalOnly ? undefined : readTelegram(config.telegram ?? {}, warnings),
     warnings,
   }
 }

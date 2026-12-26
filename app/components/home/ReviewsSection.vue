@@ -5,7 +5,6 @@ const { data } = await useApiData('/reviews')
 
 const ratings = computed(() => data.value?.ratings ?? [])
 const reviews = computed(() => data.value?.items ?? [])
-const total = computed(() => data.value?.total ?? reviews.value.length)
 
 const index = ref(0)
 const current = computed(() => reviews.value[index.value])
@@ -88,9 +87,9 @@ const { open: lightboxOpen, mounted: lightboxMounted } = useLazyDialog()
 
             <div class="flex items-center justify-between gap-4 lg:justify-end">
               <p class="text-[16px] leading-5 text-black" aria-live="polite">
-                Просмотрено {{ index + 1 }} / {{ total }}
+                Отзыв {{ index + 1 }} из {{ reviews.length }}
               </p>
-              <div class="flex gap-1.5">
+              <div v-if="reviews.length > 1" class="flex gap-1.5">
                 <button
                   type="button"
                   class="grid size-[50px] place-items-center rounded-sm border-2 border-surface-muted bg-white text-ink transition-colors hover:border-brand hover:text-brand"

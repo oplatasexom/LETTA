@@ -6,14 +6,9 @@ info:
   description: |
     Контракт публичного API сайта letta.
 
-    Почти все эндпоинты пока реализованы Nitro-моками в `server/api/v1/**`
-    и отдают фикстуры из `server/mocks/data/`. Исключение — `/assembly-guides`:
-    его Nitro передаёт в сервис схем сборки (`backend/`). Спека — источник правды:
-    из неё генерируются TypeScript-типы (`pnpm api:types` → `shared/types/api.d.ts`),
-    поэтому расхождение фронта с контрактом ловится на `pnpm typecheck`.
-
-    Когда появится реальный бэкенд, переключение делается переменной
-    `NUXT_PUBLIC_API_BASE` — код клиента не меняется.
+    Nitro обслуживает витрину и заявки, запросы схем передаёт в FastAPI.
+    Сайт использует единый снимок каталога, включая карту сайта и названия в заявках.
+    Типы клиента и сервера генерируются командой pnpm api:types.
 
     Соглашения:
     - все денежные суммы — целые в минорных единицах (копейках), чтобы не ловить
@@ -23,9 +18,7 @@ info:
 
 servers:
   - url: /api/v1
-    description: Nitro-моки того же origin (текущий режим)
-  - url: https://api.letta.ru/v1
-    description: Боевой бэкенд (появится позже)
+    description: Публичный API сайта
 
 tags:
   - name: leads
@@ -50,9 +43,9 @@ paths:
         Отвечает `202`, а не `201`: заявка принята в обработку, но менеджер
         свяжется асинхронно — ресурс, доступный для чтения, не создаётся.
 
-        После `202` заявка лежит в журнале на сервере, а на почту и в Telegram
-        уходит в фоне, с повторами при сбое канала. `503` — заявку не удалось
-        ни сохранить, ни поставить в отправку.
+        При `202` заявка сохранена или поставлена в очередь доставки с повторами.
+        В режиме локального демо JOURNAL_ONLY запись остается только в журнале.
+        При отсутствии каналов вне демо или невозможности приема сервис возвращает `503`.
       requestBody:
         required: true
         content:
@@ -114,9 +107,8 @@ paths:
       operationId: getShowcase
       summary: Айтемы бегущей ленты фотографий
       description: |
-        Лента интерьеров под слайдером. У каждого айтема есть `slug` товара —
-        пока каталога нет, фронт рендерит их как неактивные блоки
-        (фича-флаг `NUXT_PUBLIC_FEATURES_CATALOG`), чтобы не плодить 404.
+        Фото интерьера ведёт на /product/{slug} при наличии связанного товара.
+        Без slug фото отображается без ссылки.
       responses:
         '200':
           description: OK
@@ -182,7 +174,7 @@ paths:
                       $ref: '#/components/schemas/Review'
                   total:
                     type: integer
-                    description: Всего отзывов — показывается в счётчике «1 / 98»
+                    description: Число отзывов в доступной подборке
 
   /assembly-guides:
     get:
@@ -575,6 +567,9 @@ components:
       type: object
       required: [phone, nav]
       properties:
+        demoLeads:
+          type: boolean
+          description: В деморежиме заявки сохраняются только в локальный журнал без уведомлений.
         phone:
           $ref: '#/components/schemas/Phone'
         email: { type: string, format: email }
@@ -636,13 +631,13 @@ components:
 
     ShowcaseItem:
       type: object
-      required: [id, title, slug, image]
+      required: [id, title, image]
       properties:
         id: { type: string }
         title: { type: string }
         slug:
           type: string
-          description: Slug товара для ссылки /catalog/{slug}
+          description: Slug опубликованного товара для ссылки /product/{slug}
         image:
           $ref: '#/components/schemas/Image'
 
@@ -876,7 +871,7 @@ components:
       allOf:
         - $ref: '#/components/schemas/ProductSummary'
         - type: object
-          required: [images, category, description, dimensions]
+          required: [images, category, description]
           properties:
             images:
               type: array

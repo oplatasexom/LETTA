@@ -26,10 +26,19 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - run: pnpm catalog:check
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm build
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.13.8"
+          working-directory: backend
+          enable-cache: true
+      - run: uv sync --locked
+        working-directory: backend
+      - run: pnpm test:site
 
   assembly:
     name: Сервис схем сборки
@@ -62,6 +71,8 @@ jobs:
         with:
           context: .
           push: false
+          load: true
+          tags: letta-ci-site:latest
           cache-from: type=gha,scope=site
           cache-to: type=gha,scope=site,mode=max
       - name: Образ сервиса схем сборки
@@ -69,6 +80,8 @@ jobs:
         with:
           context: backend
           push: false
+          load: true
+          tags: letta-ci-assembly:latest
           cache-from: type=gha,scope=assembly
           cache-to: type=gha,scope=assembly,mode=max
       - name: compose.yaml и Caddyfile
@@ -81,3 +94,48 @@ jobs:
             caddy:2.11 caddy validate --config /etc/caddy/Caddyfile
       - name: Скрипты резервных копий
         run: shellcheck deploy/*.sh
+      - name: Локальный HTTPS и восстановление схем на отдельном томе
+        working-directory: deploy
+        env:
+          COMPOSE_PROJECT_NAME: letta-ci
+          COMPOSE_FILE: compose.yaml:compose.ci.yaml
+        run: |
+          set -euo pipefail
+          export BACKUP_DIR="$RUNNER_TEMP/letta-backups"
+          docker compose up -d --no-build --wait --wait-timeout 120
+          docker compose exec -T assembly python - <<'PY'
+          from pathlib import Path
+          from pypdf import PdfWriter
+          folder = Path("/tmp/fixture")
+          folder.mkdir()
+          writer = PdfWriter()
+          writer.add_blank_page(width=595, height=842)
+          writer.write(folder / "LT-1001.pdf")
+          PY
+          docker compose exec -T assembly letta-assembly import /tmp/fixture
+          docker compose cp caddy:/data/caddy/pki/authorities/local/root.crt "$RUNNER_TEMP/ca.crt"
+          get() {
+            curl --fail --silent --show-error --retry 5 --retry-connrefused \
+              --cacert "$RUNNER_TEMP/ca.crt" "https://localhost$1"
+          }
+          get / > "$RUNNER_TEMP/home.html"
+          grep -q 'rel="canonical"[^>]*href="https://localhost/' "$RUNNER_TEMP/home.html"
+          get /robots.txt > "$RUNNER_TEMP/robots.txt"
+          get /sitemap.xml > "$RUNNER_TEMP/sitemap.xml"
+          grep -q 'https://localhost/product/' "$RUNNER_TEMP/sitemap.xml"
+          get /admin/login > "$RUNNER_TEMP/admin.html"
+          guide_url() {
+            get '/api/v1/assembly-guides?sku=1001' | jq -er '.items[0].url'
+          }
+          pdf=$(guide_url)
+          get "$pdf" > "$RUNNER_TEMP/original.pdf"
+          bash backup.sh
+          docker compose down
+          export ASSEMBLY_VOLUME=restored
+          docker compose up -d --no-build --wait --wait-timeout 120
+          get '/api/v1/assembly-guides?sku=1001' | jq -e '.items == []'
+          printf 'y\n' | bash restore.sh "$BACKUP_DIR"/assembly-*
+          docker compose up -d --no-build --wait --wait-timeout 120
+          test "$(guide_url)" = "$pdf"
+          get "$pdf" > "$RUNNER_TEMP/restored.pdf"
+          cmp "$RUNNER_TEMP/original.pdf" "$RUNNER_TEMP/restored.pdf"

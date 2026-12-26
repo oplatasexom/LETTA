@@ -10,7 +10,10 @@ const status = ref<'idle' | 'loading' | 'found' | 'empty' | 'error'>('idle')
 const guides = ref<Guide[]>([])
 const errorText = ref(SEARCH_FAILED)
 
+let searchId = 0
+
 async function search() {
+  const id = ++searchId
   const query = sku.value.trim()
   if (!query) {
     status.value = 'idle'
@@ -19,10 +22,12 @@ async function search() {
 
   status.value = 'loading'
   try {
-    const result = await apiGet('/assembly-guides', { query: { sku: query } })
+    const result = await apiGet('/assembly-guides', { query: { sku: query }, retry: 0 })
+    if (id !== searchId) return
     guides.value = result.items
     status.value = result.items.length ? 'found' : 'empty'
   } catch (error) {
+    if (id !== searchId) return
     guides.value = []
     // На 429 и 503 сервер присылает текст для посетителя
     const { status: code, message } = normalizeApiError(error)
@@ -32,8 +37,10 @@ async function search() {
 }
 
 watch(sku, () => {
-  if (status.value !== 'idle') status.value = 'idle'
-})
+  searchId++
+  status.value = 'idle'
+  guides.value = []
+}, { flush: 'sync' })
 
 useSeoMeta({
   title: 'Схемы сборки мебели',
@@ -44,7 +51,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="pb-16 lg:pb-[102px]">
+  <div class="pb-[72px] lg:pb-[102px]">
     <CatalogBreadcrumbs
       :items="[
         { name: 'Главная', to: '/' },
@@ -53,12 +60,12 @@ useSeoMeta({
     />
 
     <TheContainer>
-      <div class="flex flex-col gap-8">
-        <div class="flex flex-col gap-2">
+      <div class="flex flex-col gap-8 lg:pt-4">
+        <div class="flex flex-col gap-4 lg:gap-2">
           <h1 class="text-[28px] leading-[34px] font-semibold text-ink lg:text-[32px] lg:leading-[38px]">
             Схемы сборки
           </h1>
-          <p class="max-w-[1200px] text-[16px] leading-[26px] text-ink-faint">
+          <p class="max-w-[1200px] text-[16px] leading-6 text-ink-faint lg:leading-[26px]">
             Продукция Мебельной компании «LETTA» поставляется в разобранном виде:
             пакеты с деталями мебели и отдельный пакет «Комплект фурнитуры»,
             в котором находится инструкция по сборке мебели. В случае порчи,
@@ -68,17 +75,17 @@ useSeoMeta({
           </p>
         </div>
 
-        <form class="flex max-w-[708px] flex-col gap-2" novalidate @submit.prevent="search">
-          <div class="flex gap-2">
+        <form class="max-w-[708px]" novalidate @submit.prevent="search">
+          <div class="flex flex-col gap-4 sm:flex-row sm:gap-2">
             <label
-              class="flex h-[50px] min-w-0 flex-1 cursor-text items-center gap-2.5 rounded-sm border bg-white px-4 transition-colors focus-within:ring-1 focus-within:ring-brand"
+              class="flex h-[50px] min-w-0 cursor-text items-center gap-2.5 rounded-sm border bg-white px-4 transition-colors focus-within:ring-1 focus-within:ring-brand sm:flex-1"
               :class="status === 'empty' ? 'border-brand' : 'border-control focus-within:border-brand'"
             >
               <IconSearch class="size-5 shrink-0 text-line" />
               <input
                 v-model="sku"
                 type="search"
-                inputmode="numeric"
+                maxlength="40"
                 placeholder="Введите артикул"
                 aria-label="Артикул модуля"
                 :aria-invalid="status === 'empty' || undefined"
@@ -87,14 +94,14 @@ useSeoMeta({
               >
             </label>
 
-            <UiButton type="submit" :loading="status === 'loading'" class="shrink-0 px-6">
+            <UiButton type="submit" :loading="status === 'loading'" class="min-h-[50px] shrink-0 px-6">
               Найти
             </UiButton>
           </div>
 
-          <p id="assembly-hint" class="min-h-4 px-4 text-[12px] leading-4" aria-live="polite">
+          <p id="assembly-hint" class="px-4 text-[12px] leading-4 not-empty:mt-2" aria-live="polite">
             <span v-if="status === 'empty'" class="text-brand">
-              Артикул не найден, убедитесь что ввели его корректно
+              Артикул не найден. Проверьте номер на упаковке.
             </span>
             <span v-else-if="status === 'error'" class="text-brand">
               {{ errorText }}
@@ -120,7 +127,7 @@ useSeoMeta({
                   <IconDownload class="size-4 shrink-0" />
                   Скачать схему сборки
                 </span>
-                <span class="text-[12px] leading-4 text-ink-muted">
+                <span class="text-[12px] leading-4 wrap-anywhere text-ink-muted">
                   Арт. {{ guide.sku }}
                 </span>
               </span>

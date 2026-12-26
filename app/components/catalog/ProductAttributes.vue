@@ -10,21 +10,21 @@ defineProps<{
 <template>
   <dl class="flex flex-col gap-4">
     <div v-for="item in items" :key="item.name" class="flex items-baseline gap-3">
-      <dt class="shrink-0 text-[16px] leading-[22px] text-ink-muted">
+      <dt class="min-w-0 wrap-anywhere text-[16px] leading-[22px] text-ink-muted">
         {{ item.name }}
       </dt>
       <span class="min-w-6 flex-1 translate-y-[-4px] border-b border-[#cecece]" aria-hidden="true" />
-      <dd class="shrink-0 text-right text-[16px] leading-[22px] text-ink">
+      <dd class="min-w-0 wrap-anywhere text-right text-[16px] leading-[22px] text-ink">
         {{ item.value }}
       </dd>
     </div>
 
     <div v-if="colors?.length" class="flex items-baseline gap-3">
-      <dt class="shrink-0 text-[16px] leading-[22px] text-ink-muted">
+      <dt class="min-w-0 wrap-anywhere text-[16px] leading-[22px] text-ink-muted">
         Цвет
       </dt>
       <span class="min-w-6 flex-1 translate-y-[-4px] border-b border-[#cecece]" aria-hidden="true" />
-      <dd class="flex shrink-0 items-center gap-3">
+      <dd class="flex flex-wrap items-center justify-end gap-3">
         <span
           v-for="color in colors"
           :key="color.code"
